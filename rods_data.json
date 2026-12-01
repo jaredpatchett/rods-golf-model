@@ -1,207 +1,167 @@
 {
  "meta": {
-  "event": "The RSM Classic",
-  "course": "Sea Island Golf Club (Seaside Course)",
-  "players": 147,
-  "generated": "2026-11-30 02:06:22",
-  "source": "DataGolf projections (Path A) + sim_engine.py for model% [round_matchups] + edge_engine (in-pipeline)",
+  "event": "Hero World Challenge",
+  "course": "Albany GC",
+  "players": 20,
+  "generated": "2026-12-01 01:19:53",
+  "source": "DataGolf projections (Path A) + sim_engine.py for model% [tournament_matchups] + edge_engine (in-pipeline)",
   "draw_bias": null,
   "ev_threshold": 3.0
  },
  "P": [
   [
-   "Ben James",
-   68.8,
+   "Scottie Scheffler",
+   67.1,
    null,
+   0.8,
+   1.2,
    0.5,
-   0.5,
-   0.1,
-   0.1,
-   0.0
-  ],
-  [
-   "Doug Ghim",
-   68.8,
-   null,
-   0.5,
-   0.5,
-   0.1,
-   0.2,
-   0.0
-  ],
-  [
-   "Brian Harman",
-   68.9,
-   null,
-   -0.1,
-   0.5,
-   0.1,
-   0.2,
-   0.1
-  ],
-  [
-   "Jordan Smith",
-   69.0,
-   null,
-   0.6,
    0.3,
-   0.1,
-   0.0,
    -0.0
   ],
   [
-   "Keith Mitchell",
-   69.0,
+   "Xander Schauffele",
+   68.2,
    null,
-   0.6,
+   0.9,
+   0.7,
    0.2,
    0.1,
+   -0.1
+  ],
+  [
+   "Cameron Young",
+   68.4,
+   null,
+   0.7,
+   0.7,
+   0.1,
+   0.2,
+   -0.1
+  ],
+  [
+   "Si Woo Kim",
+   68.4,
+   null,
+   0.4,
+   0.8,
+   0.0,
+   0.2,
+   0.0
+  ],
+  [
+   "Matt Fitzpatrick",
+   68.5,
+   null,
+   0.0,
+   0.6,
+   0.5,
+   0.4,
+   -0.0
+  ],
+  [
+   "J.J. Spaun",
+   68.5,
+   null,
+   0.5,
+   0.7,
+   0.0,
+   0.2,
+   0.0
+  ],
+  [
+   "Tom Kim",
+   68.5,
+   null,
+   0.3,
+   0.7,
+   0.2,
+   0.1,
+   0.0
+  ],
+  [
+   "Sam Burns",
+   68.5,
+   null,
+   0.3,
+   0.6,
+   0.6,
    0.0,
    -0.1
   ],
   [
-   "Blades Brown",
-   69.1,
+   "Chris Gotterup",
+   68.5,
    null,
-   0.4,
+   0.7,
+   0.5,
    0.3,
    0.1,
-   -0.0,
    -0.1
   ],
   [
+   "Justin Thomas",
+   68.6,
+   null,
+   0.3,
+   0.3,
+   0.2,
+   0.5,
+   -0.0
+  ],
+  [
+   "Ryan Gerard",
+   68.6,
+   null,
+   0.5,
+   0.7,
+   0.1,
+   0.1,
+   -0.0
+  ],
+  [
+   "Jacob Bridgeman",
+   68.7,
+   null,
+   0.3,
+   0.4,
+   0.6,
+   0.1,
+   -0.0
+  ],
+  [
+   "Hideki Matsuyama",
+   68.8,
+   null,
+   0.2,
+   0.5,
+   0.1,
+   0.3,
+   0.0
+  ],
+  [
+   "Robert MacIntyre",
+   68.8,
+   null,
+   0.3,
+   0.2,
+   0.5,
+   0.2,
+   -0.0
+  ],
+  [
    "Michael Brennan",
-   69.1,
+   68.9,
    null,
    0.7,
    0.3,
    0.2,
    -0.2,
-   -0.2
-  ],
-  [
-   "Jackson Koivun",
-   69.1,
-   null,
-   0.4,
-   0.5,
-   0.2,
-   0.0,
-   0.0
-  ],
-  [
-   "Ben Kohles",
-   69.2,
-   null,
-   0.1,
-   0.4,
-   -0.0,
-   0.1,
-   0.2
-  ],
-  [
-   "Matt Wallace",
-   69.2,
-   null,
-   0.1,
-   0.5,
-   -0.0,
-   0.2,
-   0.0
-  ],
-  [
-   "Michael Thorbjornsen",
-   69.2,
-   null,
-   0.6,
-   0.5,
-   0.0,
-   0.1,
-   -0.1
-  ],
-  [
-   "Maverick McNealy",
-   69.2,
-   null,
-   0.2,
-   0.1,
-   0.5,
-   0.3,
-   -0.0
-  ],
-  [
-   "Andrew Novak",
-   69.3,
-   null,
-   0.2,
-   0.4,
-   -0.2,
-   0.1,
-   0.0
-  ],
-  [
-   "Chris Kirk",
-   69.3,
-   null,
-   0.0,
-   0.5,
-   -0.3,
-   0.1,
-   0.0
-  ],
-  [
-   "Austin Smotherman",
-   69.3,
-   null,
-   0.4,
-   0.6,
-   -0.2,
-   -0.2,
-   0.0
-  ],
-  [
-   "J.T. Poston",
-   69.3,
-   null,
-   0.3,
-   0.3,
-   0.2,
-   0.1,
-   0.1
-  ],
-  [
-   "Harry Hall",
-   69.3,
-   null,
-   -0.0,
-   0.3,
-   0.4,
-   0.2,
-   0.0
-  ],
-  [
-   "Mac Meissner",
-   69.3,
-   null,
-   0.0,
-   0.3,
-   0.1,
-   0.2,
-   0.0
-  ],
-  [
-   "Kristoffer Ventura",
-   69.4,
-   null,
-   0.5,
-   0.2,
-   0.1,
-   -0.1,
    -0.1
   ],
   [
    "Keegan Bradley",
-   69.4,
+   69.1,
    null,
    0.2,
    0.5,
@@ -210,1274 +170,44 @@
    -0.0
   ],
   [
-   "Christiaan Bezuidenhout",
+   "Akshay Bhatia",
    69.4,
    null,
    -0.3,
-   0.2,
-   0.3,
-   0.3,
-   0.1
-  ],
-  [
-   "Eric Cole",
-   69.4,
-   null,
-   -0.4,
-   0.2,
-   0.3,
-   0.2,
-   0.1
-  ],
-  [
-   "Pierceson Coody",
-   69.4,
-   null,
+   0.4,
    0.4,
    0.2,
-   0.1,
-   -0.0,
-   -0.1
-  ],
-  [
-   "Denny McCarthy",
-   69.4,
-   null,
-   -0.4,
-   0.2,
-   0.4,
-   0.2,
-   0.1
-  ],
-  [
-   "Zac Blair",
-   69.4,
-   null,
-   -0.4,
-   0.2,
-   0.0,
-   0.1,
-   0.3
-  ],
-  [
-   "Harris English",
-   69.5,
-   null,
-   0.2,
-   0.0,
-   0.3,
-   0.3,
    -0.0
   ],
   [
-   "Sami Valimaki",
+   "Rickie Fowler",
    69.5,
    null,
    0.1,
    0.2,
-   0.3,
-   -0.1,
-   0.1
-  ],
-  [
-   "Zach Bauchou",
-   69.5,
-   null,
-   0.1,
-   0.2,
-   0.0,
-   0.1,
-   0.0
-  ],
-  [
-   "Ricky Castillo",
-   69.5,
-   null,
-   0.3,
-   0.1,
-   0.2,
-   0.1,
-   -0.1
-  ],
-  [
-   "Mackenzie Hughes",
-   69.5,
-   null,
-   -0.2,
-   -0.4,
-   0.4,
-   0.4,
-   -0.0
-  ],
-  [
-   "Sam Stevens",
-   69.6,
-   null,
-   0.2,
-   0.1,
-   -0.1,
-   -0.0,
-   -0.1
-  ],
-  [
-   "Davis Thompson",
-   69.6,
-   null,
-   0.3,
-   0.4,
-   -0.2,
-   -0.1,
-   -0.0
-  ],
-  [
-   "Bud Cauley",
-   69.6,
-   null,
-   0.1,
-   0.2,
-   -0.0,
-   0.2,
-   0.0
-  ],
-  [
-   "Alex Smalley",
-   69.6,
-   null,
-   0.1,
-   0.5,
-   -0.0,
-   0.0,
-   0.0
-  ],
-  [
-   "Jackson Suber",
-   69.6,
-   null,
-   0.2,
-   0.4,
-   -0.3,
-   -0.0,
-   -0.0
-  ],
-  [
-   "Johnny Keefer",
-   69.6,
-   null,
-   0.4,
-   0.3,
-   -0.2,
-   -0.2,
-   -0.2
-  ],
-  [
-   "Ryo Hisatsune",
-   69.7,
-   null,
-   0.3,
-   0.4,
-   -0.1,
-   -0.0,
-   -0.0
-  ],
-  [
-   "Steven Fisk",
-   69.7,
-   null,
-   0.5,
-   0.2,
-   -0.1,
-   0.0,
-   -0.1
-  ],
-  [
-   "Emiliano Grillo",
-   69.7,
-   null,
-   0.1,
-   0.2,
-   -0.0,
-   -0.1,
-   0.1
-  ],
-  [
-   "Austin Eckroat",
-   69.7,
-   null,
-   0.0,
-   0.2,
-   0.1,
-   -0.2,
-   -0.0
-  ],
-  [
-   "Chad Ramey",
-   69.7,
-   null,
-   -0.1,
-   -0.1,
-   0.4,
-   0.1,
-   0.0
-  ],
-  [
-   "Max McGreevy",
-   69.7,
-   null,
-   -0.0,
-   0.2,
-   -0.0,
-   0.1,
-   0.1
-  ],
-  [
-   "Rasmus Neergaard-Petersen",
-   69.7,
-   null,
-   0.2,
-   0.2,
-   0.1,
-   -0.0,
-   -0.0
-  ],
-  [
-   "Rico Hoey",
-   69.7,
-   null,
-   0.5,
-   0.1,
-   -0.3,
-   -0.1,
-   -0.1
-  ],
-  [
-   "David Ford",
-   69.7,
-   null,
-   0.4,
-   0.0,
-   -0.0,
-   -0.2,
-   -0.0
-  ],
-  [
-   "Billy Horschel",
-   69.7,
-   null,
-   -0.2,
-   0.1,
    0.1,
    -0.1,
    0.0
-  ],
-  [
-   "Joel Dahmen",
-   69.8,
-   null,
-   0.2,
-   0.2,
-   -0.3,
-   -0.2,
-   0.1
-  ],
-  [
-   "Lee Hodges",
-   69.8,
-   null,
-   0.2,
-   0.1,
-   -0.1,
-   -0.1,
-   0.1
-  ],
-  [
-   "Trace Crowe",
-   69.8,
-   null,
-   -0.1,
-   0.1,
-   0.2,
-   0.0,
-   -0.1
-  ],
-  [
-   "Brooks Koepka",
-   69.8,
-   null,
-   0.4,
-   0.3,
-   -0.1,
-   0.0,
-   -0.1
-  ],
-  [
-   "Max Greyserman",
-   69.8,
-   null,
-   0.0,
-   -0.1,
-   0.5,
-   0.1,
-   -0.1
   ],
   [
    "Sepp Straka",
-   69.8,
+   69.6,
    null,
    -0.0,
    0.2,
    0.1,
-   -0.1,
-   0.1
-  ],
-  [
-   "Neal Shipley",
-   69.8,
-   null,
-   0.5,
-   -0.0,
-   -0.1,
-   -0.1,
-   -0.1
-  ],
-  [
-   "Andrew Putnam",
-   69.8,
-   null,
-   -0.7,
-   0.1,
-   0.2,
-   0.2,
-   0.3
-  ],
-  [
-   "John Parry",
-   69.9,
-   null,
-   -0.0,
-   0.2,
-   -0.3,
-   0.1,
-   0.1
-  ],
-  [
-   "Kevin Roy",
-   69.9,
-   null,
-   0.1,
-   -0.1,
-   -0.0,
-   0.0,
-   -0.0
-  ],
-  [
-   "Erik Van Rooyen",
-   69.9,
-   null,
-   0.0,
-   -0.2,
-   0.1,
-   0.1,
-   -0.0
-  ],
-  [
-   "Ben Silverman",
-   69.9,
-   null,
-   0.0,
-   -0.1,
-   -0.1,
-   -0.1,
-   0.1
-  ],
-  [
-   "Chandler Phillips",
-   70.0,
-   null,
-   -0.1,
-   -0.1,
-   0.0,
-   0.2,
-   0.0
-  ],
-  [
-   "Taylor Moore",
-   70.0,
-   null,
-   -0.0,
-   -0.1,
-   0.2,
-   0.1,
-   -0.1
-  ],
-  [
-   "Rasmus Hojgaard",
-   70.0,
-   null,
-   0.2,
-   0.0,
-   0.3,
-   -0.1,
-   -0.2
-  ],
-  [
-   "Luke Clanton",
-   70.0,
-   null,
-   -0.2,
-   0.1,
-   0.0,
-   -0.2,
-   0.0
-  ],
-  [
-   "Zecheng Dou",
-   70.0,
-   null,
-   -0.0,
-   0.1,
-   -0.1,
-   -0.0,
-   -0.1
-  ],
-  [
-   "Haotong Li",
-   70.0,
-   null,
-   0.4,
-   0.3,
-   -0.1,
-   -0.2,
-   -0.1
-  ],
-  [
-   "Marco Penge",
-   70.0,
-   null,
-   0.3,
-   0.1,
-   -0.1,
-   -0.0,
-   -0.2
-  ],
-  [
-   "Patrick Fishburn",
-   70.1,
-   null,
-   0.1,
-   -0.0,
-   -0.1,
-   -0.1,
-   -0.1
-  ],
-  [
-   "Karl Vilips",
-   70.1,
-   null,
-   -0.3,
-   0.1,
-   0.0,
-   0.0,
-   -0.0
-  ],
-  [
-   "Patrick Rodgers",
-   70.1,
-   null,
-   -0.3,
-   -0.2,
-   0.1,
-   0.0,
-   -0.1
-  ],
-  [
-   "Paul Peterson",
-   70.1,
-   null,
-   -0.5,
-   0.1,
-   -0.1,
-   0.1,
-   0.3
-  ],
-  [
-   "Takumi Kanaya",
-   70.1,
-   null,
-   -0.1,
-   -0.7,
-   0.2,
-   0.2,
-   0.1
-  ],
-  [
-   "Tony Finau",
-   70.1,
-   null,
-   0.0,
-   0.0,
-   -0.3,
-   0.2,
-   -0.1
-  ],
-  [
-   "Hayden Springer",
-   70.2,
-   null,
-   -0.4,
-   -0.2,
-   0.3,
-   0.1,
-   -0.1
-  ],
-  [
-   "Taylor Pendrith",
-   70.2,
-   null,
-   0.3,
-   -0.0,
-   -0.2,
-   0.0,
-   -0.1
-  ],
-  [
-   "John VanDerLaan",
-   70.2,
-   null,
-   0.1,
-   -0.3,
-   0.0,
-   0.1,
-   -0.0
-  ],
-  [
-   "Kevin Streelman",
-   70.2,
-   null,
-   -0.2,
-   -0.2,
-   -0.1,
-   -0.1,
-   0.1
-  ],
-  [
-   "A.J. Ewart",
-   70.2,
-   null,
-   -0.3,
-   -0.1,
-   0.2,
-   -0.0,
-   0.0
-  ],
-  [
-   "Adrien Dumont De Chassart",
-   70.2,
-   null,
-   -0.4,
-   -0.1,
-   0.5,
-   0.2,
-   -0.1
-  ],
-  [
-   "Brice Garnett",
-   70.2,
-   null,
-   -0.2,
-   -0.5,
-   0.1,
-   0.0,
-   0.1
-  ],
-  [
-   "Lucas Glover",
-   70.2,
-   null,
-   -0.1,
-   0.3,
-   -0.7,
-   -0.1,
-   0.1
-  ],
-  [
-   "Matthieu Pavon",
-   70.2,
-   null,
-   0.2,
-   -0.1,
-   -0.1,
-   -0.1,
-   -0.0
-  ],
-  [
-   "Carson Young",
-   70.2,
-   null,
-   0.1,
-   -0.0,
-   -0.0,
-   -0.1,
-   0.1
-  ],
-  [
-   "Greyson Sigg",
-   70.3,
-   null,
-   -0.1,
-   0.1,
-   -0.3,
-   0.0,
-   0.1
-  ],
-  [
-   "Mark Hubbard",
-   70.3,
-   null,
-   -0.1,
-   -0.1,
-   -0.2,
-   0.0,
-   0.1
-  ],
-  [
-   "Ben Martin",
-   70.4,
-   null,
-   -0.2,
-   -0.1,
-   -0.3,
-   -0.1,
-   0.1
-  ],
-  [
-   "Webb Simpson",
-   70.4,
-   null,
-   -0.4,
-   -0.3,
-   0.1,
-   0.1,
-   0.0
-  ],
-  [
-   "Dylan Wu",
-   70.4,
-   null,
-   -0.4,
-   -0.2,
-   -0.0,
-   -0.0,
-   0.1
-  ],
-  [
-   "Jesper Svensson",
-   70.4,
-   null,
-   0.4,
-   -0.3,
-   -0.1,
-   -0.1,
-   -0.2
-  ],
-  [
-   "Matt Kuchar",
-   70.4,
-   null,
-   -0.7,
-   -0.4,
-   0.1,
-   0.1,
-   0.2
-  ],
-  [
-   "Justin Lower",
-   70.4,
-   null,
-   -0.2,
-   -0.1,
-   -0.2,
-   -0.1,
-   0.1
-  ],
-  [
-   "Michael Johnson",
-   70.4,
-   null,
-   null,
-   null,
-   null,
-   null,
-   0.0
-  ],
-  [
-   "Peter Malnati",
-   70.5,
-   null,
-   -0.6,
-   -0.4,
-   0.2,
-   0.0,
-   0.0
-  ],
-  [
-   "Chandler Blanchet",
-   70.5,
-   null,
-   0.1,
-   -0.1,
-   -0.2,
-   -0.4,
-   0.1
-  ],
-  [
-   "David Lipsky",
-   70.5,
-   null,
-   -0.4,
-   -0.2,
-   -0.2,
-   0.1,
-   0.1
-  ],
-  [
-   "Tyler Duncan",
-   70.5,
-   null,
-   -0.0,
-   -0.3,
-   -0.3,
-   -0.1,
-   0.1
-  ],
-  [
-   "Gordon Sargent",
-   70.5,
-   null,
-   0.3,
-   -0.6,
-   -0.1,
-   0.0,
-   -0.2
-  ],
-  [
-   "Davis Chatfield",
-   70.5,
-   null,
-   -0.5,
-   -0.2,
-   -0.1,
-   -0.0,
-   0.3
-  ],
-  [
-   "Adam Svensson",
-   70.5,
-   null,
-   -0.5,
-   -0.0,
-   -0.2,
-   0.0,
-   0.1
-  ],
-  [
-   "Will Gordon",
-   70.5,
-   null,
-   0.0,
-   -0.1,
-   -0.2,
-   -0.3,
-   -0.1
-  ],
-  [
-   "Kensei Hirata",
-   70.6,
-   null,
-   -0.2,
-   -0.3,
-   -0.1,
-   -0.1,
-   0.1
-  ],
-  [
-   "Adam Hadwin",
-   70.6,
-   null,
-   -0.3,
-   -0.2,
-   -0.1,
-   -0.2,
-   0.1
-  ],
-  [
-   "Hank Lebioda",
-   70.6,
-   null,
-   -0.3,
-   -0.2,
-   -0.1,
-   -0.0,
-   0.0
-  ],
-  [
-   "Garrick Higgo",
-   70.6,
-   null,
-   -0.1,
-   -0.5,
-   0.2,
-   0.0,
-   -0.1
-  ],
-  [
-   "Vince Whaley",
-   70.6,
-   null,
-   -0.8,
-   -0.6,
-   0.5,
-   0.3,
-   0.0
-  ],
-  [
-   "Patton Kizzire",
-   70.6,
-   null,
-   -0.7,
-   -0.1,
-   -0.2,
-   0.1,
-   0.1
-  ],
-  [
-   "Joe Highsmith",
-   70.7,
-   null,
-   -0.2,
-   -0.3,
-   -0.1,
-   -0.1,
-   -0.0
-  ],
-  [
-   "Rafael Campos",
-   70.7,
-   null,
-   -0.2,
-   -0.2,
-   -0.2,
-   -0.1,
-   -0.0
-  ],
-  [
-   "Adrien Saddier",
-   70.7,
-   null,
-   -0.3,
-   -0.2,
-   -0.1,
    -0.1,
    0.0
   ],
   [
-   "Jeffrey Kang",
-   70.8,
-   null,
-   -0.4,
-   -0.4,
-   -0.2,
-   -0.0,
-   -0.0
-  ],
-  [
-   "Alejandro Tosti",
-   70.8,
-   null,
-   0.1,
-   -0.5,
-   -0.3,
-   -0.0,
-   -0.2
-  ],
-  [
-   "Davis Riley",
-   70.8,
-   null,
-   -0.4,
-   -0.4,
-   0.3,
-   -0.1,
-   -0.1
-  ],
-  [
-   "S.Y. Noh",
-   70.8,
-   null,
-   null,
-   null,
-   null,
-   null,
-   0.0
-  ],
-  [
-   "Cam Davis",
-   70.9,
-   null,
-   -0.6,
-   -0.2,
-   -0.1,
-   0.0,
-   -0.1
-  ],
-  [
-   "David Skinns",
-   70.9,
-   null,
-   -0.6,
-   -0.3,
-   -0.1,
-   0.1,
-   0.0
-  ],
-  [
-   "Nick Dunlap",
-   70.9,
-   null,
-   -0.9,
-   0.1,
-   0.1,
-   0.2,
-   0.0
-  ],
-  [
-   "Rikuya Hoshino",
-   70.9,
-   null,
-   -0.4,
-   -0.6,
-   0.1,
-   -0.0,
-   0.0
-  ],
-  [
-   "Aaron Wise",
-   70.9,
-   null,
-   -0.5,
-   -0.3,
-   -0.3,
-   -0.1,
-   -0.0
-  ],
-  [
-   "Nick Hardy",
-   71.0,
-   null,
-   -0.1,
-   -0.3,
-   -0.2,
-   -0.2,
-   -0.0
-  ],
-  [
-   "Danny Walker",
-   71.0,
-   null,
-   -0.2,
-   -0.2,
-   -0.2,
-   -0.1,
-   -0.1
-  ],
-  [
-   "Stefano Mazzoli",
-   71.0,
-   null,
-   -0.3,
-   -0.7,
-   0.1,
-   -0.0,
-   -0.0
-  ],
-  [
-   "Martin Laird",
-   71.0,
-   null,
-   -0.4,
-   -0.5,
-   -0.1,
-   -0.0,
-   0.1
-  ],
-  [
-   "Adam Schenk",
-   71.1,
-   null,
-   -0.4,
-   -0.5,
-   -0.2,
-   -0.1,
-   -0.0
-  ],
-  [
-   "Jonathan Byrd",
-   71.1,
-   null,
-   null,
-   null,
-   null,
-   null,
-   0.2
-  ],
-  [
-   "Troy Merritt",
-   71.1,
-   null,
-   -0.8,
-   -0.7,
-   -0.0,
-   -0.1,
-   0.1
-  ],
-  [
-   "Henrik Norlander",
-   71.1,
-   null,
-   -0.5,
-   -0.2,
-   -0.5,
-   -0.2,
-   0.1
-  ],
-  [
-   "Jeremy Paul",
-   71.2,
-   null,
-   -0.4,
-   -0.4,
-   -0.1,
-   -0.0,
-   -0.0
-  ],
-  [
-   "Pontus Nyholm",
-   71.2,
-   null,
-   -0.0,
-   -0.7,
-   -0.1,
-   -0.2,
-   -0.2
-  ],
-  [
-   "Shad Tuten",
-   71.2,
-   null,
-   null,
-   null,
-   null,
-   null,
-   0.0
-  ],
-  [
-   "Luke List",
-   71.3,
-   null,
-   -0.1,
-   -0.6,
-   -0.1,
-   -0.3,
-   -0.1
-  ],
-  [
-   "Marcelo Rozo",
-   71.3,
-   null,
-   -0.1,
-   -0.7,
-   -0.3,
-   -0.4,
-   0.1
-  ],
-  [
-   "Brendon Todd",
-   71.3,
-   null,
-   null,
-   null,
-   null,
-   null,
-   0.2
-  ],
-  [
-   "Harry Higgs",
-   71.3,
-   null,
-   -0.3,
-   -0.5,
-   -0.2,
-   -0.2,
-   -0.0
-  ],
-  [
-   "Cameron Champ",
-   71.4,
-   null,
-   0.3,
-   -0.8,
-   -0.3,
-   -0.3,
-   -0.2
-  ],
-  [
-   "Jimmy Stanger",
-   71.5,
-   null,
-   -0.3,
-   -1.0,
-   -0.1,
-   -0.1,
-   -0.1
-  ],
-  [
-   "Kevin Kisner",
-   71.5,
-   null,
-   null,
-   null,
-   null,
-   null,
-   0.2
-  ],
-  [
-   "Matt Atkins",
-   71.5,
-   null,
-   null,
-   null,
-   null,
-   null,
-   -0.1
-  ],
-  [
-   "Camilo Villegas",
-   71.6,
-   null,
-   -1.2,
-   -0.6,
-   -0.0,
-   -0.0,
-   0.1
-  ],
-  [
-   "Nicholas Lindheim",
+   "Tiger Woods",
    71.6,
    null,
    null,
    null,
    null,
    null,
-   0.1
-  ],
-  [
-   "Austin Cook",
-   71.7,
-   null,
-   null,
-   null,
-   null,
-   null,
-   0.1
-  ],
-  [
-   "Tyler Collet",
-   72.1,
-   null,
-   null,
-   null,
-   null,
-   null,
-   0.1
-  ],
-  [
-   "Christo Lamprecht",
-   72.1,
-   null,
-   -0.4,
-   -1.2,
-   -0.1,
-   -0.1,
-   -0.2
-  ],
-  [
-   "Robert Streb",
-   72.2,
-   null,
-   null,
-   null,
-   null,
-   null,
    0.0
-  ],
-  [
-   "David Lingmerth",
-   72.3,
-   null,
-   null,
-   null,
-   null,
-   null,
-   0.2
-  ],
-  [
-   "Jeff Overton",
-   72.5,
-   null,
-   null,
-   null,
-   null,
-   null,
-   0.2
-  ],
-  [
-   "Calen Sanderson",
-   73.1,
-   null,
-   null,
-   null,
-   null,
-   null,
-   0.0
-  ],
-  [
-   "Ryan Brehm",
-   73.3,
-   null,
-   null,
-   null,
-   null,
-   null,
-   -0.1
-  ],
-  [
-   "Muzzy Donohue",
-   74.4,
-   null,
-   null,
-   null,
-   null,
-   null,
-   -0.0
-  ],
-  [
-   "Francisco Bide",
-   74.7,
-   null,
-   null,
-   null,
-   null,
-   null,
-   0.1
   ]
  ],
  "F": [
@@ -1512,3539 +242,948 @@
    "bermuda"
   ]
  ],
- "M": [],
+ "M": [
+  [
+   "Rickie Fowler",
+   "Sepp Straka",
+   "?",
+   0.5167,
+   0.504950495049505,
+   "-102 (datagolf)",
+   "+102 (datagolf)",
+   0.504950495049505,
+   0.1,
+   2,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Robert MacIntyre",
+   "Jacob Bridgeman",
+   "?",
+   0.4901,
+   0.4854368932038835,
+   "+106 (datagolf)",
+   "-106 (datagolf)",
+   0.4854368932038835,
+   0.1,
+   2,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Si Woo Kim",
+   "Chris Gotterup",
+   "?",
+   0.5188,
+   0.5215311004784688,
+   "-109 (datagolf)",
+   "+109 (datagolf)",
+   0.5215311004784688,
+   0.1,
+   2,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Justin Thomas",
+   "Tom Kim",
+   "?",
+   0.4859,
+   0.49019607843137253,
+   "+104 (datagolf)",
+   "-104 (datagolf)",
+   0.49019607843137253,
+   0.1,
+   2,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Si Woo Kim",
+   "Matt Fitzpatrick",
+   "?",
+   0.518,
+   0.5238095238095238,
+   "-110 (fanduel)",
+   "-120 (fanduel)",
+   0.48987854251012153,
+   0.1,
+   3,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Xander Schauffele",
+   "Cameron Young",
+   "?",
+   0.5333,
+   0.5412844036697247,
+   "-118 (datagolf)",
+   "+118 (datagolf)",
+   0.5412844036697247,
+   0.2,
+   2,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Keegan Bradley",
+   "Michael Brennan",
+   "?",
+   0.4648,
+   0.47619047619047616,
+   "+110 (fanduel)",
+   "-138 (fanduel)",
+   0.45092838196286467,
+   0.2,
+   3,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Keegan Bradley",
+   "Akshay Bhatia",
+   "?",
+   0.5551,
+   0.5670995670995671,
+   "-131 (datagolf)",
+   "+131 (datagolf)",
+   0.5670995670995671,
+   0.3,
+   2,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Hideki Matsuyama",
+   "Michael Brennan",
+   "?",
+   0.5092,
+   0.5283018867924528,
+   "-112 (datagolf)",
+   "+112 (datagolf)",
+   0.5283018867924528,
+   0.1,
+   2,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Robert MacIntyre",
+   "Ryan Gerard",
+   "?",
+   0.4678,
+   0.5,
+   "+100 (fanduel)",
+   "-125 (fanduel)",
+   0.47368421052631576,
+   0.2,
+   3,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Tom Kim",
+   "Ryan Gerard",
+   "?",
+   0.5111,
+   0.5454545454545454,
+   "-120 (bovada)",
+   "-110 (bovada)",
+   0.5101214574898786,
+   0.1,
+   2,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Matt Fitzpatrick",
+   "Sam Burns",
+   "?",
+   0.4974,
+   0.5348837209302325,
+   "-115 (bovada)",
+   "-115 (bovada)",
+   0.5,
+   0.0,
+   3,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Justin Thomas",
+   "Jacob Bridgeman",
+   "?",
+   0.5175,
+   0.5555555555555556,
+   "-125 (fanduel)",
+   "+100 (fanduel)",
+   0.5263157894736842,
+   0.1,
+   3,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Sam Burns",
+   "Cameron Young",
+   "?",
+   0.485,
+   0.5238095238095238,
+   "-110 (fanduel)",
+   "-120 (fanduel)",
+   0.48987854251012153,
+   0.1,
+   3,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "J.J. Spaun",
+   "Cameron Young",
+   "?",
+   0.4855,
+   0.5348837209302325,
+   "-115 (bovada)",
+   "-115 (bovada)",
+   0.5,
+   0.1,
+   2,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "J.J. Spaun",
+   "Chris Gotterup",
+   "?",
+   0.5003,
+   0.5555555555555556,
+   "-125 (fanduel)",
+   "+100 (fanduel)",
+   0.5263157894736842,
+   0.0,
+   3,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Justin Thomas",
+   "Si Woo Kim",
+   "?",
+   0.4678,
+   0.5348837209302325,
+   "-115 (bovada)",
+   "-115 (bovada)",
+   0.5,
+   0.2,
+   2,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Michael Brennan",
+   "Jacob Bridgeman",
+   "?",
+   0.4662,
+   0.5348837209302325,
+   "-115 (bovada)",
+   "-115 (bovada)",
+   0.5,
+   0.2,
+   2,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Sepp Straka",
+   "Akshay Bhatia",
+   "?",
+   0.4649,
+   0.5348837209302325,
+   "-115 (bovada)",
+   "-115 (bovada)",
+   0.5,
+   0.2,
+   4,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Tiger Woods",
+   "Rickie Fowler",
+   "?",
+   0.1795,
+   0.25,
+   "+300 (fanduel)",
+   "-500 (fanduel)",
+   0.23076923076923073,
+   2.1,
+   2,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Hideki Matsuyama",
+   "Tom Kim",
+   "?",
+   0.4415,
+   0.5238095238095238,
+   "-110 (fanduel)",
+   "-120 (fanduel)",
+   0.48987854251012153,
+   0.3,
+   3,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Hideki Matsuyama",
+   "Chris Gotterup",
+   "?",
+   0.4517,
+   0.5348837209302325,
+   "-115 (bovada)",
+   "-115 (bovada)",
+   0.5,
+   0.3,
+   2,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Keegan Bradley",
+   "Robert MacIntyre",
+   "?",
+   0.4417,
+   0.5348837209302325,
+   "-115 (bovada)",
+   "-115 (bovada)",
+   0.5,
+   0.3,
+   2,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Scottie Scheffler",
+   "Xander Schauffele",
+   "?",
+   0.6834,
+   0.7777777777777778,
+   "-350 (bovada)",
+   "+250 (bovada)",
+   0.7313432835820896,
+   1.1,
+   4,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
  "W": [
   [
-   "Ben James",
-   0.0375,
-   0.0001999600079984003,
-   "+500000 (draftkings)"
+   "Scottie Scheffler",
+   0.2431,
+   0.32786885245901637,
+   "+205 (draftkings)"
   ],
   [
-   "Doug Ghim",
-   0.0328,
-   0.0003635041802980734,
-   "+275000 (draftkings)"
-  ],
-  [
-   "Brian Harman",
-   0.0311,
-   null,
-   "\u2014"
-  ],
-  [
-   "Keith Mitchell",
-   0.0269,
-   0.0004997501249375312,
-   "+200000 (draftkings)"
-  ],
-  [
-   "Jordan Smith",
-   0.0265,
-   0.0003332222592469177,
-   "+300000 (draftkings)"
-  ],
-  [
-   "Blades Brown",
-   0.0252,
-   null,
-   "\u2014"
-  ],
-  [
-   "Michael Brennan",
-   0.0251,
-   0.001597444089456869,
-   "+62500 (draftkings)"
-  ],
-  [
-   "Jackson Koivun",
-   0.024,
-   0.06060606060606061,
-   "+1550 (draftkings)"
-  ],
-  [
-   "Ben Kohles",
-   0.0227,
-   0.0001999600079984003,
-   "+500000 (draftkings)"
-  ],
-  [
-   "Maverick McNealy",
-   0.0205,
-   0.0011750881316098707,
-   "+85000 (draftkings)"
-  ],
-  [
-   "Michael Thorbjornsen",
-   0.0203,
-   0.33557046979865773,
-   "+198 (draftkings)"
-  ],
-  [
-   "Matt Wallace",
-   0.0199,
-   null,
-   "\u2014"
-  ],
-  [
-   "Andrew Novak",
-   0.0193,
-   0.0001999600079984003,
-   "+500000 (bet365)"
-  ],
-  [
-   "Chris Kirk",
-   0.0185,
-   0.00028563267637817766,
-   "+350000 (draftkings)"
-  ],
-  [
-   "Harry Hall",
-   0.018,
-   0.002932551319648094,
-   "+34000 (draftkings)"
-  ],
-  [
-   "Austin Smotherman",
-   0.0179,
-   null,
-   "\u2014"
-  ],
-  [
-   "J.T. Poston",
-   0.0175,
-   0.0033222591362126247,
-   "+30000 (draftkings)"
-  ],
-  [
-   "Eric Cole",
-   0.017,
-   null,
-   "\u2014"
-  ],
-  [
-   "Kristoffer Ventura",
-   0.0166,
-   0.0010245901639344263,
-   "+97500 (draftkings)"
-  ],
-  [
-   "Christiaan Bezuidenhout",
-   0.0152,
-   0.0006246096189881324,
-   "+160000 (draftkings)"
-  ],
-  [
-   "Pierceson Coody",
-   0.015,
-   0.000999000999000999,
-   "+100000 (draftkings)"
-  ],
-  [
-   "Mac Meissner",
-   0.0149,
-   null,
-   "\u2014"
-  ],
-  [
-   "Denny McCarthy",
-   0.0149,
-   0.0001999600079984003,
-   "+500000 (draftkings)"
-  ],
-  [
-   "Zac Blair",
-   0.0149,
-   0.0001999600079984003,
-   "+500000 (bet365)"
-  ],
-  [
-   "Keegan Bradley",
-   0.0144,
-   0.00022217285047767163,
-   "+450000 (draftkings)"
-  ],
-  [
-   "Harris English",
-   0.0141,
-   0.008264462809917356,
-   "+12000 (draftkings)"
-  ],
-  [
-   "Sami Valimaki",
-   0.014,
-   0.019230769230769232,
-   "+5100 (draftkings)"
-  ],
-  [
-   "Zach Bauchou",
-   0.0121,
-   null,
-   "\u2014"
-  ],
-  [
-   "Mackenzie Hughes",
-   0.0119,
-   null,
-   "\u2014"
-  ],
-  [
-   "Jackson Suber",
-   0.0116,
-   null,
-   "\u2014"
-  ],
-  [
-   "Ricky Castillo",
-   0.0113,
-   0.01818181818181818,
-   "+5400 (draftkings)"
-  ],
-  [
-   "Bud Cauley",
-   0.0112,
-   null,
-   "\u2014"
-  ],
-  [
-   "Alex Smalley",
-   0.0104,
-   null,
-   "\u2014"
-  ],
-  [
-   "Johnny Keefer",
-   0.0104,
-   null,
-   "\u2014"
-  ],
-  [
-   "Billy Horschel",
-   0.0104,
-   null,
-   "\u2014"
-  ],
-  [
-   "Emiliano Grillo",
-   0.0102,
-   0.0018148820326678765,
-   "+55000 (draftkings)"
-  ],
-  [
-   "Rico Hoey",
-   0.0102,
-   null,
-   "\u2014"
-  ],
-  [
-   "Davis Thompson",
-   0.01,
-   0.00684931506849315,
-   "+14500 (draftkings)"
-  ],
-  [
-   "Steven Fisk",
-   0.0099,
-   0.00022217285047767163,
-   "+450000 (draftkings)"
-  ],
-  [
-   "Sam Stevens",
-   0.0096,
-   null,
-   "\u2014"
-  ],
-  [
-   "Ryo Hisatsune",
-   0.0096,
-   0.0001999600079984003,
-   "+500000 (draftkings)"
-  ],
-  [
-   "Sepp Straka",
-   0.0095,
-   null,
-   "\u2014"
-  ],
-  [
-   "Chad Ramey",
-   0.0092,
-   0.002036659877800407,
-   "+49000 (draftkings)"
-  ],
-  [
-   "Rasmus Neergaard-Petersen",
-   0.0085,
-   0.037037037037037035,
-   "+2600 (draftkings)"
-  ],
-  [
-   "Neal Shipley",
-   0.0085,
-   0.0006246096189881324,
-   "+160000 (draftkings)"
-  ],
-  [
-   "Austin Eckroat",
-   0.0083,
-   null,
-   "\u2014"
-  ],
-  [
-   "David Ford",
-   0.0083,
-   0.006024096385542169,
-   "+16500 (draftkings)"
-  ],
-  [
-   "Brooks Koepka",
-   0.008,
-   0.010309278350515464,
-   "+9600 (draftkings)"
-  ],
-  [
-   "Max McGreevy",
-   0.0077,
-   0.06349206349206349,
-   "+1475 (draftkings)"
-  ],
-  [
-   "Max Greyserman",
-   0.0076,
-   0.15384615384615385,
-   "+550 (draftkings)"
-  ],
-  [
-   "Trace Crowe",
-   0.0074,
-   null,
-   "\u2014"
-  ],
-  [
-   "Joel Dahmen",
-   0.0072,
-   0.0004997501249375312,
-   "+200000 (draftkings)"
-  ],
-  [
-   "Lee Hodges",
-   0.0071,
-   0.0001999600079984003,
-   "+500000 (draftkings)"
-  ],
-  [
-   "Marco Penge",
-   0.0068,
-   0.08,
-   "+1150 (draftkings)"
-  ],
-  [
-   "Andrew Putnam",
-   0.0063,
-   0.0003635041802980734,
-   "+275000 (draftkings)"
-  ],
-  [
-   "John Parry",
-   0.0062,
-   null,
-   "\u2014"
-  ],
-  [
-   "Erik Van Rooyen",
-   0.0059,
-   null,
-   "\u2014"
-  ],
-  [
-   "Rasmus Hojgaard",
-   0.0058,
-   0.24390243902439024,
-   "+310 (draftkings)"
-  ],
-  [
-   "Haotong Li",
-   0.0056,
-   0.06779661016949153,
-   "+1375 (draftkings)"
-  ],
-  [
-   "Takumi Kanaya",
-   0.0056,
-   null,
-   "\u2014"
-  ],
-  [
-   "Zecheng Dou",
-   0.0054,
-   0.0001999600079984003,
-   "+500000 (bet365)"
-  ],
-  [
-   "Paul Peterson",
-   0.0051,
-   null,
-   "\u2014"
-  ],
-  [
-   "Tony Finau",
-   0.0051,
-   null,
-   "\u2014"
-  ],
-  [
-   "Taylor Moore",
-   0.005,
-   0.0001999600079984003,
-   "+500000 (draftkings)"
-  ],
-  [
-   "Kevin Roy",
-   0.0049,
-   null,
-   "\u2014"
-  ],
-  [
-   "Luke Clanton",
-   0.0049,
-   null,
-   "\u2014"
-  ],
-  [
-   "Chandler Phillips",
-   0.0048,
-   0.000444247001332741,
-   "+225000 (draftkings)"
-  ],
-  [
-   "Ben Silverman",
-   0.0047,
-   0.0001999600079984003,
-   "+500000 (bet365)"
-  ],
-  [
-   "Taylor Pendrith",
-   0.0045,
-   0.0004997501249375312,
-   "+200000 (draftkings)"
-  ],
-  [
-   "Patrick Fishburn",
-   0.0039,
-   null,
-   "\u2014"
-  ],
-  [
-   "Karl Vilips",
-   0.0039,
-   0.0001999600079984003,
-   "+500000 (draftkings)"
-  ],
-  [
-   "Patrick Rodgers",
-   0.0039,
-   null,
-   "\u2014"
-  ],
-  [
-   "Brice Garnett",
-   0.0038,
-   0.0001999600079984003,
-   "+500000 (bet365)"
-  ],
-  [
-   "Hayden Springer",
-   0.0037,
-   0.0001999600079984003,
-   "+500000 (draftkings)"
-  ],
-  [
-   "Matthieu Pavon",
-   0.0037,
-   0.0001999600079984003,
-   "+500000 (draftkings)"
-  ],
-  [
-   "Carson Young",
-   0.0037,
-   0.0035587188612099642,
-   "+28000 (draftkings)"
-  ],
-  [
-   "Lucas Glover",
-   0.0036,
-   null,
-   "\u2014"
-  ],
-  [
-   "John VanDerLaan",
-   0.0034,
-   0.004149377593360996,
-   "+24000 (draftkings)"
-  ],
-  [
-   "Adrien Dumont De Chassart",
-   0.0032,
-   0.02702702702702703,
-   "+3600 (draftkings)"
-  ],
-  [
-   "Kevin Streelman",
-   0.0031,
-   null,
-   "\u2014"
-  ],
-  [
-   "A.J. Ewart",
-   0.003,
-   null,
-   "\u2014"
-  ],
-  [
-   "Jesper Svensson",
-   0.0029,
-   0.0001999600079984003,
-   "+500000 (draftkings)"
-  ],
-  [
-   "Tyler Duncan",
-   0.0027,
-   null,
-   "\u2014"
-  ],
-  [
-   "Mark Hubbard",
-   0.0026,
-   0.00028563267637817766,
-   "+350000 (draftkings)"
-  ],
-  [
-   "Dylan Wu",
-   0.0024,
-   null,
-   "\u2014"
-  ],
-  [
-   "Gordon Sargent",
-   0.0024,
-   null,
-   "\u2014"
-  ],
-  [
-   "Hank Lebioda",
-   0.0024,
-   0.00024993751562109475,
-   "+400000 (draftkings)"
-  ],
-  [
-   "Matt Kuchar",
-   0.0023,
-   null,
-   "\u2014"
-  ],
-  [
-   "Michael Johnson",
-   0.0023,
-   null,
-   "\u2014"
-  ],
-  [
-   "Justin Lower",
-   0.0022,
-   null,
-   "\u2014"
-  ],
-  [
-   "Davis Chatfield",
-   0.0022,
-   0.0001999600079984003,
-   "+500000 (bet365)"
-  ],
-  [
-   "Vince Whaley",
-   0.0021,
-   0.0001999600079984003,
-   "+500000 (draftkings)"
-  ],
-  [
-   "Webb Simpson",
-   0.002,
-   null,
-   "\u2014"
-  ],
-  [
-   "Greyson Sigg",
-   0.0019,
-   null,
-   "\u2014"
-  ],
-  [
-   "Kensei Hirata",
-   0.0019,
-   0.0001999600079984003,
-   "+500000 (bet365)"
-  ],
-  [
-   "Ben Martin",
-   0.0018,
-   null,
-   "\u2014"
-  ],
-  [
-   "Adam Hadwin",
-   0.0018,
-   null,
-   "\u2014"
-  ],
-  [
-   "Peter Malnati",
-   0.0017,
-   null,
-   "\u2014"
-  ],
-  [
-   "David Lipsky",
-   0.0017,
-   null,
-   "\u2014"
-  ],
-  [
-   "Adam Svensson",
-   0.0017,
-   null,
-   "\u2014"
-  ],
-  [
-   "Will Gordon",
-   0.0017,
-   null,
-   "\u2014"
-  ],
-  [
-   "Adrien Saddier",
-   0.0016,
-   null,
-   "\u2014"
-  ],
-  [
-   "Garrick Higgo",
-   0.0015,
-   0.0001999600079984003,
-   "+500000 (bet365)"
-  ],
-  [
-   "Jeffrey Kang",
-   0.0015,
-   null,
-   "\u2014"
-  ],
-  [
-   "Chandler Blanchet",
-   0.0014,
-   null,
-   "\u2014"
-  ],
-  [
-   "Rafael Campos",
-   0.0012,
-   null,
-   "\u2014"
-  ],
-  [
-   "Danny Walker",
-   0.0012,
-   0.0001999600079984003,
-   "+500000 (draftkings)"
-  ],
-  [
-   "Patton Kizzire",
-   0.0011,
-   0.00024993751562109475,
-   "+400000 (draftkings)"
-  ],
-  [
-   "S.Y. Noh",
-   0.0011,
-   0.0001999600079984003,
-   "+500000 (bet365)"
-  ],
-  [
-   "Aaron Wise",
-   0.0011,
-   null,
-   "\u2014"
-  ],
-  [
-   "Troy Merritt",
-   0.0011,
-   null,
-   "\u2014"
-  ],
-  [
-   "Joe Highsmith",
-   0.001,
-   null,
-   "\u2014"
-  ],
-  [
-   "Cam Davis",
-   0.0009,
-   null,
-   "\u2014"
-  ],
-  [
-   "David Skinns",
-   0.0009,
-   null,
-   "\u2014"
-  ],
-  [
-   "Nick Hardy",
-   0.0009,
-   0.00022217285047767163,
-   "+450000 (draftkings)"
-  ],
-  [
-   "Stefano Mazzoli",
-   0.0009,
-   null,
-   "\u2014"
-  ],
-  [
-   "Davis Riley",
-   0.0007,
-   0.0003332222592469177,
-   "+300000 (draftkings)"
-  ],
-  [
-   "Martin Laird",
-   0.0007,
-   null,
-   "\u2014"
-  ],
-  [
-   "Jonathan Byrd",
-   0.0007,
-   null,
-   "\u2014"
-  ],
-  [
-   "Shad Tuten",
-   0.0007,
-   null,
-   "\u2014"
-  ],
-  [
-   "Nick Dunlap",
-   0.0006,
-   0.00028563267637817766,
-   "+350000 (draftkings)"
-  ],
-  [
-   "Rikuya Hoshino",
-   0.0006,
-   null,
-   "\u2014"
-  ],
-  [
-   "Henrik Norlander",
-   0.0006,
-   null,
-   "\u2014"
-  ],
-  [
-   "Luke List",
-   0.0006,
-   null,
-   "\u2014"
-  ],
-  [
-   "Alejandro Tosti",
-   0.0005,
-   null,
-   "\u2014"
-  ],
-  [
-   "Jeremy Paul",
-   0.0005,
-   0.0001999600079984003,
-   "+500000 (draftkings)"
-  ],
-  [
-   "Pontus Nyholm",
-   0.0005,
-   0.0001999600079984003,
-   "+500000 (bet365)"
-  ],
-  [
-   "Brendon Todd",
-   0.0005,
-   null,
-   "\u2014"
-  ],
-  [
-   "Adam Schenk",
-   0.0004,
-   null,
-   "\u2014"
-  ],
-  [
-   "Marcelo Rozo",
-   0.0004,
-   null,
-   "\u2014"
-  ],
-  [
-   "Camilo Villegas",
-   0.0004,
-   null,
-   "\u2014"
-  ],
-  [
-   "Jimmy Stanger",
-   0.0003,
-   null,
-   "\u2014"
-  ],
-  [
-   "Matt Atkins",
-   0.0003,
-   null,
-   "\u2014"
-  ],
-  [
-   "Nicholas Lindheim",
-   0.0003,
-   null,
-   "\u2014"
-  ],
-  [
-   "Harry Higgs",
-   0.0001,
-   null,
-   "\u2014"
-  ],
-  [
-   "Cameron Champ",
-   0.0001,
-   null,
-   "\u2014"
-  ],
-  [
-   "Austin Cook",
-   0.0001,
-   null,
-   "\u2014"
-  ],
-  [
-   "Kevin Kisner",
-   0.0,
-   null,
-   "\u2014"
-  ],
-  [
-   "Tyler Collet",
-   0.0,
-   null,
-   "\u2014"
-  ],
-  [
-   "Christo Lamprecht",
-   0.0,
-   null,
-   "\u2014"
-  ],
-  [
-   "Robert Streb",
-   0.0,
-   null,
-   "\u2014"
-  ],
-  [
-   "David Lingmerth",
-   0.0,
-   null,
-   "\u2014"
-  ],
-  [
-   "Jeff Overton",
-   0.0,
-   null,
-   "\u2014"
-  ],
-  [
-   "Calen Sanderson",
-   0.0,
-   null,
-   "\u2014"
-  ],
-  [
-   "Ryan Brehm",
-   0.0,
-   null,
-   "\u2014"
-  ],
-  [
-   "Muzzy Donohue",
-   0.0,
-   null,
-   "\u2014"
-  ],
-  [
-   "Francisco Bide",
-   0.0,
-   null,
-   "\u2014"
-  ]
- ],
- "W5": [
-  [
-   "Ben James",
-   0.1412,
-   0.002036659877800407,
-   "+49000 (draftkings)"
-  ],
-  [
-   "Doug Ghim",
-   0.1404,
-   0.012345679012345678,
-   "+8000 (draftkings)"
-  ],
-  [
-   "Brian Harman",
-   0.1215,
-   null,
-   "\u2014"
-  ],
-  [
-   "Keith Mitchell",
-   0.1137,
-   0.014285714285714285,
-   "+6900 (draftkings)"
-  ],
-  [
-   "Jordan Smith",
-   0.1084,
-   0.011764705882352941,
-   "+8400 (draftkings)"
-  ],
-  [
-   "Blades Brown",
-   0.1055,
-   null,
-   "\u2014"
-  ],
-  [
-   "Jackson Koivun",
-   0.1029,
-   0.390625,
-   "+156 (draftkings)"
-  ],
-  [
-   "Michael Brennan",
-   0.1024,
-   0.03571428571428571,
-   "+2700 (draftkings)"
-  ],
-  [
-   "Maverick McNealy",
-   0.0928,
-   0.029411764705882353,
-   "+3300 (draftkings)"
-  ],
-  [
-   "Michael Thorbjornsen",
-   0.0927,
-   0.7872340425531915,
-   "-370 (draftkings)"
-  ],
-  [
-   "Ben Kohles",
-   0.0905,
-   0.0030211480362537764,
-   "+33000 (draftkings)"
-  ],
-  [
-   "Matt Wallace",
-   0.0874,
-   null,
-   "\u2014"
-  ],
-  [
-   "Andrew Novak",
-   0.0831,
-   0.006622516556291391,
-   "+15000 (fanduel)"
-  ],
-  [
-   "Harry Hall",
-   0.0825,
-   0.05555555555555555,
-   "+1700 (draftkings)"
-  ],
-  [
-   "Chris Kirk",
-   0.082,
-   0.009433962264150943,
-   "+10500 (draftkings)"
-  ],
-  [
-   "J.T. Poston",
-   0.0817,
-   0.0625,
-   "+1500 (draftkings)"
-  ],
-  [
-   "Austin Smotherman",
-   0.0799,
-   null,
-   "\u2014"
-  ],
-  [
-   "Mac Meissner",
-   0.0782,
-   null,
-   "\u2014"
-  ],
-  [
-   "Kristoffer Ventura",
-   0.0731,
-   0.02702702702702703,
-   "+3600 (draftkings)"
-  ],
-  [
-   "Eric Cole",
-   0.0729,
-   null,
-   "\u2014"
-  ],
-  [
-   "Pierceson Coody",
-   0.0713,
-   0.025,
-   "+3900 (draftkings)"
-  ],
-  [
-   "Denny McCarthy",
-   0.0705,
-   0.0026954177897574125,
-   "+37000 (draftkings)"
-  ],
-  [
-   "Zac Blair",
-   0.0695,
-   0.006622516556291391,
-   "+15000 (fanduel)"
-  ],
-  [
-   "Christiaan Bezuidenhout",
-   0.0676,
-   0.018867924528301886,
-   "+5200 (draftkings)"
-  ],
-  [
-   "Keegan Bradley",
-   0.0658,
-   0.003215434083601286,
-   "+31000 (draftkings)"
-  ],
-  [
-   "Harris English",
-   0.0645,
-   0.11363636363636363,
-   "+780 (draftkings)"
-  ],
-  [
-   "Sami Valimaki",
-   0.0623,
-   0.19607843137254902,
-   "+410 (draftkings)"
-  ],
-  [
-   "Ricky Castillo",
-   0.062,
-   0.18867924528301888,
-   "+430 (draftkings)"
-  ],
-  [
-   "Mackenzie Hughes",
-   0.0607,
-   null,
-   "\u2014"
-  ],
-  [
-   "Zach Bauchou",
-   0.0581,
-   null,
-   "\u2014"
-  ],
-  [
-   "Jackson Suber",
-   0.0566,
-   null,
-   "\u2014"
-  ],
-  [
-   "Bud Cauley",
-   0.0564,
-   null,
-   "\u2014"
-  ],
-  [
-   "Alex Smalley",
-   0.0558,
-   null,
-   "\u2014"
-  ],
-  [
-   "Davis Thompson",
-   0.0547,
-   0.09803921568627451,
-   "+920 (draftkings)"
-  ],
-  [
-   "Johnny Keefer",
-   0.0522,
-   null,
-   "\u2014"
-  ],
-  [
-   "Ryo Hisatsune",
-   0.0507,
-   0.001996007984031936,
-   "+50000 (draftkings)"
-  ],
-  [
-   "Sam Stevens",
-   0.0498,
-   null,
-   "\u2014"
-  ],
-  [
-   "Emiliano Grillo",
-   0.0496,
-   0.04,
-   "+2400 (draftkings)"
-  ],
-  [
-   "Max McGreevy",
-   0.0494,
-   0.3968253968253968,
-   "+152 (draftkings)"
-  ],
-  [
-   "Chad Ramey",
-   0.049,
-   0.043478260869565216,
-   "+2200 (draftkings)"
-  ],
-  [
-   "Steven Fisk",
-   0.0485,
-   0.0070921985815602835,
-   "+14000 (draftkings)"
-  ],
-  [
-   "Billy Horschel",
-   0.0478,
-   null,
-   "\u2014"
-  ],
-  [
-   "Rico Hoey",
-   0.0472,
-   null,
-   "\u2014"
-  ],
-  [
-   "Rasmus Neergaard-Petersen",
-   0.0468,
-   0.2857142857142857,
-   "+250 (draftkings)"
-  ],
-  [
-   "Sepp Straka",
-   0.0462,
-   null,
-   "\u2014"
-  ],
-  [
-   "David Ford",
-   0.0452,
-   0.09345794392523364,
-   "+970 (draftkings)"
-  ],
-  [
-   "Austin Eckroat",
-   0.0443,
-   null,
-   "\u2014"
-  ],
-  [
-   "Lee Hodges",
-   0.0436,
-   0.005235602094240838,
-   "+19000 (draftkings)"
-  ],
-  [
-   "Brooks Koepka",
-   0.0434,
-   0.12345679012345678,
-   "+710 (draftkings)"
-  ],
-  [
-   "Joel Dahmen",
-   0.0428,
-   0.014925373134328358,
-   "+6600 (draftkings)"
-  ],
-  [
-   "Neal Shipley",
-   0.0416,
-   0.01818181818181818,
-   "+5400 (draftkings)"
-  ],
-  [
-   "Andrew Putnam",
-   0.0416,
-   0.012345679012345678,
-   "+8000 (draftkings)"
-  ],
-  [
-   "Trace Crowe",
-   0.0413,
-   null,
-   "\u2014"
-  ],
-  [
-   "Max Greyserman",
-   0.0397,
-   0.5901639344262295,
-   "-144 (draftkings)"
-  ],
-  [
-   "Erik Van Rooyen",
-   0.0375,
-   null,
-   "\u2014"
-  ],
-  [
-   "Ben Silverman",
-   0.036,
-   0.006622516556291391,
-   "+15000 (fanduel)"
-  ],
-  [
-   "John Parry",
-   0.0353,
-   null,
-   "\u2014"
-  ],
-  [
-   "Kevin Roy",
-   0.0346,
-   null,
-   "\u2014"
-  ],
-  [
-   "Haotong Li",
-   0.0339,
-   0.3968253968253968,
-   "+152 (draftkings)"
-  ],
-  [
-   "Rasmus Hojgaard",
-   0.0319,
-   0.6923076923076923,
-   "-225 (draftkings)"
-  ],
-  [
-   "Luke Clanton",
-   0.0319,
-   null,
-   "\u2014"
-  ],
-  [
-   "Zecheng Dou",
-   0.0319,
-   0.006622516556291391,
-   "+15000 (fanduel)"
-  ],
-  [
-   "Chandler Phillips",
-   0.0313,
-   0.014285714285714285,
-   "+6900 (draftkings)"
-  ],
-  [
-   "Marco Penge",
-   0.0304,
-   0.42735042735042733,
-   "+134 (draftkings)"
-  ],
-  [
-   "Takumi Kanaya",
-   0.029,
-   null,
-   "\u2014"
-  ],
-  [
-   "Taylor Moore",
-   0.0288,
-   0.005681818181818182,
-   "+17500 (draftkings)"
-  ],
-  [
-   "Paul Peterson",
-   0.0274,
-   null,
-   "\u2014"
-  ],
-  [
-   "Patrick Fishburn",
-   0.0273,
-   null,
-   "\u2014"
-  ],
-  [
-   "Karl Vilips",
-   0.0268,
-   0.0021231422505307855,
-   "+47000 (draftkings)"
-  ],
-  [
-   "Tony Finau",
-   0.0266,
-   null,
-   "\u2014"
-  ],
-  [
-   "Patrick Rodgers",
-   0.0264,
-   null,
-   "\u2014"
-  ],
-  [
-   "Kevin Streelman",
-   0.0251,
-   null,
-   "\u2014"
-  ],
-  [
-   "John VanDerLaan",
-   0.0249,
-   0.07017543859649122,
-   "+1325 (draftkings)"
-  ],
-  [
-   "Matthieu Pavon",
-   0.0245,
-   0.002036659877800407,
-   "+49000 (draftkings)"
-  ],
-  [
-   "Hayden Springer",
-   0.0244,
-   0.002036659877800407,
-   "+49000 (draftkings)"
-  ],
-  [
-   "A.J. Ewart",
-   0.0237,
-   null,
-   "\u2014"
-  ],
-  [
-   "Brice Garnett",
-   0.0227,
-   0.006622516556291391,
-   "+15000 (fanduel)"
-  ],
-  [
-   "Carson Young",
-   0.022,
-   0.0625,
-   "+1500 (draftkings)"
-  ],
-  [
-   "Taylor Pendrith",
-   0.0217,
-   0.014285714285714285,
-   "+6900 (draftkings)"
-  ],
-  [
-   "Lucas Glover",
-   0.0209,
-   null,
-   "\u2014"
-  ],
-  [
-   "Adrien Dumont De Chassart",
-   0.0207,
-   0.23809523809523808,
-   "+320 (draftkings)"
-  ],
-  [
-   "Mark Hubbard",
-   0.0199,
-   0.009900990099009901,
-   "+10000 (draftkings)"
-  ],
-  [
-   "Greyson Sigg",
-   0.0182,
-   null,
-   "\u2014"
-  ],
-  [
-   "Jesper Svensson",
-   0.0175,
-   0.001996007984031936,
-   "+50000 (draftkings)"
-  ],
-  [
-   "Matt Kuchar",
-   0.0162,
-   null,
-   "\u2014"
-  ],
-  [
-   "Webb Simpson",
-   0.0161,
-   null,
-   "\u2014"
-  ],
-  [
-   "Michael Johnson",
-   0.0157,
-   null,
-   "\u2014"
-  ],
-  [
-   "Will Gordon",
-   0.0156,
-   null,
-   "\u2014"
-  ],
-  [
-   "Tyler Duncan",
-   0.0154,
-   null,
-   "\u2014"
-  ],
-  [
-   "Davis Chatfield",
-   0.0152,
-   0.006622516556291391,
-   "+15000 (fanduel)"
-  ],
-  [
-   "Justin Lower",
-   0.0146,
-   null,
-   "\u2014"
-  ],
-  [
-   "Dylan Wu",
-   0.0145,
-   null,
-   "\u2014"
-  ],
-  [
-   "Ben Martin",
-   0.0144,
-   null,
-   "\u2014"
-  ],
-  [
-   "Peter Malnati",
-   0.0141,
-   null,
-   "\u2014"
-  ],
-  [
-   "David Lipsky",
-   0.014,
-   null,
-   "\u2014"
-  ],
-  [
-   "Adam Svensson",
-   0.0135,
-   null,
-   "\u2014"
-  ],
-  [
-   "Patton Kizzire",
-   0.0129,
-   0.008620689655172414,
-   "+11500 (draftkings)"
-  ],
-  [
-   "Chandler Blanchet",
-   0.0126,
-   null,
-   "\u2014"
-  ],
-  [
-   "Gordon Sargent",
-   0.0126,
-   null,
-   "\u2014"
-  ],
-  [
-   "Hank Lebioda",
-   0.0122,
-   0.008264462809917356,
-   "+12000 (draftkings)"
-  ],
-  [
-   "Vince Whaley",
-   0.0122,
-   0.0026954177897574125,
-   "+37000 (draftkings)"
-  ],
-  [
-   "Adam Hadwin",
-   0.0117,
-   null,
-   "\u2014"
-  ],
-  [
-   "Rafael Campos",
-   0.0112,
-   null,
-   "\u2014"
-  ],
-  [
-   "Adrien Saddier",
-   0.0108,
-   null,
-   "\u2014"
-  ],
-  [
-   "Kensei Hirata",
-   0.0095,
-   0.006622516556291391,
-   "+15000 (fanduel)"
-  ],
-  [
-   "Jeffrey Kang",
-   0.0094,
-   null,
-   "\u2014"
-  ],
-  [
-   "S.Y. Noh",
-   0.0092,
-   0.006622516556291391,
-   "+15000 (fanduel)"
-  ],
-  [
-   "Garrick Higgo",
-   0.0089,
-   0.006622516556291391,
-   "+15000 (fanduel)"
-  ],
-  [
-   "Joe Highsmith",
-   0.0085,
-   null,
-   "\u2014"
-  ],
-  [
-   "Alejandro Tosti",
-   0.0081,
-   null,
-   "\u2014"
-  ],
-  [
-   "Davis Riley",
-   0.0077,
-   0.010309278350515464,
-   "+9600 (draftkings)"
-  ],
-  [
-   "Rikuya Hoshino",
-   0.0072,
-   null,
-   "\u2014"
-  ],
-  [
-   "Danny Walker",
-   0.0072,
-   0.002849002849002849,
-   "+35000 (draftkings)"
-  ],
-  [
-   "Cam Davis",
-   0.0067,
-   null,
-   "\u2014"
-  ],
-  [
-   "Nick Dunlap",
-   0.0067,
-   0.009433962264150943,
-   "+10500 (draftkings)"
-  ],
-  [
-   "Aaron Wise",
-   0.0066,
-   null,
-   "\u2014"
-  ],
-  [
-   "Nick Hardy",
-   0.0062,
-   0.007633587786259542,
-   "+13000 (draftkings)"
-  ],
-  [
-   "David Skinns",
-   0.006,
-   null,
-   "\u2014"
-  ],
-  [
-   "Stefano Mazzoli",
-   0.006,
-   null,
-   "\u2014"
-  ],
-  [
-   "Martin Laird",
-   0.0057,
-   null,
-   "\u2014"
-  ],
-  [
-   "Adam Schenk",
-   0.0057,
-   null,
-   "\u2014"
-  ],
-  [
-   "Henrik Norlander",
-   0.0057,
-   null,
-   "\u2014"
-  ],
-  [
-   "Troy Merritt",
-   0.0052,
-   null,
-   "\u2014"
-  ],
-  [
-   "Jeremy Paul",
-   0.0049,
-   0.001996007984031936,
-   "+50000 (draftkings)"
-  ],
-  [
-   "Jonathan Byrd",
-   0.0048,
-   null,
-   "\u2014"
-  ],
-  [
-   "Shad Tuten",
-   0.0044,
-   null,
-   "\u2014"
-  ],
-  [
-   "Pontus Nyholm",
-   0.0042,
-   0.006622516556291391,
-   "+15000 (fanduel)"
-  ],
-  [
-   "Luke List",
-   0.0037,
-   null,
-   "\u2014"
-  ],
-  [
-   "Brendon Todd",
-   0.0032,
-   null,
-   "\u2014"
-  ],
-  [
-   "Harry Higgs",
-   0.0029,
-   null,
-   "\u2014"
-  ],
-  [
-   "Marcelo Rozo",
-   0.0027,
-   null,
-   "\u2014"
-  ],
-  [
-   "Matt Atkins",
-   0.0025,
-   null,
-   "\u2014"
-  ],
-  [
-   "Jimmy Stanger",
-   0.0023,
-   null,
-   "\u2014"
-  ],
-  [
-   "Cameron Champ",
-   0.0021,
-   null,
-   "\u2014"
-  ],
-  [
-   "Nicholas Lindheim",
-   0.002,
-   null,
-   "\u2014"
-  ],
-  [
-   "Camilo Villegas",
-   0.0019,
-   null,
-   "\u2014"
-  ],
-  [
-   "Austin Cook",
-   0.0014,
-   null,
-   "\u2014"
-  ],
-  [
-   "Kevin Kisner",
-   0.001,
-   null,
-   "\u2014"
-  ],
-  [
-   "Tyler Collet",
-   0.001,
-   null,
-   "\u2014"
-  ],
-  [
-   "Jeff Overton",
-   0.0004,
-   null,
-   "\u2014"
-  ],
-  [
-   "Christo Lamprecht",
-   0.0002,
-   null,
-   "\u2014"
-  ],
-  [
-   "Robert Streb",
-   0.0001,
-   null,
-   "\u2014"
-  ],
-  [
-   "David Lingmerth",
-   0.0001,
-   null,
-   "\u2014"
-  ],
-  [
-   "Calen Sanderson",
-   0.0,
-   null,
-   "\u2014"
-  ],
-  [
-   "Ryan Brehm",
-   0.0,
-   null,
-   "\u2014"
-  ],
-  [
-   "Muzzy Donohue",
-   0.0,
-   null,
-   "\u2014"
-  ],
-  [
-   "Francisco Bide",
-   0.0,
-   null,
-   "\u2014"
-  ]
- ],
- "W10": [
-  [
-   "Ben James",
-   0.237,
-   0.012987012987012988,
-   "+7600 (draftkings)"
-  ],
-  [
-   "Doug Ghim",
-   0.2367,
-   0.06557377049180328,
-   "+1425 (draftkings)"
-  ],
-  [
-   "Brian Harman",
-   0.2154,
-   null,
-   "\u2014"
-  ],
-  [
-   "Jordan Smith",
-   0.1964,
-   0.0625,
-   "+1500 (draftkings)"
-  ],
-  [
-   "Keith Mitchell",
-   0.1951,
-   0.07142857142857142,
-   "+1300 (draftkings)"
-  ],
-  [
-   "Blades Brown",
-   0.1881,
-   null,
-   "\u2014"
-  ],
-  [
-   "Jackson Koivun",
-   0.184,
-   0.6721311475409836,
-   "-205 (draftkings)"
-  ],
-  [
-   "Michael Brennan",
-   0.1823,
-   0.14084507042253522,
-   "+610 (draftkings)"
-  ],
-  [
-   "Michael Thorbjornsen",
-   0.1663,
-   0.9285714285714286,
-   "-1300 (draftkings)"
-  ],
-  [
-   "Maverick McNealy",
-   0.1655,
-   0.12345679012345678,
-   "+710 (draftkings)"
-  ],
-  [
-   "Ben Kohles",
-   0.1649,
-   0.022222222222222223,
-   "+4400 (draftkings)"
-  ],
-  [
-   "Matt Wallace",
-   0.1625,
-   null,
-   "\u2014"
-  ],
-  [
-   "Harry Hall",
-   0.1524,
-   0.19801980198019803,
-   "+405 (draftkings)"
-  ],
-  [
-   "Andrew Novak",
-   0.1513,
-   0.005681818181818182,
-   "+17500 (skybet)"
-  ],
-  [
-   "J.T. Poston",
-   0.1508,
-   0.2127659574468085,
-   "+370 (draftkings)"
-  ],
-  [
-   "Chris Kirk",
-   0.15,
-   0.05263157894736842,
-   "+1800 (draftkings)"
-  ],
-  [
-   "Mac Meissner",
-   0.1476,
-   null,
-   "\u2014"
-  ],
-  [
-   "Austin Smotherman",
-   0.1472,
-   null,
-   "\u2014"
-  ],
-  [
-   "Pierceson Coody",
-   0.1398,
-   0.10989010989010989,
-   "+810 (draftkings)"
-  ],
-  [
-   "Kristoffer Ventura",
-   0.1372,
-   0.11627906976744186,
-   "+760 (draftkings)"
-  ],
-  [
-   "Denny McCarthy",
-   0.1358,
-   0.02,
-   "+4900 (draftkings)"
-  ],
-  [
-   "Eric Cole",
-   0.1351,
-   null,
-   "\u2014"
-  ],
-  [
-   "Zac Blair",
-   0.133,
-   0.005681818181818182,
-   "+17500 (skybet)"
-  ],
-  [
-   "Christiaan Bezuidenhout",
-   0.1329,
-   0.09090909090909091,
-   "+1000 (draftkings)"
-  ],
-  [
-   "Keegan Bradley",
-   0.1325,
-   0.023255813953488372,
-   "+4200 (draftkings)"
-  ],
-  [
-   "Ricky Castillo",
-   0.123,
-   0.4424778761061947,
-   "+126 (draftkings)"
-  ],
-  [
-   "Harris English",
-   0.1229,
-   0.3225806451612903,
-   "+210 (draftkings)"
-  ],
-  [
-   "Sami Valimaki",
-   0.1212,
-   0.45045045045045046,
-   "+122 (draftkings)"
-  ],
-  [
-   "Mackenzie Hughes",
-   0.1188,
-   null,
-   "\u2014"
-  ],
-  [
-   "Zach Bauchou",
-   0.1178,
-   null,
-   "\u2014"
-  ],
-  [
-   "Jackson Suber",
-   0.114,
-   null,
-   "\u2014"
-  ],
-  [
-   "Alex Smalley",
-   0.1087,
-   null,
-   "\u2014"
-  ],
-  [
-   "Bud Cauley",
-   0.1085,
-   null,
-   "\u2014"
-  ],
-  [
-   "Johnny Keefer",
-   0.107,
-   null,
-   "\u2014"
-  ],
-  [
-   "Davis Thompson",
-   0.1063,
-   0.29411764705882354,
-   "+240 (draftkings)"
-  ],
-  [
-   "Sam Stevens",
-   0.1036,
-   null,
-   "\u2014"
-  ],
-  [
-   "Max McGreevy",
-   0.1023,
-   0.6825396825396826,
-   "-215 (draftkings)"
-  ],
-  [
-   "Ryo Hisatsune",
-   0.1018,
-   0.0025575447570332483,
-   "+39000 (draftkings)"
-  ],
-  [
-   "Rico Hoey",
-   0.098,
-   null,
-   "\u2014"
-  ],
-  [
-   "Chad Ramey",
-   0.0974,
-   0.16393442622950818,
-   "+510 (draftkings)"
-  ],
-  [
-   "Emiliano Grillo",
-   0.0971,
-   0.15625,
-   "+540 (draftkings)"
-  ],
-  [
-   "Steven Fisk",
-   0.0965,
-   0.0425531914893617,
-   "+2250 (draftkings)"
-  ],
-  [
-   "Billy Horschel",
-   0.095,
-   null,
-   "\u2014"
-  ],
-  [
-   "Rasmus Neergaard-Petersen",
-   0.0947,
-   0.5652173913043478,
-   "-130 (draftkings)"
-  ],
-  [
-   "Austin Eckroat",
-   0.0925,
-   null,
-   "\u2014"
-  ],
-  [
-   "Lee Hodges",
-   0.0908,
-   0.034482758620689655,
-   "+2800 (draftkings)"
-  ],
-  [
-   "Joel Dahmen",
-   0.09,
-   0.07692307692307693,
-   "+1200 (draftkings)"
-  ],
-  [
-   "David Ford",
-   0.0898,
-   0.28169014084507044,
-   "+255 (draftkings)"
-  ],
-  [
-   "Neal Shipley",
-   0.0891,
-   0.08695652173913043,
-   "+1050 (draftkings)"
-  ],
-  [
-   "Brooks Koepka",
-   0.0884,
-   0.3333333333333333,
-   "+200 (draftkings)"
-  ],
-  [
-   "Max Greyserman",
-   0.0874,
-   0.8181818181818182,
-   "-450 (draftkings)"
-  ],
-  [
-   "Sepp Straka",
-   0.0867,
-   null,
-   "\u2014"
-  ],
-  [
-   "Trace Crowe",
-   0.085,
-   null,
-   "\u2014"
-  ],
-  [
-   "Andrew Putnam",
-   0.0837,
-   0.06666666666666667,
-   "+1400 (draftkings)"
-  ],
-  [
-   "Erik Van Rooyen",
-   0.0807,
-   null,
-   "\u2014"
-  ],
-  [
-   "Ben Silverman",
-   0.0763,
-   0.005681818181818182,
-   "+17500 (skybet)"
-  ],
-  [
-   "Kevin Roy",
-   0.0761,
-   null,
-   "\u2014"
-  ],
-  [
-   "John Parry",
-   0.0759,
-   null,
-   "\u2014"
-  ],
-  [
-   "Luke Clanton",
-   0.0682,
-   null,
-   "\u2014"
-  ],
-  [
-   "Marco Penge",
-   0.0676,
-   0.696969696969697,
-   "-230 (draftkings)"
-  ],
-  [
-   "Haotong Li",
-   0.0671,
-   0.6666666666666666,
-   "-200 (draftkings)"
-  ],
-  [
-   "Chandler Phillips",
-   0.0665,
-   0.07272727272727272,
-   "+1275 (draftkings)"
-  ],
-  [
-   "Zecheng Dou",
-   0.0656,
-   0.005681818181818182,
-   "+17500 (skybet)"
-  ],
-  [
-   "Taylor Moore",
-   0.0644,
-   0.03571428571428571,
-   "+2700 (draftkings)"
-  ],
-  [
-   "Rasmus Hojgaard",
-   0.0644,
-   0.875,
-   "-700 (draftkings)"
-  ],
-  [
-   "Paul Peterson",
-   0.0612,
-   null,
-   "\u2014"
-  ],
-  [
-   "Karl Vilips",
-   0.0609,
-   0.014705882352941176,
-   "+6700 (draftkings)"
-  ],
-  [
-   "Patrick Fishburn",
-   0.0602,
-   null,
-   "\u2014"
-  ],
-  [
-   "Takumi Kanaya",
-   0.0595,
-   null,
-   "\u2014"
-  ],
-  [
-   "Tony Finau",
-   0.0586,
-   null,
-   "\u2014"
-  ],
-  [
-   "Patrick Rodgers",
-   0.0577,
-   null,
-   "\u2014"
-  ],
-  [
-   "Kevin Streelman",
-   0.0559,
-   null,
-   "\u2014"
-  ],
-  [
-   "John VanDerLaan",
-   0.0546,
-   0.22988505747126436,
-   "+335 (draftkings)"
-  ],
-  [
-   "Hayden Springer",
-   0.0532,
-   0.013333333333333334,
-   "+7400 (draftkings)"
-  ],
-  [
-   "Matthieu Pavon",
-   0.0525,
-   0.01098901098901099,
-   "+9000 (draftkings)"
-  ],
-  [
-   "A.J. Ewart",
-   0.0514,
-   null,
-   "\u2014"
-  ],
-  [
-   "Carson Young",
-   0.0513,
-   0.2127659574468085,
-   "+370 (draftkings)"
-  ],
-  [
-   "Brice Garnett",
-   0.0511,
-   0.005681818181818182,
-   "+17500 (skybet)"
-  ],
-  [
-   "Lucas Glover",
-   0.0504,
-   null,
-   "\u2014"
-  ],
-  [
-   "Adrien Dumont De Chassart",
-   0.0503,
-   0.504950495049505,
-   "-102 (draftkings)"
-  ],
-  [
-   "Taylor Pendrith",
-   0.0487,
-   0.07017543859649122,
-   "+1325 (draftkings)"
-  ],
-  [
-   "Mark Hubbard",
-   0.0449,
-   0.05405405405405406,
-   "+1750 (draftkings)"
-  ],
-  [
-   "Greyson Sigg",
-   0.0438,
-   null,
-   "\u2014"
-  ],
-  [
-   "Webb Simpson",
-   0.0405,
-   null,
-   "\u2014"
-  ],
-  [
-   "Dylan Wu",
-   0.0396,
-   null,
-   "\u2014"
-  ],
-  [
-   "Michael Johnson",
-   0.0391,
-   null,
-   "\u2014"
-  ],
-  [
-   "Jesper Svensson",
-   0.0382,
-   0.004739336492890996,
-   "+21000 (draftkings)"
-  ],
-  [
-   "Ben Martin",
-   0.0375,
-   null,
-   "\u2014"
-  ],
-  [
-   "Matt Kuchar",
-   0.0371,
-   null,
-   "\u2014"
-  ],
-  [
-   "Justin Lower",
-   0.0365,
-   null,
-   "\u2014"
-  ],
-  [
-   "Tyler Duncan",
-   0.035,
-   null,
-   "\u2014"
-  ],
-  [
-   "Will Gordon",
-   0.0349,
-   null,
-   "\u2014"
-  ],
-  [
-   "Adam Svensson",
-   0.0345,
-   null,
-   "\u2014"
-  ],
-  [
-   "Davis Chatfield",
-   0.0338,
-   0.005681818181818182,
-   "+17500 (skybet)"
-  ],
-  [
-   "Peter Malnati",
-   0.0337,
-   null,
-   "\u2014"
-  ],
-  [
-   "David Lipsky",
-   0.0328,
-   null,
-   "\u2014"
-  ],
-  [
-   "Gordon Sargent",
-   0.0328,
-   null,
-   "\u2014"
-  ],
-  [
-   "Chandler Blanchet",
-   0.0317,
-   null,
-   "\u2014"
-  ],
-  [
-   "Patton Kizzire",
-   0.031,
-   0.04878048780487805,
-   "+1950 (draftkings)"
-  ],
-  [
-   "Adam Hadwin",
-   0.0309,
-   null,
-   "\u2014"
-  ],
-  [
-   "Hank Lebioda",
-   0.0293,
-   0.047619047619047616,
-   "+2000 (draftkings)"
-  ],
-  [
-   "Vince Whaley",
-   0.0292,
-   0.019230769230769232,
-   "+5100 (draftkings)"
-  ],
-  [
-   "Garrick Higgo",
-   0.0277,
-   0.005681818181818182,
-   "+17500 (skybet)"
-  ],
-  [
-   "Rafael Campos",
-   0.0277,
-   null,
-   "\u2014"
-  ],
-  [
-   "Adrien Saddier",
-   0.0263,
-   null,
-   "\u2014"
-  ],
-  [
-   "Kensei Hirata",
-   0.0249,
-   0.005681818181818182,
-   "+17500 (skybet)"
-  ],
-  [
-   "Joe Highsmith",
-   0.0236,
-   null,
-   "\u2014"
-  ],
-  [
-   "Jeffrey Kang",
-   0.0233,
-   null,
-   "\u2014"
-  ],
-  [
-   "Alejandro Tosti",
-   0.0219,
-   null,
-   "\u2014"
-  ],
-  [
-   "S.Y. Noh",
-   0.0216,
-   0.005681818181818182,
-   "+17500 (skybet)"
-  ],
-  [
-   "Davis Riley",
-   0.0215,
-   0.05555555555555555,
-   "+1700 (draftkings)"
-  ],
-  [
-   "Rikuya Hoshino",
-   0.0193,
-   null,
-   "\u2014"
-  ],
-  [
-   "Danny Walker",
-   0.0186,
-   0.0196078431372549,
-   "+5000 (draftkings)"
-  ],
-  [
-   "Aaron Wise",
-   0.0184,
-   null,
-   "\u2014"
-  ],
-  [
-   "Nick Dunlap",
-   0.0178,
-   0.05,
-   "+1900 (draftkings)"
-  ],
-  [
-   "Cam Davis",
-   0.0177,
-   null,
-   "\u2014"
-  ],
-  [
-   "David Skinns",
-   0.0165,
-   null,
-   "\u2014"
-  ],
-  [
-   "Stefano Mazzoli",
-   0.0155,
-   null,
-   "\u2014"
-  ],
-  [
-   "Nick Hardy",
-   0.0152,
-   0.0425531914893617,
-   "+2250 (draftkings)"
-  ],
-  [
-   "Martin Laird",
-   0.015,
-   null,
-   "\u2014"
-  ],
-  [
-   "Adam Schenk",
-   0.0144,
-   null,
-   "\u2014"
-  ],
-  [
-   "Shad Tuten",
-   0.0137,
-   null,
-   "\u2014"
-  ],
-  [
-   "Troy Merritt",
-   0.0135,
-   null,
-   "\u2014"
-  ],
-  [
-   "Jeremy Paul",
-   0.0133,
-   0.005681818181818182,
-   "+17500 (draftkings)"
-  ],
-  [
-   "Henrik Norlander",
-   0.0128,
-   null,
-   "\u2014"
-  ],
-  [
-   "Jonathan Byrd",
-   0.0126,
-   null,
-   "\u2014"
-  ],
-  [
-   "Luke List",
-   0.0112,
-   null,
-   "\u2014"
-  ],
-  [
-   "Pontus Nyholm",
-   0.0104,
-   0.005681818181818182,
-   "+17500 (skybet)"
-  ],
-  [
-   "Brendon Todd",
-   0.0086,
-   null,
-   "\u2014"
-  ],
-  [
-   "Harry Higgs",
-   0.0084,
-   null,
-   "\u2014"
-  ],
-  [
-   "Marcelo Rozo",
-   0.0083,
-   null,
-   "\u2014"
-  ],
-  [
-   "Cameron Champ",
-   0.0067,
-   null,
-   "\u2014"
-  ],
-  [
-   "Matt Atkins",
-   0.0066,
-   null,
-   "\u2014"
-  ],
-  [
-   "Jimmy Stanger",
-   0.0056,
-   null,
-   "\u2014"
-  ],
-  [
-   "Kevin Kisner",
-   0.0052,
-   null,
-   "\u2014"
-  ],
-  [
-   "Nicholas Lindheim",
-   0.0051,
-   null,
-   "\u2014"
-  ],
-  [
-   "Camilo Villegas",
-   0.0045,
-   null,
-   "\u2014"
-  ],
-  [
-   "Austin Cook",
-   0.0043,
-   null,
-   "\u2014"
-  ],
-  [
-   "Tyler Collet",
-   0.0022,
-   null,
-   "\u2014"
-  ],
-  [
-   "David Lingmerth",
-   0.0016,
-   null,
-   "\u2014"
-  ],
-  [
-   "Robert Streb",
-   0.0015,
-   null,
-   "\u2014"
-  ],
-  [
-   "Christo Lamprecht",
-   0.0011,
-   null,
-   "\u2014"
-  ],
-  [
-   "Jeff Overton",
-   0.0008,
-   null,
-   "\u2014"
-  ],
-  [
-   "Calen Sanderson",
-   0.0001,
-   null,
-   "\u2014"
-  ],
-  [
-   "Ryan Brehm",
-   0.0001,
-   null,
-   "\u2014"
-  ],
-  [
-   "Muzzy Donohue",
-   0.0,
-   null,
-   "\u2014"
-  ],
-  [
-   "Francisco Bide",
-   0.0,
-   null,
-   "\u2014"
-  ]
- ],
- "W20": [
-  [
-   "Ben James",
-   0.3853,
-   0.09259259259259259,
-   "+980 (draftkings)"
-  ],
-  [
-   "Doug Ghim",
-   0.3778,
-   0.273972602739726,
-   "+265 (draftkings)"
-  ],
-  [
-   "Brian Harman",
-   0.3661,
-   null,
-   "\u2014"
-  ],
-  [
-   "Jordan Smith",
-   0.3391,
-   0.2702702702702703,
-   "+270 (draftkings)"
-  ],
-  [
-   "Keith Mitchell",
-   0.3373,
-   0.28169014084507044,
-   "+255 (draftkings)"
-  ],
-  [
-   "Blades Brown",
-   0.3207,
-   null,
-   "\u2014"
-  ],
-  [
-   "Jackson Koivun",
-   0.3162,
-   0.9,
-   "-900 (draftkings)"
-  ],
-  [
-   "Michael Brennan",
-   0.3153,
-   0.42016806722689076,
-   "+138 (draftkings)"
-  ],
-  [
-   "Maverick McNealy",
-   0.2964,
-   0.3937007874015748,
-   "+154 (draftkings)"
-  ],
-  [
-   "Michael Thorbjornsen",
-   0.2955,
-   0.9859154929577465,
-   "-7000 (draftkings)"
-  ],
-  [
-   "Matt Wallace",
-   0.2924,
-   null,
-   "\u2014"
-  ],
-  [
-   "Ben Kohles",
-   0.2902,
-   0.1388888888888889,
-   "+620 (draftkings)"
-  ],
-  [
-   "Harry Hall",
-   0.2823,
-   0.5192307692307693,
-   "-108 (draftkings)"
-  ],
-  [
-   "Mac Meissner",
-   0.2752,
-   null,
-   "\u2014"
-  ],
-  [
-   "Austin Smotherman",
-   0.2722,
-   null,
-   "\u2014"
-  ],
-  [
-   "J.T. Poston",
-   0.272,
-   0.5348837209302325,
-   "-115 (draftkings)"
-  ],
-  [
-   "Chris Kirk",
-   0.2713,
-   0.23529411764705882,
-   "+325 (draftkings)"
-  ],
-  [
-   "Andrew Novak",
-   0.2677,
-   0.013157894736842105,
-   "+7500 (skybet)"
-  ],
-  [
-   "Denny McCarthy",
-   0.2588,
-   0.125,
-   "+700 (draftkings)"
-  ],
-  [
-   "Pierceson Coody",
-   0.2567,
-   0.36363636363636365,
-   "+175 (draftkings)"
-  ],
-  [
-   "Kristoffer Ventura",
-   0.2532,
-   0.3816793893129771,
-   "+162 (draftkings)"
-  ],
-  [
-   "Keegan Bradley",
-   0.2525,
-   0.136986301369863,
-   "+630 (draftkings)"
-  ],
-  [
-   "Zac Blair",
-   0.2488,
-   0.013157894736842105,
-   "+7500 (skybet)"
-  ],
-  [
-   "Christiaan Bezuidenhout",
-   0.2485,
-   0.33557046979865773,
-   "+198 (draftkings)"
-  ],
-  [
-   "Eric Cole",
-   0.2468,
-   null,
-   "\u2014"
-  ],
-  [
-   "Harris English",
-   0.2297,
-   0.6621621621621622,
-   "-196 (draftkings)"
-  ],
-  [
-   "Ricky Castillo",
-   0.2279,
-   0.7619047619047619,
-   "-320 (draftkings)"
-  ],
-  [
-   "Sami Valimaki",
-   0.2273,
-   0.7674418604651163,
-   "-330 (draftkings)"
-  ],
-  [
-   "Zach Bauchou",
-   0.2262,
-   null,
-   "\u2014"
-  ],
-  [
-   "Mackenzie Hughes",
-   0.2246,
-   null,
-   "\u2014"
-  ],
-  [
-   "Jackson Suber",
-   0.215,
-   null,
-   "\u2014"
-  ],
-  [
-   "Bud Cauley",
-   0.2129,
-   null,
-   "\u2014"
-  ],
-  [
-   "Sam Stevens",
-   0.2114,
-   null,
-   "\u2014"
-  ],
-  [
-   "Alex Smalley",
-   0.2107,
-   null,
-   "\u2014"
-  ],
-  [
-   "Johnny Keefer",
-   0.2099,
-   null,
-   "\u2014"
-  ],
-  [
-   "Davis Thompson",
-   0.2083,
-   0.6268656716417911,
-   "-168 (draftkings)"
-  ],
-  [
-   "Ryo Hisatsune",
-   0.1996,
-   0.023255813953488372,
-   "+4200 (draftkings)"
-  ],
-  [
-   "Rico Hoey",
-   0.1972,
-   null,
-   "\u2014"
-  ],
-  [
-   "Max McGreevy",
-   0.1966,
-   0.9047619047619048,
-   "-950 (draftkings)"
-  ],
-  [
-   "Rasmus Neergaard-Petersen",
-   0.1952,
-   0.84,
-   "-525 (draftkings)"
-  ],
-  [
-   "Chad Ramey",
-   0.1939,
-   0.46511627906976744,
-   "+115 (draftkings)"
-  ],
-  [
-   "Steven Fisk",
-   0.1929,
-   0.20618556701030927,
-   "+385 (draftkings)"
-  ],
-  [
-   "Billy Horschel",
-   0.1912,
-   null,
-   "\u2014"
-  ],
-  [
-   "Emiliano Grillo",
-   0.1902,
-   0.45454545454545453,
-   "+120 (draftkings)"
-  ],
-  [
-   "Austin Eckroat",
-   0.1897,
-   null,
-   "\u2014"
-  ],
-  [
-   "David Ford",
-   0.1827,
-   0.6183206106870229,
-   "-162 (draftkings)"
-  ],
-  [
-   "Joel Dahmen",
-   0.1798,
-   0.30303030303030304,
-   "+230 (draftkings)"
-  ],
-  [
-   "Lee Hodges",
-   0.1788,
-   0.17699115044247787,
-   "+465 (draftkings)"
-  ],
-  [
-   "Sepp Straka",
-   0.1783,
-   null,
-   "\u2014"
-  ],
-  [
-   "Neal Shipley",
-   0.1772,
-   0.3225806451612903,
-   "+210 (draftkings)"
-  ],
-  [
-   "Brooks Koepka",
-   0.177,
-   0.6598639455782312,
-   "-194 (draftkings)"
-  ],
-  [
-   "Max Greyserman",
-   0.1768,
-   0.9523809523809523,
-   "-2000 (draftkings)"
-  ],
-  [
-   "Trace Crowe",
-   0.1747,
-   null,
-   "\u2014"
-  ],
-  [
-   "Andrew Putnam",
-   0.1691,
-   0.28169014084507044,
-   "+255 (draftkings)"
-  ],
-  [
-   "Erik Van Rooyen",
-   0.1668,
-   null,
-   "\u2014"
-  ],
-  [
-   "John Parry",
-   0.1594,
-   null,
-   "\u2014"
-  ],
-  [
-   "Ben Silverman",
-   0.1572,
-   0.013157894736842105,
-   "+7500 (skybet)"
-  ],
-  [
-   "Kevin Roy",
-   0.1565,
-   null,
-   "\u2014"
-  ],
-  [
-   "Marco Penge",
-   0.1478,
-   0.9047619047619048,
-   "-950 (draftkings)"
-  ],
-  [
-   "Haotong Li",
-   0.1427,
-   0.8947368421052632,
-   "-850 (draftkings)"
-  ],
-  [
-   "Luke Clanton",
-   0.1424,
-   null,
-   "\u2014"
-  ],
-  [
-   "Rasmus Hojgaard",
-   0.1415,
-   0.9705882352941176,
-   "-3300 (draftkings)"
-  ],
-  [
-   "Chandler Phillips",
-   0.1407,
-   0.2857142857142857,
-   "+250 (draftkings)"
-  ],
-  [
-   "Taylor Moore",
-   0.1401,
-   0.17857142857142858,
-   "+460 (draftkings)"
-  ],
-  [
-   "Zecheng Dou",
-   0.1393,
-   0.013157894736842105,
-   "+7500 (skybet)"
-  ],
-  [
-   "Tony Finau",
-   0.1352,
-   null,
-   "\u2014"
-  ],
-  [
-   "Takumi Kanaya",
-   0.1346,
-   null,
-   "\u2014"
-  ],
-  [
-   "Karl Vilips",
-   0.1345,
+   "Xander Schauffele",
+   0.0743,
    0.09615384615384616,
    "+940 (draftkings)"
   ],
   [
-   "Patrick Fishburn",
-   0.1302,
-   null,
-   "\u2014"
-  ],
-  [
-   "Paul Peterson",
-   0.1298,
-   null,
-   "\u2014"
-  ],
-  [
-   "Patrick Rodgers",
-   0.1255,
-   null,
-   "\u2014"
-  ],
-  [
-   "John VanDerLaan",
-   0.1217,
-   0.5535714285714286,
-   "-124 (draftkings)"
-  ],
-  [
-   "Kevin Streelman",
-   0.1216,
-   null,
-   "\u2014"
-  ],
-  [
-   "Hayden Springer",
-   0.121,
-   0.09090909090909091,
-   "+1000 (draftkings)"
-  ],
-  [
-   "Carson Young",
-   0.1194,
-   0.5327102803738317,
-   "-114 (draftkings)"
-  ],
-  [
-   "Matthieu Pavon",
-   0.1184,
-   0.08,
-   "+1150 (draftkings)"
-  ],
-  [
-   "Taylor Pendrith",
-   0.1175,
-   0.2777777777777778,
-   "+260 (draftkings)"
-  ],
-  [
-   "A.J. Ewart",
-   0.1175,
-   null,
-   "\u2014"
-  ],
-  [
-   "Brice Garnett",
-   0.115,
-   0.013157894736842105,
-   "+7500 (skybet)"
-  ],
-  [
-   "Adrien Dumont De Chassart",
-   0.1138,
-   0.8,
-   "-400 (draftkings)"
-  ],
-  [
-   "Lucas Glover",
-   0.1127,
-   null,
-   "\u2014"
-  ],
-  [
-   "Mark Hubbard",
-   0.1022,
-   0.23255813953488372,
-   "+330 (draftkings)"
-  ],
-  [
-   "Greyson Sigg",
-   0.1009,
-   null,
-   "\u2014"
-  ],
-  [
-   "Webb Simpson",
-   0.0951,
-   null,
-   "\u2014"
-  ],
-  [
-   "Dylan Wu",
-   0.0933,
-   null,
-   "\u2014"
-  ],
-  [
-   "Ben Martin",
-   0.093,
-   null,
-   "\u2014"
-  ],
-  [
-   "Jesper Svensson",
-   0.0919,
-   0.0425531914893617,
-   "+2250 (draftkings)"
-  ],
-  [
-   "Justin Lower",
-   0.0906,
-   null,
-   "\u2014"
-  ],
-  [
-   "Michael Johnson",
-   0.09,
-   null,
-   "\u2014"
-  ],
-  [
-   "Matt Kuchar",
-   0.0895,
-   null,
-   "\u2014"
-  ],
-  [
-   "Tyler Duncan",
-   0.0862,
-   null,
-   "\u2014"
-  ],
-  [
-   "Peter Malnati",
-   0.0853,
-   null,
-   "\u2014"
-  ],
-  [
-   "David Lipsky",
-   0.0844,
-   null,
-   "\u2014"
-  ],
-  [
-   "Adam Svensson",
-   0.0844,
-   null,
-   "\u2014"
-  ],
-  [
-   "Davis Chatfield",
-   0.0831,
-   0.013157894736842105,
-   "+7500 (skybet)"
-  ],
-  [
-   "Chandler Blanchet",
-   0.0826,
-   null,
-   "\u2014"
-  ],
-  [
-   "Will Gordon",
-   0.0814,
-   null,
-   "\u2014"
-  ],
-  [
-   "Gordon Sargent",
-   0.0808,
-   null,
-   "\u2014"
-  ],
-  [
-   "Patton Kizzire",
-   0.0759,
-   0.21739130434782608,
-   "+360 (draftkings)"
-  ],
-  [
-   "Adam Hadwin",
-   0.0732,
-   null,
-   "\u2014"
-  ],
-  [
-   "Garrick Higgo",
-   0.073,
-   0.013157894736842105,
-   "+7500 (skybet)"
-  ],
-  [
-   "Vince Whaley",
-   0.0726,
-   0.11627906976744186,
-   "+760 (draftkings)"
-  ],
-  [
-   "Hank Lebioda",
-   0.0716,
-   0.2127659574468085,
-   "+370 (draftkings)"
-  ],
-  [
-   "Rafael Campos",
-   0.0676,
-   null,
-   "\u2014"
-  ],
-  [
-   "Kensei Hirata",
-   0.0664,
-   0.013157894736842105,
-   "+7500 (skybet)"
-  ],
-  [
-   "Adrien Saddier",
-   0.0641,
-   null,
-   "\u2014"
-  ],
-  [
-   "Joe Highsmith",
-   0.0623,
-   null,
-   "\u2014"
-  ],
-  [
-   "Alejandro Tosti",
+   "Si Woo Kim",
    0.0581,
-   null,
-   "\u2014"
+   0.07272727272727272,
+   "+1275 (draftkings)"
   ],
   [
-   "Jeffrey Kang",
-   0.0571,
-   null,
-   "\u2014"
+   "Cameron Young",
+   0.058,
+   0.08888888888888889,
+   "+1025 (draftkings)"
   ],
   [
-   "Davis Riley",
-   0.0562,
-   0.23255813953488372,
-   "+330 (draftkings)"
+   "Sam Burns",
+   0.0567,
+   0.07692307692307693,
+   "+1200 (draftkings)"
   ],
   [
-   "S.Y. Noh",
-   0.0562,
-   0.013157894736842105,
-   "+7500 (skybet)"
+   "J.J. Spaun",
+   0.0551,
+   0.05555555555555555,
+   "+1700 (draftkings)"
   ],
   [
-   "Aaron Wise",
-   0.0522,
-   null,
-   "\u2014"
+   "Matt Fitzpatrick",
+   0.0521,
+   0.06779661016949153,
+   "+1375 (draftkings)"
   ],
   [
-   "Rikuya Hoshino",
-   0.0505,
-   null,
-   "\u2014"
+   "Chris Gotterup",
+   0.0518,
+   0.06896551724137931,
+   "+1350 (draftkings)"
   ],
   [
-   "Nick Dunlap",
+   "Tom Kim",
    0.049,
-   0.21739130434782608,
-   "+360 (draftkings)"
+   0.05405405405405406,
+   "+1750 (draftkings)"
   ],
   [
-   "David Skinns",
-   0.0471,
-   null,
-   "\u2014"
+   "Ryan Gerard",
+   0.0465,
+   0.05405405405405406,
+   "+1750 (draftkings)"
   ],
   [
-   "Cam Davis",
-   0.047,
-   null,
-   "\u2014"
+   "Justin Thomas",
+   0.0455,
+   0.06779661016949153,
+   "+1375 (draftkings)"
   ],
   [
-   "Danny Walker",
-   0.046,
-   0.11764705882352941,
-   "+750 (draftkings)"
+   "Jacob Bridgeman",
+   0.0415,
+   0.05263157894736842,
+   "+1800 (draftkings)"
   ],
   [
-   "Nick Hardy",
-   0.0435,
+   "Hideki Matsuyama",
+   0.0375,
+   0.047619047619047616,
+   "+2000 (draftkings)"
+  ],
+  [
+   "Robert MacIntyre",
+   0.0357,
+   0.05128205128205128,
+   "+1850 (draftkings)"
+  ],
+  [
+   "Michael Brennan",
+   0.0306,
+   0.045454545454545456,
+   "+2100 (draftkings)"
+  ],
+  [
+   "Keegan Bradley",
+   0.0237,
+   0.03125,
+   "+3100 (draftkings)"
+  ],
+  [
+   "Akshay Bhatia",
+   0.0162,
+   0.024390243902439025,
+   "+4000 (draftkings)"
+  ],
+  [
+   "Rickie Fowler",
+   0.0132,
+   0.02040816326530612,
+   "+4800 (draftkings)"
+  ],
+  [
+   "Sepp Straka",
+   0.0113,
+   0.023255813953488372,
+   "+4200 (draftkings)"
+  ],
+  [
+   "Tiger Woods",
+   0.0001,
+   0.012658227848101266,
+   "+7800 (draftkings)"
+  ]
+ ],
+ "W5": [
+  [
+   "Scottie Scheffler",
+   0.6293,
+   0.726027397260274,
+   "-265 (draftkings)"
+  ],
+  [
+   "Xander Schauffele",
+   0.3578,
+   0.4,
+   "+150 (draftkings)"
+  ],
+  [
+   "Cameron Young",
+   0.3092,
+   0.3787878787878788,
+   "+164 (draftkings)"
+  ],
+  [
+   "Si Woo Kim",
+   0.307,
+   0.3448275862068966,
+   "+190 (draftkings)"
+  ],
+  [
+   "Chris Gotterup",
+   0.2941,
+   0.32786885245901637,
+   "+205 (draftkings)"
+  ],
+  [
+   "Matt Fitzpatrick",
+   0.2879,
+   0.3333333333333333,
+   "+200 (draftkings)"
+  ],
+  [
+   "J.J. Spaun",
+   0.2878,
+   0.2857142857142857,
+   "+250 (draftkings)"
+  ],
+  [
+   "Sam Burns",
+   0.2872,
+   0.352112676056338,
+   "+184 (draftkings)"
+  ],
+  [
+   "Tom Kim",
+   0.2838,
+   0.2898550724637681,
+   "+245 (draftkings)"
+  ],
+  [
+   "Justin Thomas",
+   0.2683,
+   0.32786885245901637,
+   "+205 (draftkings)"
+  ],
+  [
+   "Ryan Gerard",
+   0.2597,
+   0.2857142857142857,
+   "+250 (draftkings)"
+  ],
+  [
+   "Jacob Bridgeman",
+   0.2479,
+   0.28169014084507044,
+   "+255 (draftkings)"
+  ],
+  [
+   "Robert MacIntyre",
+   0.2262,
+   0.2702702702702703,
+   "+270 (draftkings)"
+  ],
+  [
+   "Hideki Matsuyama",
+   0.2244,
+   0.2597402597402597,
+   "+285 (draftkings)"
+  ],
+  [
+   "Michael Brennan",
+   0.2092,
+   0.24390243902439024,
+   "+310 (draftkings)"
+  ],
+  [
+   "Keegan Bradley",
+   0.1728,
    0.19801980198019803,
    "+405 (draftkings)"
   ],
   [
-   "Stefano Mazzoli",
-   0.0424,
-   null,
-   "\u2014"
+   "Akshay Bhatia",
+   0.1301,
+   0.16666666666666666,
+   "+500 (draftkings)"
   ],
   [
-   "Martin Laird",
-   0.0415,
-   null,
-   "\u2014"
+   "Rickie Fowler",
+   0.1093,
+   0.14705882352941177,
+   "+580 (draftkings)"
   ],
   [
-   "Adam Schenk",
-   0.0384,
-   null,
-   "\u2014"
+   "Sepp Straka",
+   0.1032,
+   0.15873015873015872,
+   "+530 (draftkings)"
   ],
   [
-   "Jonathan Byrd",
-   0.0374,
-   null,
-   "\u2014"
+   "Tiger Woods",
+   0.0048,
+   0.11235955056179775,
+   "+790 (draftkings)"
+  ]
+ ],
+ "W10": [
+  [
+   "Scottie Scheffler",
+   0.8431,
+   0.9090909090909091,
+   "-1000 (draftkings)"
   ],
   [
-   "Troy Merritt",
-   0.0374,
-   null,
-   "\u2014"
+   "Xander Schauffele",
+   0.639,
+   0.6875,
+   "-220 (draftkings)"
   ],
   [
-   "Jeremy Paul",
-   0.0373,
-   0.04878048780487805,
-   "+1950 (draftkings)"
+   "Cameron Young",
+   0.606,
+   0.6644295302013423,
+   "-198 (draftkings)"
   ],
   [
-   "Henrik Norlander",
+   "Si Woo Kim",
+   0.5913,
+   0.6402877697841727,
+   "-178 (draftkings)"
+  ],
+  [
+   "Tom Kim",
+   0.5735,
+   0.5798319327731093,
+   "-138 (draftkings)"
+  ],
+  [
+   "Chris Gotterup",
+   0.5735,
+   0.6124031007751938,
+   "-158 (draftkings)"
+  ],
+  [
+   "Sam Burns",
+   0.5703,
+   0.6402877697841727,
+   "-178 (draftkings)"
+  ],
+  [
+   "J.J. Spaun",
+   0.5646,
+   0.5726495726495726,
+   "-134 (draftkings)"
+  ],
+  [
+   "Matt Fitzpatrick",
+   0.561,
+   0.6268656716417911,
+   "-168 (draftkings)"
+  ],
+  [
+   "Justin Thomas",
+   0.5474,
+   0.6153846153846154,
+   "-160 (draftkings)"
+  ],
+  [
+   "Ryan Gerard",
+   0.536,
+   0.5726495726495726,
+   "-134 (draftkings)"
+  ],
+  [
+   "Jacob Bridgeman",
+   0.5202,
+   0.5652173913043478,
+   "-130 (draftkings)"
+  ],
+  [
+   "Robert MacIntyre",
+   0.496,
+   0.5535714285714286,
+   "-124 (draftkings)"
+  ],
+  [
+   "Hideki Matsuyama",
+   0.4929,
+   0.5412844036697247,
+   "-118 (draftkings)"
+  ],
+  [
+   "Michael Brennan",
+   0.4699,
+   0.5145631067961165,
+   "-106 (draftkings)"
+  ],
+  [
+   "Keegan Bradley",
+   0.4236,
+   0.45871559633027525,
+   "+118 (draftkings)"
+  ],
+  [
+   "Akshay Bhatia",
+   0.3459,
+   0.4065040650406504,
+   "+146 (draftkings)"
+  ],
+  [
+   "Rickie Fowler",
+   0.3143,
+   0.37593984962406013,
+   "+166 (draftkings)"
+  ],
+  [
+   "Sepp Straka",
+   0.2945,
+   0.390625,
+   "+156 (draftkings)"
+  ],
+  [
+   "Tiger Woods",
    0.037,
+   0.32786885245901637,
+   "+205 (draftkings)"
+  ]
+ ],
+ "W20": [
+  [
+   "Scottie Scheffler",
+   1.0,
    null,
    "\u2014"
   ],
   [
-   "Shad Tuten",
-   0.035,
+   "Xander Schauffele",
+   1.0,
    null,
    "\u2014"
   ],
   [
-   "Pontus Nyholm",
-   0.0319,
-   0.013157894736842105,
-   "+7500 (skybet)"
-  ],
-  [
-   "Marcelo Rozo",
-   0.0279,
+   "Cameron Young",
+   1.0,
    null,
    "\u2014"
   ],
   [
-   "Harry Higgs",
-   0.0274,
+   "Si Woo Kim",
+   1.0,
    null,
    "\u2014"
   ],
   [
-   "Brendon Todd",
-   0.027,
+   "Matt Fitzpatrick",
+   1.0,
    null,
    "\u2014"
   ],
   [
-   "Luke List",
-   0.0257,
+   "J.J. Spaun",
+   1.0,
    null,
    "\u2014"
   ],
   [
-   "Cameron Champ",
-   0.0211,
+   "Tom Kim",
+   1.0,
    null,
    "\u2014"
   ],
   [
-   "Matt Atkins",
-   0.0209,
+   "Sam Burns",
+   1.0,
    null,
    "\u2014"
   ],
   [
-   "Kevin Kisner",
-   0.0206,
+   "Chris Gotterup",
+   1.0,
    null,
    "\u2014"
   ],
   [
-   "Jimmy Stanger",
-   0.0202,
+   "Justin Thomas",
+   1.0,
    null,
    "\u2014"
   ],
   [
-   "Camilo Villegas",
-   0.0172,
+   "Ryan Gerard",
+   1.0,
    null,
    "\u2014"
   ],
   [
-   "Nicholas Lindheim",
-   0.0166,
+   "Jacob Bridgeman",
+   1.0,
    null,
    "\u2014"
   ],
   [
-   "Austin Cook",
-   0.0151,
+   "Hideki Matsuyama",
+   1.0,
    null,
    "\u2014"
   ],
   [
-   "Tyler Collet",
-   0.0078,
+   "Robert MacIntyre",
+   1.0,
    null,
    "\u2014"
   ],
   [
-   "Christo Lamprecht",
-   0.0076,
+   "Michael Brennan",
+   1.0,
    null,
    "\u2014"
   ],
   [
-   "Robert Streb",
-   0.0063,
+   "Keegan Bradley",
+   1.0,
    null,
    "\u2014"
   ],
   [
-   "David Lingmerth",
-   0.0053,
+   "Akshay Bhatia",
+   1.0,
    null,
    "\u2014"
   ],
   [
-   "Jeff Overton",
-   0.0035,
+   "Rickie Fowler",
+   1.0,
    null,
    "\u2014"
   ],
   [
-   "Ryan Brehm",
-   0.0007,
+   "Sepp Straka",
+   1.0,
    null,
    "\u2014"
   ],
   [
-   "Calen Sanderson",
-   0.0006,
-   null,
-   "\u2014"
-  ],
-  [
-   "Muzzy Donohue",
-   0.0,
-   null,
-   "\u2014"
-  ],
-  [
-   "Francisco Bide",
-   0.0,
+   "Tiger Woods",
+   1.0,
    null,
    "\u2014"
   ]
