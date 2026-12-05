@@ -3,7 +3,7 @@
   "event": "Hero World Challenge",
   "course": "Albany GC",
   "players": 20,
-  "generated": "2026-12-04 20:26:34",
+  "generated": "2026-12-05 02:36:00",
   "source": "DataGolf projections (Path A) + sim_engine.py for model% [round_matchups] + edge_engine (in-pipeline)",
   "draw_bias": null,
   "ev_threshold": 3.0
@@ -244,59 +244,40 @@
  ],
  "M": [
   [
-   "J.J. Spaun",
-   "Cameron Young",
-   "?",
-   0.496,
-   0.49019607843137253,
-   "+104 (draftkings)",
-   "-130 (draftkings)",
-   0.4644588045234249,
-   0.1,
-   10,
-   48.84,
-   8,
-   1.18,
-   2.4,
-   0.76,
-   "none",
-   "No edge"
-  ],
-  [
-   "Keegan Bradley",
+   "Tiger Woods",
    "Robert MacIntyre",
    "?",
-   0.4758,
-   0.49504950495049505,
-   "+102 (draftkings)",
-   "-128 (draftkings)",
-   0.46859585662610986,
-   0.3,
-   10,
-   47.05,
+   0.2648,
+   0.22727272727272727,
+   "+340 (draftkings)",
+   "-430 (draftkings)",
+   0.21882741535920724,
+   2.8,
    8,
-   -3.89,
-   0.19,
-   0.53,
+   24.09,
+   6,
+   16.51,
+   2.2,
+   2.39,
    "none",
    "No edge"
   ],
   [
-   "Tiger Woods",
-   "Justin Thomas",
+   "J.J. Spaun",
+   "Matt Fitzpatrick",
    "?",
-   0.248,
-   0.2702702702702703,
-   "+270 (draftkings)",
-   "-350 (draftkings)",
-   0.25787965616045844,
-   3.0,
-   9,
-   74.22,
-   7,
-   -3.31,
+   0.4992,
+   0.504950495049505,
+   "-102 (draftkings)",
+   "-122 (draftkings)",
+   0.4788529859583826,
    0.0,
-   0.98,
+   8,
+   50.13,
+   6,
+   -1.14,
+   2.24,
+   -0.21,
    "none",
    "No edge"
   ],
@@ -304,75 +285,75 @@
    "Hideki Matsuyama",
    "Si Woo Kim",
    "?",
-   0.4655,
-   0.4878048780487805,
-   "+105 (draftkings)",
-   "-132 (draftkings)",
-   0.4615996816553919,
+   0.4669,
+   0.47619047619047616,
+   "+110 (draftkings)",
+   "-138 (draftkings)",
+   0.45092838196286467,
    0.4,
-   10,
-   46.8,
    8,
-   -4.57,
-   0.64,
-   -0.25,
+   45.86,
+   6,
+   -1.95,
+   0.77,
+   0.83,
    "none",
    "No edge"
   ],
   [
    "Akshay Bhatia",
-   "Jacob Bridgeman",
-   "?",
-   0.4391,
-   0.46296296296296297,
-   "+116 (draftkings)",
-   "-146 (draftkings)",
-   0.43822146216331764,
-   0.7,
-   9,
-   44.49,
-   7,
-   -5.15,
-   0.67,
-   -0.58,
-   "none",
-   "No edge"
-  ],
-  [
-   "Tom Kim",
    "Chris Gotterup",
    "?",
-   0.4952,
-   0.5192307692307693,
-   "-108 (draftkings)",
-   "-118 (draftkings)",
-   0.4896023956080519,
-   0.0,
-   10,
-   51.19,
+   0.4214,
+   0.43859649122807015,
+   "+128 (draftkings)",
+   "-162 (draftkings)",
+   0.41497719209325895,
+   0.9,
    8,
-   -4.63,
-   2.23,
-   -1.67,
+   42.51,
+   6,
+   -3.92,
+   1.01,
+   -0.37,
    "none",
    "No edge"
   ],
   [
-   "Matt Fitzpatrick",
-   "Xander Schauffele",
+   "Sepp Straka",
+   "Cameron Young",
    "?",
-   0.4726,
-   0.504950495049505,
-   "-102 (draftkings)",
-   "-122 (draftkings)",
-   0.4788529859583826,
-   0.3,
-   10,
-   52.86,
+   0.3935,
+   0.4132231404958678,
+   "+142 (draftkings)",
+   "-180 (draftkings)",
+   0.3912800447177194,
+   1.2,
    8,
-   -4.03,
-   0.74,
-   -0.12,
+   37.22,
+   6,
+   -4.77,
+   -1.91,
+   2.13,
+   "none",
+   "No edge"
+  ],
+  [
+   "Keegan Bradley",
+   "Ryan Gerard",
+   "?",
+   0.4595,
+   0.4854368932038835,
+   "+106 (draftkings)",
+   "-134 (draftkings)",
+   0.4587875460748177,
+   0.5,
+   8,
+   45.95,
+   6,
+   -5.34,
+   0.07,
+   -0.0,
    "none",
    "No edge"
   ],
@@ -380,56 +361,75 @@
    "Rickie Fowler",
    "Michael Brennan",
    "?",
-   0.4412,
+   0.4419,
    0.47619047619047616,
    "+110 (draftkings)",
    "-138 (draftkings)",
    0.45092838196286467,
    0.6,
-   10,
-   55.25,
    8,
-   -3.63,
-   0.35,
-   0.63,
+   55.61,
+   6,
+   -3.75,
+   0.71,
+   0.2,
    "none",
    "No edge"
   ],
   [
-   "Sepp Straka",
-   "Ryan Gerard",
+   "Justin Thomas",
+   "Tom Kim",
    "?",
-   0.4051,
-   0.45045045045045046,
-   "+122 (draftkings)",
-   "-154 (draftkings)",
-   0.4262603208699738,
-   1.0,
-   10,
-   58.45,
+   0.4859,
+   0.5327102803738317,
+   "-114 (draftkings)",
+   "-110 (draftkings)",
+   0.5042122999157539,
+   0.1,
    8,
-   -1.88,
-   1.08,
-   1.04,
+   51.24,
+   6,
+   -1.85,
+   1.66,
+   0.17,
    "none",
    "No edge"
+  ],
+  [
+   "Sam Burns",
+   "Jacob Bridgeman",
+   "?",
+   0.5131,
+   0.5689655172413793,
+   "-132 (draftkings)",
+   "+106 (draftkings)",
+   0.5396094618193364,
+   0.2,
+   8,
+   45.53,
+   6,
+   0.3,
+   -0.51,
+   3.16,
+   "model",
+   "Model vs market"
   ],
   [
    "Scottie Scheffler",
-   "Sam Burns",
+   "Xander Schauffele",
    "?",
-   0.6267,
-   0.6774193548387096,
-   "-210 (draftkings)",
-   "+166 (draftkings)",
-   0.6431038452682477,
-   1.4,
-   10,
-   35.53,
-   8,
-   -0.7,
-   -0.16,
-   1.8,
+   0.5959,
+   0.6575342465753424,
+   "-192 (draftkings)",
+   "+154 (draftkings)",
+   0.625487379437718,
+   1.1,
+   9,
+   38.93,
+   7,
+   2.64,
+   1.48,
+   1.48,
    "none",
    "No edge"
   ]
@@ -438,366 +438,366 @@
   [
    "Scottie Scheffler",
    0.2431,
-   0.37593984962406013,
-   "+166 (draftkings)"
+   0.5652173913043478,
+   "-130 (draftkings)"
   ],
   [
    "Xander Schauffele",
    0.0743,
-   0.18518518518518517,
-   "+440 (draftkings)"
+   0.19607843137254902,
+   "+410 (draftkings)"
   ],
   [
    "Si Woo Kim",
    0.0581,
-   0.03333333333333333,
-   "+2900 (draftkings)"
+   0.043478260869565216,
+   "+2200 (draftkings)"
   ],
   [
    "Cameron Young",
    0.058,
-   0.0425531914893617,
-   "+2250 (draftkings)"
+   0.03225806451612903,
+   "+3000 (draftkings)"
   ],
   [
    "Sam Burns",
    0.0567,
-   0.11764705882352941,
-   "+750 (draftkings)"
+   0.04878048780487805,
+   "+1950 (draftkings)"
   ],
   [
    "J.J. Spaun",
    0.0551,
-   0.027777777777777776,
-   "+3500 (draftkings)"
+   0.0970873786407767,
+   "+930 (draftkings)"
   ],
   [
    "Matt Fitzpatrick",
    0.0521,
-   0.20408163265306123,
-   "+390 (draftkings)"
+   0.07142857142857142,
+   "+1300 (draftkings)"
   ],
   [
    "Chris Gotterup",
    0.0518,
-   0.007936507936507936,
-   "+12500 (draftkings)"
+   0.001996007984031936,
+   "+50000 (draftkings)"
   ],
   [
    "Tom Kim",
    0.049,
-   0.009433962264150943,
-   "+10500 (draftkings)"
+   0.0001999600079984003,
+   "+500000 (draftkings)"
   ],
   [
    "Ryan Gerard",
    0.0465,
-   0.01694915254237288,
-   "+5800 (draftkings)"
+   0.00641025641025641,
+   "+15500 (draftkings)"
   ],
   [
    "Justin Thomas",
    0.0455,
-   0.002036659877800407,
-   "+49000 (draftkings)"
+   0.0001999600079984003,
+   "+500000 (draftkings)"
   ],
   [
    "Jacob Bridgeman",
    0.0415,
-   0.002932551319648094,
-   "+34000 (draftkings)"
+   0.0196078431372549,
+   "+5000 (draftkings)"
   ],
   [
    "Hideki Matsuyama",
    0.0375,
-   0.03571428571428571,
-   "+2700 (draftkings)"
+   0.029411764705882353,
+   "+3300 (draftkings)"
   ],
   [
    "Robert MacIntyre",
    0.0357,
-   0.014925373134328358,
-   "+6600 (draftkings)"
+   0.0001999600079984003,
+   "+500000 (draftkings)"
   ],
   [
    "Michael Brennan",
    0.0306,
-   0.05,
-   "+1900 (draftkings)"
+   0.005847953216374269,
+   "+17000 (draftkings)"
   ],
   [
    "Keegan Bradley",
    0.0237,
-   0.009900990099009901,
-   "+10000 (draftkings)"
+   0.004149377593360996,
+   "+24000 (draftkings)"
   ],
   [
    "Akshay Bhatia",
    0.0162,
-   0.0010799136069114472,
-   "+92500 (draftkings)"
+   0.0006246096189881324,
+   "+160000 (draftkings)"
   ],
   [
    "Rickie Fowler",
    0.0132,
-   0.02631578947368421,
-   "+3700 (draftkings)"
+   0.0013774104683195593,
+   "+72500 (draftkings)"
   ],
   [
    "Sepp Straka",
    0.0113,
-   0.00684931506849315,
-   "+14500 (draftkings)"
+   0.01098901098901099,
+   "+9000 (draftkings)"
   ],
   [
    "Tiger Woods",
    0.0001,
-   0.000444247001332741,
-   "+225000 (draftkings)"
+   0.0001999600079984003,
+   "+500000 (bet365)"
   ]
  ],
  "W5": [
   [
    "Scottie Scheffler",
    0.6293,
-   0.84,
-   "-525 (draftkings)"
+   0.9375,
+   "-1500 (draftkings)"
   ],
   [
    "Xander Schauffele",
    0.3578,
-   0.6644295302013423,
-   "-198 (draftkings)"
+   0.7619047619047619,
+   "-320 (draftkings)"
   ],
   [
    "Cameron Young",
    0.3092,
-   0.33557046979865773,
-   "+198 (draftkings)"
+   0.36496350364963503,
+   "+174 (draftkings)"
   ],
   [
    "Si Woo Kim",
    0.307,
-   0.29850746268656714,
-   "+235 (draftkings)"
+   0.43478260869565216,
+   "+130 (draftkings)"
   ],
   [
    "Chris Gotterup",
    0.2941,
-   0.11627906976744186,
-   "+760 (draftkings)"
+   0.06896551724137931,
+   "+1350 (draftkings)"
   ],
   [
    "Matt Fitzpatrick",
    0.2879,
-   0.696969696969697,
-   "-230 (draftkings)"
+   0.5412844036697247,
+   "-118 (draftkings)"
   ],
   [
    "J.J. Spaun",
    0.2878,
-   0.2631578947368421,
-   "+280 (draftkings)"
+   0.6,
+   "-150 (draftkings)"
   ],
   [
    "Sam Burns",
    0.2872,
-   0.5555555555555556,
-   "-125 (draftkings)"
+   0.45045045045045046,
+   "+122 (draftkings)"
   ],
   [
    "Tom Kim",
    0.2838,
-   0.1388888888888889,
-   "+620 (draftkings)"
+   0.009433962264150943,
+   "+10500 (draftkings)"
   ],
   [
    "Justin Thomas",
    0.2683,
-   0.04878048780487805,
-   "+1950 (draftkings)"
+   0.01098901098901099,
+   "+9000 (draftkings)"
   ],
   [
    "Ryan Gerard",
    0.2597,
-   0.19607843137254902,
-   "+410 (draftkings)"
+   0.14925373134328357,
+   "+570 (draftkings)"
   ],
   [
    "Jacob Bridgeman",
    0.2479,
-   0.0625,
-   "+1500 (draftkings)"
+   0.28169014084507044,
+   "+255 (draftkings)"
   ],
   [
    "Robert MacIntyre",
    0.2262,
-   0.17857142857142858,
-   "+460 (draftkings)"
+   0.009900990099009901,
+   "+10000 (draftkings)"
   ],
   [
    "Hideki Matsuyama",
    0.2244,
-   0.29850746268656714,
-   "+235 (draftkings)"
+   0.3472222222222222,
+   "+188 (draftkings)"
   ],
   [
    "Michael Brennan",
    0.2092,
-   0.352112676056338,
-   "+184 (draftkings)"
+   0.13333333333333333,
+   "+650 (draftkings)"
   ],
   [
    "Keegan Bradley",
    0.1728,
-   0.136986301369863,
-   "+630 (draftkings)"
+   0.10989010989010989,
+   "+810 (draftkings)"
   ],
   [
    "Akshay Bhatia",
    0.1301,
-   0.029411764705882353,
-   "+3300 (draftkings)"
+   0.03125,
+   "+3100 (draftkings)"
   ],
   [
    "Rickie Fowler",
    0.1093,
-   0.25,
-   "+300 (draftkings)"
+   0.05405405405405406,
+   "+1750 (draftkings)"
   ],
   [
    "Sepp Straka",
    0.1032,
-   0.10309278350515463,
-   "+870 (draftkings)"
+   0.1941747572815534,
+   "+415 (draftkings)"
   ],
   [
    "Tiger Woods",
    0.0048,
-   0.002036659877800407,
-   "+49000 (draftkings)"
+   0.004975124378109453,
+   "+20000 (bovada)"
   ]
  ],
  "W10": [
   [
    "Scottie Scheffler",
    0.8431,
-   0.967741935483871,
-   "-3000 (draftkings)"
+   0.9943181818181818,
+   "-17500 (draftkings)"
   ],
   [
    "Xander Schauffele",
    0.639,
-   0.9047619047619048,
-   "-950 (draftkings)"
+   0.9523809523809523,
+   "-2000 (draftkings)"
   ],
   [
    "Cameron Young",
    0.606,
-   0.6875,
-   "-220 (draftkings)"
+   0.7619047619047619,
+   "-320 (draftkings)"
   ],
   [
    "Si Woo Kim",
    0.5913,
-   0.6598639455782312,
-   "-194 (draftkings)"
+   0.8181818181818182,
+   "-450 (draftkings)"
   ],
   [
    "Tom Kim",
    0.5735,
-   0.4424778761061947,
-   "+126 (draftkings)"
+   0.10204081632653061,
+   "+880 (draftkings)"
   ],
   [
    "Chris Gotterup",
    0.5735,
-   0.390625,
-   "+156 (draftkings)"
+   0.33783783783783783,
+   "+196 (draftkings)"
   ],
   [
    "Sam Burns",
    0.5703,
-   0.8461538461538461,
-   "-550 (draftkings)"
+   0.8214285714285714,
+   "-460 (draftkings)"
   ],
   [
    "J.J. Spaun",
    0.5646,
-   0.6124031007751938,
-   "-158 (draftkings)"
+   0.9,
+   "-900 (draftkings)"
   ],
   [
    "Matt Fitzpatrick",
    0.561,
-   0.9230769230769231,
-   "-1200 (draftkings)"
+   0.875,
+   "-700 (draftkings)"
   ],
   [
    "Justin Thomas",
    0.5474,
-   0.22727272727272727,
-   "+340 (draftkings)"
+   0.10989010989010989,
+   "+810 (draftkings)"
   ],
   [
    "Ryan Gerard",
    0.536,
-   0.5283018867924528,
-   "-112 (draftkings)"
+   0.5192307692307693,
+   "-108 (draftkings)"
   ],
   [
    "Jacob Bridgeman",
    0.5202,
-   0.2702702702702703,
-   "+270 (draftkings)"
+   0.6875,
+   "-220 (draftkings)"
   ],
   [
    "Robert MacIntyre",
    0.496,
-   0.5,
-   "+100 (draftkings)"
+   0.10204081632653061,
+   "+880 (draftkings)"
   ],
   [
    "Hideki Matsuyama",
    0.4929,
-   0.6527777777777778,
-   "-188 (draftkings)"
+   0.7435897435897436,
+   "-290 (draftkings)"
   ],
   [
    "Michael Brennan",
    0.4699,
-   0.696969696969697,
-   "-230 (draftkings)"
+   0.47619047619047616,
+   "+110 (draftkings)"
   ],
   [
    "Keegan Bradley",
    0.4236,
-   0.43103448275862066,
-   "+132 (draftkings)"
+   0.43859649122807015,
+   "+128 (draftkings)"
   ],
   [
    "Akshay Bhatia",
    0.3459,
-   0.16129032258064516,
-   "+520 (draftkings)"
+   0.20618556701030927,
+   "+385 (draftkings)"
   ],
   [
    "Rickie Fowler",
    0.3143,
-   0.5901639344262295,
-   "-144 (draftkings)"
+   0.2898550724637681,
+   "+245 (draftkings)"
   ],
   [
    "Sepp Straka",
    0.2945,
-   0.35714285714285715,
-   "+180 (draftkings)"
+   0.5726495726495726,
+   "-134 (draftkings)"
   ],
   [
    "Tiger Woods",
    0.037,
-   0.02,
-   "+4900 (draftkings)"
+   0.009900990099009901,
+   "+10000 (bovada)"
   ]
  ],
  "W20": [
