@@ -1,206 +1,1216 @@
 {
  "meta": {
-  "event": "Hero World Challenge",
-  "course": "Albany GC",
-  "players": 20,
-  "generated": "2026-12-07 01:49:10",
+  "event": "PGA TOUR Q-School presented by Korn Ferry",
+  "course": "Dye's Valley Course",
+  "players": 161,
+  "generated": "2026-12-08 01:29:23",
   "source": "DataGolf projections (Path A) + sim_engine.py for model% [round_matchups] + edge_engine (in-pipeline)",
   "draw_bias": null,
   "ev_threshold": 3.0
  },
  "P": [
   [
-   "Scottie Scheffler",
-   67.1,
-   null,
-   0.8,
-   1.2,
-   0.5,
-   0.3,
-   -0.0
-  ],
-  [
-   "Xander Schauffele",
-   68.2,
-   null,
-   0.9,
-   0.7,
-   0.2,
-   0.1,
-   -0.1
-  ],
-  [
-   "Cameron Young",
-   68.4,
-   null,
-   0.7,
-   0.7,
-   0.1,
-   0.2,
-   -0.1
-  ],
-  [
-   "Si Woo Kim",
-   68.4,
-   null,
-   0.4,
-   0.8,
-   0.0,
-   0.2,
-   0.0
-  ],
-  [
-   "Matt Fitzpatrick",
-   68.5,
+   "Chris Kirk",
+   69.6,
    null,
    0.0,
-   0.6,
    0.5,
-   0.4,
-   -0.0
-  ],
-  [
-   "J.J. Spaun",
-   68.5,
-   null,
-   0.5,
-   0.7,
-   0.0,
-   0.2,
-   0.0
-  ],
-  [
-   "Tom Kim",
-   68.5,
-   null,
-   0.3,
-   0.7,
-   0.2,
-   0.1,
-   0.0
-  ],
-  [
-   "Sam Burns",
-   68.5,
-   null,
-   0.3,
-   0.6,
-   0.6,
-   0.0,
-   -0.1
-  ],
-  [
-   "Chris Gotterup",
-   68.5,
-   null,
-   0.7,
-   0.5,
-   0.3,
-   0.1,
-   -0.1
-  ],
-  [
-   "Justin Thomas",
-   68.6,
-   null,
-   0.3,
-   0.3,
-   0.2,
-   0.5,
-   -0.0
-  ],
-  [
-   "Ryan Gerard",
-   68.6,
-   null,
-   0.5,
-   0.7,
-   0.1,
-   0.1,
-   -0.0
-  ],
-  [
-   "Jacob Bridgeman",
-   68.7,
-   null,
-   0.3,
-   0.4,
-   0.6,
-   0.1,
-   -0.0
-  ],
-  [
-   "Hideki Matsuyama",
-   68.8,
-   null,
-   0.2,
-   0.5,
-   0.1,
-   0.3,
-   0.0
-  ],
-  [
-   "Robert MacIntyre",
-   68.8,
-   null,
-   0.3,
-   0.2,
-   0.5,
-   0.2,
-   -0.0
-  ],
-  [
-   "Michael Brennan",
-   68.9,
-   null,
-   0.7,
-   0.3,
-   0.2,
-   -0.2,
-   -0.1
-  ],
-  [
-   "Keegan Bradley",
-   69.1,
-   null,
-   0.2,
-   0.5,
-   -0.0,
-   0.1,
-   -0.0
-  ],
-  [
-   "Akshay Bhatia",
-   69.4,
-   null,
    -0.3,
-   0.4,
-   0.4,
-   0.2,
-   -0.0
-  ],
-  [
-   "Rickie Fowler",
-   69.5,
-   null,
    0.1,
-   0.2,
-   0.1,
-   -0.1,
    0.0
   ],
   [
-   "Sepp Straka",
+   "Max McGreevy",
    69.6,
    null,
    -0.0,
    0.2,
+   -0.0,
    0.1,
+   0.1
+  ],
+  [
+   "Neal Shipley",
+   69.7,
+   null,
+   0.5,
+   -0.0,
+   -0.1,
+   -0.1,
+   -0.0
+  ],
+  [
+   "Rico Hoey",
+   69.8,
+   null,
+   0.5,
+   0.1,
+   -0.3,
+   -0.1,
+   -0.1
+  ],
+  [
+   "Nick Gabrelcik",
+   69.9,
+   null,
+   null,
+   null,
+   null,
+   null,
+   -0.1
+  ],
+  [
+   "Adrien Dumont De Chassart",
+   69.9,
+   null,
+   -0.4,
+   -0.1,
+   0.5,
+   0.2,
+   -0.1
+  ],
+  [
+   "Caleb VanArragon",
+   70.1,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.1
+  ],
+  [
+   "William Sides",
+   70.1,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.0
+  ],
+  [
+   "John VanDerLaan",
+   70.1,
+   null,
+   0.0,
+   -0.3,
+   0.0,
+   0.1,
+   -0.0
+  ],
+  [
+   "Matthieu Pavon",
+   70.1,
+   null,
+   0.2,
+   -0.1,
+   -0.1,
+   -0.1,
+   -0.0
+  ],
+  [
+   "Hayden Springer",
+   70.1,
+   null,
+   -0.4,
+   -0.2,
+   0.3,
+   0.1,
+   -0.1
+  ],
+  [
+   "Jesper Svensson",
+   70.1,
+   null,
+   0.4,
+   -0.3,
+   -0.1,
+   -0.1,
+   -0.1
+  ],
+  [
+   "Luke Clanton",
+   70.2,
+   null,
+   -0.2,
+   0.1,
+   0.0,
+   -0.2,
+   0.0
+  ],
+  [
+   "Paul Peterson",
+   70.2,
+   null,
+   -0.5,
+   0.1,
+   -0.1,
+   0.1,
+   0.2
+  ],
+  [
+   "Greyson Sigg",
+   70.2,
+   null,
+   -0.1,
+   0.1,
+   -0.3,
+   0.0,
+   0.1
+  ],
+  [
+   "A.J. Ewart",
+   70.2,
+   null,
+   -0.3,
+   -0.1,
+   0.2,
+   -0.0,
+   -0.0
+  ],
+  [
+   "Patrick Fishburn",
+   70.2,
+   null,
+   0.1,
+   -0.0,
+   -0.1,
+   -0.1,
+   -0.0
+  ],
+  [
+   "Chan Kim",
+   70.2,
+   null,
+   -0.0,
+   -0.1,
+   -0.2,
+   0.0,
+   0.1
+  ],
+  [
+   "Yusaku Hosono",
+   70.2,
+   null,
+   null,
+   null,
+   null,
+   null,
+   -0.0
+  ],
+  [
+   "Thomas Rosenmueller",
+   70.2,
+   null,
+   0.1,
+   0.1,
+   -0.2,
+   -0.2,
+   -0.0
+  ],
+  [
+   "Bronson Burgoon",
+   70.3,
+   null,
+   null,
+   null,
+   null,
+   null,
+   -0.0
+  ],
+  [
+   "Takumi Kanaya",
+   70.3,
+   null,
+   -0.1,
+   -0.7,
+   0.2,
+   0.2,
+   0.1
+  ],
+  [
+   "Joseph Bramlett",
+   70.3,
+   null,
+   null,
+   null,
+   null,
+   null,
+   -0.1
+  ],
+  [
+   "Barend Botha",
+   70.3,
+   null,
+   null,
+   null,
+   null,
+   null,
+   -0.1
+  ],
+  [
+   "Robby Shelton",
+   70.4,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.0
+  ],
+  [
+   "Ryo Ishikawa",
+   70.4,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.0
+  ],
+  [
+   "Trevor Cone",
+   70.4,
+   null,
+   0.4,
+   -0.2,
+   -0.3,
+   -0.2,
+   -0.1
+  ],
+  [
+   "Justin Lower",
+   70.4,
+   null,
+   -0.2,
+   -0.1,
+   -0.2,
+   -0.1,
+   0.1
+  ],
+  [
+   "Noah Goodwin",
+   70.4,
+   null,
+   0.0,
+   -0.3,
+   -0.1,
+   -0.0,
+   0.0
+  ],
+  [
+   "Chandler Blanchet",
+   70.4,
+   null,
+   0.1,
+   -0.1,
+   -0.2,
+   -0.4,
+   0.1
+  ],
+  [
+   "Dylan Wu",
+   70.4,
+   null,
+   -0.4,
+   -0.2,
+   -0.0,
+   -0.0,
+   0.1
+  ],
+  [
+   "Sang-hee Lee",
+   70.4,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.1
+  ],
+  [
+   "John Marshall Butler",
+   70.5,
+   null,
+   null,
+   null,
+   null,
+   null,
+   -0.1
+  ],
+  [
+   "Brice Garnett",
+   70.5,
+   null,
+   -0.2,
+   -0.5,
+   0.1,
+   0.0,
+   0.1
+  ],
+  [
+   "Ben Martin",
+   70.5,
+   null,
+   -0.2,
+   -0.1,
+   -0.3,
+   -0.1,
+   0.1
+  ],
+  [
+   "Gordon Sargent",
+   70.5,
+   null,
+   0.3,
+   -0.6,
+   -0.1,
+   0.0,
+   -0.2
+  ],
+  [
+   "Cole Hammer",
+   70.5,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.0
+  ],
+  [
+   "Hank Lebioda",
+   70.5,
+   null,
+   -0.3,
+   -0.2,
+   -0.1,
+   -0.0,
+   0.0
+  ],
+  [
+   "Kensei Hirata",
+   70.5,
+   null,
+   -0.2,
+   -0.3,
+   -0.1,
+   -0.1,
+   0.1
+  ],
+  [
+   "Corey Pereira",
+   70.5,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.0
+  ],
+  [
+   "Davis Chatfield",
+   70.5,
+   null,
+   -0.5,
+   -0.2,
+   -0.1,
+   -0.0,
+   0.2
+  ],
+  [
+   "Trent Phillips",
+   70.5,
+   null,
+   null,
+   null,
+   null,
+   null,
+   -0.1
+  ],
+  [
+   "Tyler Duncan",
+   70.5,
+   null,
+   -0.0,
+   -0.3,
+   -0.3,
+   -0.1,
+   0.1
+  ],
+  [
+   "Adam Hadwin",
+   70.6,
+   null,
+   -0.3,
+   -0.2,
+   -0.1,
+   -0.2,
+   0.1
+  ],
+  [
+   "Vince Whaley",
+   70.6,
+   null,
+   -0.8,
+   -0.6,
+   0.5,
+   0.3,
+   -0.0
+  ],
+  [
+   "Davis Riley",
+   70.6,
+   null,
+   -0.4,
+   -0.4,
+   0.3,
+   -0.1,
+   -0.1
+  ],
+  [
+   "Will Cannon",
+   70.6,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.1
+  ],
+  [
+   "Christiaan Maas",
+   70.6,
+   null,
+   null,
+   null,
+   null,
+   null,
+   -0.1
+  ],
+  [
+   "Adam Svensson",
+   70.6,
+   null,
+   -0.6,
+   -0.0,
+   -0.2,
+   0.0,
+   0.1
+  ],
+  [
+   "Will Gordon",
+   70.6,
+   null,
+   0.0,
+   -0.1,
+   -0.2,
+   -0.3,
+   -0.0
+  ],
+  [
+   "Yuta Sugiura",
+   70.6,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.1
+  ],
+  [
+   "Danny Walker",
+   70.6,
+   null,
+   -0.2,
+   -0.2,
+   -0.2,
+   -0.1,
+   -0.0
+  ],
+  [
+   "Sanghun Shin",
+   70.6,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.1
+  ],
+  [
+   "John Pak",
+   70.7,
+   null,
+   -0.3,
+   -0.1,
+   -0.3,
+   -0.1,
+   0.2
+  ],
+  [
+   "Charlie Nikitas",
+   70.7,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.1
+  ],
+  [
+   "Taylor Montgomery",
+   70.7,
+   null,
+   -0.9,
+   -0.5,
+   0.4,
+   0.2,
+   0.0
+  ],
+  [
+   "Filip Jakubcik",
+   70.7,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.1
+  ],
+  [
+   "Alejandro Tosti",
+   70.7,
+   null,
+   0.1,
+   -0.5,
+   -0.3,
+   -0.0,
+   -0.1
+  ],
+  [
+   "Chris Korte",
+   70.7,
+   null,
+   null,
+   null,
+   null,
+   null,
+   -0.0
+  ],
+  [
+   "Peter Malnati",
+   70.7,
+   null,
+   -0.6,
+   -0.4,
+   0.2,
+   0.0,
+   0.0
+  ],
+  [
+   "Mason Andersen",
+   70.8,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.0
+  ],
+  [
+   "Patton Kizzire",
+   70.8,
+   null,
+   -0.7,
+   -0.1,
+   -0.2,
+   0.1,
+   0.0
+  ],
+  [
+   "S.Y. Noh",
+   70.8,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.0
+  ],
+  [
+   "Thomas Ponder",
+   70.8,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.0
+  ],
+  [
+   "Rafael Campos",
+   70.8,
+   null,
+   -0.2,
+   -0.3,
+   -0.3,
    -0.1,
    0.0
   ],
   [
-   "Tiger Woods",
+   "Luke Potter",
+   70.8,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.0
+  ],
+  [
+   "Justin Biwer",
+   70.8,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.0
+  ],
+  [
+   "Frankie Harris",
+   70.8,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.1
+  ],
+  [
+   "Patrick Flavin",
+   70.8,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.1
+  ],
+  [
+   "Jay Card III",
+   70.8,
+   null,
+   null,
+   null,
+   null,
+   null,
+   -0.1
+  ],
+  [
+   "Jeremy Paul",
+   70.8,
+   null,
+   -0.4,
+   -0.4,
+   -0.1,
+   -0.0,
+   -0.0
+  ],
+  [
+   "Ben Carr",
+   70.8,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.0
+  ],
+  [
+   "Jackson Buchanan",
+   70.8,
+   null,
+   null,
+   null,
+   null,
+   null,
+   -0.1
+  ],
+  [
+   "Jinichiro Kozuma",
+   70.8,
+   null,
+   -0.5,
+   -0.3,
+   -0.1,
+   0.1,
+   0.0
+  ],
+  [
+   "Quade Cummins",
+   70.8,
+   null,
+   -0.1,
+   -0.4,
+   -0.0,
+   -0.2,
+   -0.0
+  ],
+  [
+   "Derek Hitchner",
+   70.9,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.1
+  ],
+  [
+   "Drew Goodman",
+   70.9,
+   null,
+   null,
+   null,
+   null,
+   null,
+   -0.1
+  ],
+  [
+   "Jackson Van Paris",
+   70.9,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.0
+  ],
+  [
+   "Charlie Crockett",
+   70.9,
+   null,
+   null,
+   null,
+   null,
+   null,
+   -0.0
+  ],
+  [
+   "Jeffrey Kang",
+   70.9,
+   null,
+   -0.4,
+   -0.4,
+   -0.2,
+   -0.0,
+   0.0
+  ],
+  [
+   "Nicolo Galletti",
+   70.9,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.1
+  ],
+  [
+   "Cam Davis",
+   70.9,
+   null,
+   -0.6,
+   -0.3,
+   -0.1,
+   -0.0,
+   -0.0
+  ],
+  [
+   "Kyle Westmoreland",
+   70.9,
+   null,
+   null,
+   null,
+   null,
+   null,
+   -0.2
+  ],
+  [
+   "Etienne Papineau",
+   70.9,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.0
+  ],
+  [
+   "Joey Vrzich",
+   71.0,
+   null,
+   null,
+   null,
+   null,
+   null,
+   -0.1
+  ],
+  [
+   "Carl Yuan",
+   71.0,
+   null,
+   null,
+   null,
+   null,
+   null,
+   -0.0
+  ],
+  [
+   "Chad Sewell",
+   71.0,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.1
+  ],
+  [
+   "Cameron Tankersley",
+   71.0,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.1
+  ],
+  [
+   "Henrik Norlander",
+   71.0,
+   null,
+   -0.5,
+   -0.2,
+   -0.5,
+   -0.2,
+   0.1
+  ],
+  [
+   "Paul Chang",
+   71.1,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.0
+  ],
+  [
+   "Pontus Nyholm",
+   71.1,
+   null,
+   -0.0,
+   -0.8,
+   -0.1,
+   -0.2,
+   -0.1
+  ],
+  [
+   "Travis Trace",
+   71.1,
+   null,
+   null,
+   null,
+   null,
+   null,
+   -0.1
+  ],
+  [
+   "Aaron Wise",
+   71.1,
+   null,
+   -0.5,
+   -0.3,
+   -0.3,
+   -0.1,
+   0.0
+  ],
+  [
+   "Mitchell Meissner",
+   71.1,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.0
+  ],
+  [
+   "Mesa Falleur",
+   71.2,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.0
+  ],
+  [
+   "Roger Sloan",
+   71.2,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.1
+  ],
+  [
+   "Harrison Endycott",
+   71.2,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.1
+  ],
+  [
+   "Daniel Svard",
+   71.2,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.0
+  ],
+  [
+   "Harry Higgs",
+   71.2,
+   null,
+   -0.3,
+   -0.5,
+   -0.2,
+   -0.2,
+   0.0
+  ],
+  [
+   "K.H. Lee",
+   71.2,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.0
+  ],
+  [
+   "Zack Fischer",
+   71.2,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.1
+  ],
+  [
+   "Jack Lundin",
+   71.2,
+   null,
+   null,
+   null,
+   null,
+   null,
+   -0.1
+  ],
+  [
+   "Santiago De La Fuente",
+   71.3,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.1
+  ],
+  [
+   "Jase Summy",
+   71.3,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.0
+  ],
+  [
+   "Julian Suri",
+   71.3,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.1
+  ],
+  [
+   "Kevin Tway",
+   71.3,
+   null,
+   null,
+   null,
+   null,
+   null,
+   -0.0
+  ],
+  [
+   "Jorge Fernandez Valdes",
+   71.3,
+   null,
+   null,
+   null,
+   null,
+   null,
+   -0.0
+  ],
+  [
+   "Logan McAllister",
+   71.3,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.1
+  ],
+  [
+   "Bryan Lee",
+   71.3,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.1
+  ],
+  [
+   "James Nicholas",
+   71.3,
+   null,
+   null,
+   null,
+   null,
+   null,
+   -0.1
+  ],
+  [
+   "Drew Nesbitt",
+   71.3,
+   null,
+   null,
+   null,
+   null,
+   null,
+   -0.0
+  ],
+  [
+   "Patrick Sheehan",
+   71.3,
+   null,
+   null,
+   null,
+   null,
+   null,
+   -0.1
+  ],
+  [
+   "Ryan Voois",
+   71.4,
+   null,
+   null,
+   null,
+   null,
+   null,
+   -0.0
+  ],
+  [
+   "Tim Widing",
+   71.4,
+   null,
+   null,
+   null,
+   null,
+   null,
+   -0.1
+  ],
+  [
+   "Brendon Jelley",
+   71.4,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.0
+  ],
+  [
+   "Joey Savoie",
+   71.4,
+   null,
+   null,
+   null,
+   null,
+   null,
+   -0.0
+  ],
+  [
+   "Sebastian Moss",
+   71.4,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.1
+  ],
+  [
+   "Kevin Velo",
+   71.5,
+   null,
+   -0.4,
+   -0.6,
+   -0.3,
+   -0.2,
+   0.1
+  ],
+  [
+   "Jimmy Stanger",
+   71.5,
+   null,
+   -0.3,
+   -1.0,
+   -0.1,
+   -0.1,
+   -0.0
+  ],
+  [
+   "Blaine Hale Jr",
+   71.5,
+   null,
+   null,
+   null,
+   null,
+   null,
+   -0.1
+  ],
+  [
+   "Carson Bacha",
    71.6,
    null,
    null,
@@ -208,6 +1218,406 @@
    null,
    null,
    0.0
+  ],
+  [
+   "Chez Reavie",
+   71.6,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.2
+  ],
+  [
+   "Quentin Debove",
+   71.6,
+   null,
+   -0.3,
+   -0.8,
+   -0.4,
+   -0.1,
+   -0.0
+  ],
+  [
+   "Brandon Berry",
+   71.7,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.1
+  ],
+  [
+   "Jake Peacock",
+   71.9,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.1
+  ],
+  [
+   "Wells Williams",
+   71.9,
+   null,
+   null,
+   null,
+   null,
+   null,
+   -0.1
+  ],
+  [
+   "Esteban Jaramillo",
+   71.9,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.1
+  ],
+  [
+   "William Love",
+   71.9,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.1
+  ],
+  [
+   "Michael Feagles",
+   72.0,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.1
+  ],
+  [
+   "Brett Roberts",
+   72.0,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.1
+  ],
+  [
+   "Owen Stamper",
+   72.0,
+   null,
+   null,
+   null,
+   null,
+   null,
+   -0.1
+  ],
+  [
+   "Parker Coody",
+   72.1,
+   null,
+   null,
+   null,
+   null,
+   null,
+   -0.0
+  ],
+  [
+   "Tyson Alexander",
+   72.2,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.0
+  ],
+  [
+   "Daniel Wetterich",
+   72.2,
+   null,
+   null,
+   null,
+   null,
+   null,
+   -0.1
+  ],
+  [
+   "Ryan Cole",
+   72.2,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.1
+  ],
+  [
+   "Mark Goetz",
+   72.4,
+   null,
+   null,
+   null,
+   null,
+   null,
+   -0.1
+  ],
+  [
+   "Seungtaek Oh",
+   72.4,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.1
+  ],
+  [
+   "Sangha Park",
+   72.5,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.1
+  ],
+  [
+   "Luke Guthrie",
+   72.6,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.1
+  ],
+  [
+   "Ethan Evans",
+   72.6,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.1
+  ],
+  [
+   "Anthony Delisanti",
+   72.6,
+   null,
+   null,
+   null,
+   null,
+   null,
+   -0.0
+  ],
+  [
+   "Adam Long",
+   72.7,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.2
+  ],
+  [
+   "Brandon Hoelzer",
+   72.7,
+   null,
+   null,
+   null,
+   null,
+   null,
+   -0.1
+  ],
+  [
+   "Aaron Baddeley",
+   72.7,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.2
+  ],
+  [
+   "Ford Clegg",
+   72.8,
+   null,
+   null,
+   null,
+   null,
+   null,
+   -0.0
+  ],
+  [
+   "Matthew Watkins",
+   72.8,
+   null,
+   null,
+   null,
+   null,
+   null,
+   -0.0
+  ],
+  [
+   "Tommy Cocha",
+   72.9,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.2
+  ],
+  [
+   "Jackson Chandler",
+   73.0,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.1
+  ],
+  [
+   "Jake Holbrook",
+   73.0,
+   null,
+   null,
+   null,
+   null,
+   null,
+   -0.0
+  ],
+  [
+   "Alejandro Alonso",
+   73.0,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.1
+  ],
+  [
+   "Ethan Tseng",
+   73.1,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.1
+  ],
+  [
+   "Frankie Capan III",
+   73.1,
+   null,
+   -1.8,
+   -1.6,
+   0.2,
+   0.1,
+   0.1
+  ],
+  [
+   "Seonghyeon An",
+   73.2,
+   null,
+   null,
+   null,
+   null,
+   null,
+   -0.0
+  ],
+  [
+   "Nathan Petronzio",
+   73.3,
+   null,
+   null,
+   null,
+   null,
+   null,
+   -0.1
+  ],
+  [
+   "Andrew Beckler",
+   73.3,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.1
+  ],
+  [
+   "Robbie Higgins",
+   73.4,
+   null,
+   null,
+   null,
+   null,
+   null,
+   -0.0
+  ],
+  [
+   "Felipe Alvarez",
+   73.4,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.1
+  ],
+  [
+   "Abel Gallegos",
+   73.5,
+   null,
+   null,
+   null,
+   null,
+   null,
+   -0.1
+  ],
+  [
+   "Bryan Bigley",
+   73.8,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.1
+  ],
+  [
+   "Ian Simon",
+   74.0,
+   null,
+   null,
+   null,
+   null,
+   null,
+   0.1
+  ],
+  [
+   "Alex Price",
+   74.3,
+   null,
+   null,
+   null,
+   null,
+   null,
+   -0.0
   ]
  ],
  "F": [
@@ -244,661 +1654,4045 @@
  ],
  "M": [
   [
-   "Hideki Matsuyama",
-   "Keegan Bradley",
-   "?",
-   0.529,
-   0.5454545454545454,
-   "-120 (draftkings)",
-   "-104 (draftkings)",
-   0.5168918918918919,
-   0.3,
-   10,
-   52.33,
-   8,
-   -3.02,
-   0.64,
-   0.57,
-   "none",
-   "No edge"
-  ],
-  [
-   "Si Woo Kim",
-   "Xander Schauffele",
-   "?",
-   0.4844,
-   0.504950495049505,
-   "-102 (draftkings)",
-   "-122 (draftkings)",
-   0.4788529859583826,
-   0.2,
-   10,
-   47.37,
-   8,
-   -4.07,
-   -0.52,
-   1.07,
-   "none",
-   "No edge"
-  ],
-  [
-   "J.J. Spaun",
-   "Jacob Bridgeman",
-   "?",
-   0.5198,
-   0.5412844036697247,
-   "-118 (draftkings)",
-   "-105 (draftkings)",
-   0.513806287170773,
-   0.2,
-   10,
-   54.3,
-   8,
-   -3.97,
-   2.92,
-   -2.32,
-   "none",
-   "No edge"
-  ],
-  [
-   "Matt Fitzpatrick",
-   "Cameron Young",
-   "?",
-   0.4858,
-   0.5121951219512195,
-   "-105 (draftkings)",
-   "-120 (draftkings)",
-   0.48427672955974843,
-   0.1,
-   10,
-   46.33,
-   8,
-   -5.15,
-   -2.1,
-   2.25,
-   "none",
-   "No edge"
-  ],
-  [
-   "Michael Brennan",
-   "Ryan Gerard",
-   "?",
-   0.4703,
-   0.504950495049505,
-   "-102 (draftkings)",
-   "-124 (draftkings)",
-   0.4770335727409387,
-   0.3,
-   10,
-   52.91,
-   8,
-   -4.31,
-   0.61,
-   0.06,
-   "none",
-   "No edge"
-  ],
-  [
    "Robert MacIntyre",
    "Chris Gotterup",
    "?",
-   0.4709,
+   null,
    0.5098039215686274,
    "-104 (draftkings)",
    "-122 (draftkings)",
    0.48124062031015497,
-   0.3,
+   null,
    11,
-   52.31,
-   9,
-   -3.72,
-   0.43,
-   0.6,
-   "none",
-   "No edge"
-  ],
-  [
-   "Scottie Scheffler",
-   "Sam Burns",
-   "?",
-   0.6267,
-   0.6721311475409836,
-   "-205 (draftkings)",
-   "+164 (draftkings)",
-   0.6395651146301111,
-   1.4,
-   10,
-   36.1,
-   8,
-   -1.45,
-   0.06,
-   1.23,
-   "none",
-   "No edge"
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ],
   [
    "Sepp Straka",
    "Akshay Bhatia",
    "?",
-   0.4858,
+   null,
    0.5327102803738317,
    "-114 (draftkings)",
    "-110 (draftkings)",
    0.5042122999157539,
-   0.2,
+   null,
    10,
-   51.96,
-   8,
-   -1.83,
-   2.38,
-   -0.54,
-   "none",
-   "No edge"
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ],
   [
    "Rickie Fowler",
    "Tom Kim",
    "?",
-   0.4087,
+   null,
    0.45871559633027525,
    "+118 (draftkings)",
    "-148 (draftkings)",
    0.4345997476517594,
-   1.0,
+   null,
    10,
-   58.86,
-   8,
-   -0.92,
-   2.32,
-   0.27,
-   "none",
-   "No edge"
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Hideki Matsuyama",
+   "Keegan Bradley",
+   "?",
+   null,
+   0.5454545454545454,
+   "-120 (draftkings)",
+   "-104 (draftkings)",
+   0.5168918918918919,
+   null,
+   10,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Michael Brennan",
+   "Ryan Gerard",
+   "?",
+   null,
+   0.504950495049505,
+   "-102 (draftkings)",
+   "-124 (draftkings)",
+   0.4770335727409387,
+   null,
+   10,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "J.J. Spaun",
+   "Jacob Bridgeman",
+   "?",
+   null,
+   0.5412844036697247,
+   "-118 (draftkings)",
+   "-105 (draftkings)",
+   0.513806287170773,
+   null,
+   10,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Si Woo Kim",
+   "Xander Schauffele",
+   "?",
+   null,
+   0.504950495049505,
+   "-102 (draftkings)",
+   "-122 (draftkings)",
+   0.4788529859583826,
+   null,
+   10,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Matt Fitzpatrick",
+   "Cameron Young",
+   "?",
+   null,
+   0.5121951219512195,
+   "-105 (draftkings)",
+   "-120 (draftkings)",
+   0.48427672955974843,
+   null,
+   10,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ],
+  [
+   "Scottie Scheffler",
+   "Sam Burns",
+   "?",
+   null,
+   0.6721311475409836,
+   "-205 (draftkings)",
+   "+164 (draftkings)",
+   0.6395651146301111,
+   null,
+   10,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
   ]
  ],
  "W": [
   [
-   "Scottie Scheffler",
-   0.2431,
-   0.4032258064516129,
-   "+148 (draftkings)"
-  ],
-  [
-   "Xander Schauffele",
-   0.0743,
-   0.14084507042253522,
-   "+610 (draftkings)"
-  ],
-  [
-   "Si Woo Kim",
-   0.0581,
-   0.06349206349206349,
-   "+1475 (draftkings)"
-  ],
-  [
-   "Cameron Young",
-   0.058,
-   0.14084507042253522,
-   "+610 (draftkings)"
-  ],
-  [
-   "Sam Burns",
-   0.0567,
-   0.21978021978021978,
-   "+355 (draftkings)"
-  ],
-  [
-   "J.J. Spaun",
-   0.0551,
-   0.06060606060606061,
-   "+1550 (draftkings)"
-  ],
-  [
-   "Matt Fitzpatrick",
-   0.0521,
-   0.12048192771084337,
-   "+730 (draftkings)"
-  ],
-  [
-   "Chris Gotterup",
-   0.0518,
-   0.0001999600079984003,
-   "+500000 (bet365)"
-  ],
-  [
-   "Tom Kim",
-   0.049,
-   0.0001999600079984003,
-   "+500000 (draftkings)"
-  ],
-  [
-   "Ryan Gerard",
-   0.0465,
-   0.000555247084952804,
-   "+180000 (draftkings)"
-  ],
-  [
-   "Justin Thomas",
-   0.0455,
+   "Max McGreevy",
+   0.0387,
    null,
    "\u2014"
   ],
   [
-   "Jacob Bridgeman",
-   0.0415,
-   0.0016638935108153079,
-   "+60000 (draftkings)"
+   "Chris Kirk",
+   0.0369,
+   null,
+   "\u2014"
   ],
   [
-   "Hideki Matsuyama",
-   0.0375,
-   0.0001999600079984003,
-   "+500000 (draftkings)"
+   "Neal Shipley",
+   0.0337,
+   null,
+   "\u2014"
   ],
   [
-   "Robert MacIntyre",
-   0.0357,
-   0.0001999600079984003,
-   "+500000 (bet365)"
+   "Rico Hoey",
+   0.0294,
+   null,
+   "\u2014"
   ],
   [
-   "Michael Brennan",
-   0.0306,
-   0.00022217285047767163,
-   "+450000 (draftkings)"
+   "Nick Gabrelcik",
+   0.0252,
+   null,
+   "\u2014"
   ],
   [
-   "Keegan Bradley",
-   0.0237,
-   0.0001999600079984003,
-   "+500000 (draftkings)"
+   "Adrien Dumont De Chassart",
+   0.0226,
+   null,
+   "\u2014"
   ],
   [
-   "Akshay Bhatia",
+   "Yusaku Hosono",
+   0.0178,
+   null,
+   "\u2014"
+  ],
+  [
+   "John VanDerLaan",
+   0.0177,
+   null,
+   "\u2014"
+  ],
+  [
+   "Caleb VanArragon",
+   0.0175,
+   null,
+   "\u2014"
+  ],
+  [
+   "Hayden Springer",
+   0.0174,
+   null,
+   "\u2014"
+  ],
+  [
+   "Jesper Svensson",
+   0.0168,
+   null,
+   "\u2014"
+  ],
+  [
+   "Matthieu Pavon",
+   0.0165,
+   null,
+   "\u2014"
+  ],
+  [
+   "William Sides",
+   0.0163,
+   null,
+   "\u2014"
+  ],
+  [
+   "Thomas Rosenmueller",
+   0.0163,
+   null,
+   "\u2014"
+  ],
+  [
+   "Chan Kim",
    0.0162,
-   0.0001999600079984003,
-   "+500000 (bet365)"
+   null,
+   "\u2014"
   ],
   [
-   "Rickie Fowler",
-   0.0132,
-   0.0001999600079984003,
-   "+500000 (draftkings)"
+   "Patrick Fishburn",
+   0.016,
+   null,
+   "\u2014"
   ],
   [
-   "Sepp Straka",
-   0.0113,
-   0.0001999600079984003,
-   "+500000 (draftkings)"
+   "Greyson Sigg",
+   0.0156,
+   null,
+   "\u2014"
   ],
   [
-   "Tiger Woods",
+   "Paul Peterson",
+   0.0154,
+   null,
+   "\u2014"
+  ],
+  [
+   "A.J. Ewart",
+   0.0147,
+   null,
+   "\u2014"
+  ],
+  [
+   "Takumi Kanaya",
+   0.014,
+   null,
+   "\u2014"
+  ],
+  [
+   "Luke Clanton",
+   0.0137,
+   null,
+   "\u2014"
+  ],
+  [
+   "Barend Botha",
+   0.0136,
+   null,
+   "\u2014"
+  ],
+  [
+   "Trevor Cone",
+   0.0125,
+   null,
+   "\u2014"
+  ],
+  [
+   "Joseph Bramlett",
+   0.0123,
+   null,
+   "\u2014"
+  ],
+  [
+   "Noah Goodwin",
+   0.0116,
+   null,
+   "\u2014"
+  ],
+  [
+   "Ryo Ishikawa",
+   0.0111,
+   null,
+   "\u2014"
+  ],
+  [
+   "Sang-hee Lee",
+   0.0109,
+   null,
+   "\u2014"
+  ],
+  [
+   "Trent Phillips",
+   0.0104,
+   null,
+   "\u2014"
+  ],
+  [
+   "Bronson Burgoon",
+   0.0103,
+   null,
+   "\u2014"
+  ],
+  [
+   "Dylan Wu",
+   0.0102,
+   null,
+   "\u2014"
+  ],
+  [
+   "Justin Lower",
+   0.0101,
+   null,
+   "\u2014"
+  ],
+  [
+   "Chandler Blanchet",
+   0.01,
+   null,
+   "\u2014"
+  ],
+  [
+   "Robby Shelton",
+   0.0099,
+   null,
+   "\u2014"
+  ],
+  [
+   "Hank Lebioda",
+   0.0098,
+   null,
+   "\u2014"
+  ],
+  [
+   "Brice Garnett",
+   0.0096,
+   null,
+   "\u2014"
+  ],
+  [
+   "Davis Chatfield",
+   0.0094,
+   null,
+   "\u2014"
+  ],
+  [
+   "Tyler Duncan",
+   0.0094,
+   null,
+   "\u2014"
+  ],
+  [
+   "Corey Pereira",
+   0.0092,
+   null,
+   "\u2014"
+  ],
+  [
+   "Danny Walker",
+   0.0092,
+   null,
+   "\u2014"
+  ],
+  [
+   "Ben Martin",
+   0.0089,
+   null,
+   "\u2014"
+  ],
+  [
+   "Cole Hammer",
+   0.0087,
+   null,
+   "\u2014"
+  ],
+  [
+   "Kensei Hirata",
+   0.0086,
+   null,
+   "\u2014"
+  ],
+  [
+   "Will Cannon",
+   0.0086,
+   null,
+   "\u2014"
+  ],
+  [
+   "Gordon Sargent",
+   0.0082,
+   null,
+   "\u2014"
+  ],
+  [
+   "Adam Hadwin",
+   0.008,
+   null,
+   "\u2014"
+  ],
+  [
+   "Davis Riley",
+   0.0079,
+   null,
+   "\u2014"
+  ],
+  [
+   "Will Gordon",
+   0.0079,
+   null,
+   "\u2014"
+  ],
+  [
+   "Peter Malnati",
+   0.0078,
+   null,
+   "\u2014"
+  ],
+  [
+   "Adam Svensson",
+   0.0077,
+   null,
+   "\u2014"
+  ],
+  [
+   "Sanghun Shin",
+   0.0077,
+   null,
+   "\u2014"
+  ],
+  [
+   "John Marshall Butler",
+   0.0075,
+   null,
+   "\u2014"
+  ],
+  [
+   "Vince Whaley",
+   0.0073,
+   null,
+   "\u2014"
+  ],
+  [
+   "Christiaan Maas",
+   0.0072,
+   null,
+   "\u2014"
+  ],
+  [
+   "Jackson Buchanan",
+   0.0072,
+   null,
+   "\u2014"
+  ],
+  [
+   "Alejandro Tosti",
+   0.007,
+   null,
+   "\u2014"
+  ],
+  [
+   "Chris Korte",
+   0.007,
+   null,
+   "\u2014"
+  ],
+  [
+   "John Pak",
+   0.0069,
+   null,
+   "\u2014"
+  ],
+  [
+   "Charlie Nikitas",
+   0.0065,
+   null,
+   "\u2014"
+  ],
+  [
+   "Yuta Sugiura",
+   0.0064,
+   null,
+   "\u2014"
+  ],
+  [
+   "Taylor Montgomery",
+   0.0064,
+   null,
+   "\u2014"
+  ],
+  [
+   "Jay Card III",
+   0.0063,
+   null,
+   "\u2014"
+  ],
+  [
+   "Ben Carr",
+   0.0063,
+   null,
+   "\u2014"
+  ],
+  [
+   "Thomas Ponder",
+   0.0062,
+   null,
+   "\u2014"
+  ],
+  [
+   "Jeremy Paul",
+   0.0061,
+   null,
+   "\u2014"
+  ],
+  [
+   "Jeffrey Kang",
+   0.0061,
+   null,
+   "\u2014"
+  ],
+  [
+   "Luke Potter",
+   0.006,
+   null,
+   "\u2014"
+  ],
+  [
+   "Cam Davis",
+   0.006,
+   null,
+   "\u2014"
+  ],
+  [
+   "Filip Jakubcik",
+   0.0059,
+   null,
+   "\u2014"
+  ],
+  [
+   "S.Y. Noh",
+   0.0058,
+   null,
+   "\u2014"
+  ],
+  [
+   "Rafael Campos",
+   0.0056,
+   null,
+   "\u2014"
+  ],
+  [
+   "Jackson Van Paris",
+   0.0055,
+   null,
+   "\u2014"
+  ],
+  [
+   "Mason Andersen",
+   0.0053,
+   null,
+   "\u2014"
+  ],
+  [
+   "Patton Kizzire",
+   0.005,
+   null,
+   "\u2014"
+  ],
+  [
+   "Patrick Flavin",
+   0.005,
+   null,
+   "\u2014"
+  ],
+  [
+   "Quade Cummins",
+   0.005,
+   null,
+   "\u2014"
+  ],
+  [
+   "Henrik Norlander",
+   0.0049,
+   null,
+   "\u2014"
+  ],
+  [
+   "Justin Biwer",
+   0.0047,
+   null,
+   "\u2014"
+  ],
+  [
+   "Frankie Harris",
+   0.0047,
+   null,
+   "\u2014"
+  ],
+  [
+   "Nicolo Galletti",
+   0.0045,
+   null,
+   "\u2014"
+  ],
+  [
+   "Carl Yuan",
+   0.0045,
+   null,
+   "\u2014"
+  ],
+  [
+   "Jinichiro Kozuma",
+   0.0044,
+   null,
+   "\u2014"
+  ],
+  [
+   "Derek Hitchner",
+   0.0043,
+   null,
+   "\u2014"
+  ],
+  [
+   "Etienne Papineau",
+   0.0042,
+   null,
+   "\u2014"
+  ],
+  [
+   "Charlie Crockett",
+   0.004,
+   null,
+   "\u2014"
+  ],
+  [
+   "Drew Goodman",
+   0.0037,
+   null,
+   "\u2014"
+  ],
+  [
+   "Chad Sewell",
+   0.0037,
+   null,
+   "\u2014"
+  ],
+  [
+   "Cameron Tankersley",
+   0.0037,
+   null,
+   "\u2014"
+  ],
+  [
+   "Paul Chang",
+   0.0036,
+   null,
+   "\u2014"
+  ],
+  [
+   "Mitchell Meissner",
+   0.0036,
+   null,
+   "\u2014"
+  ],
+  [
+   "Joey Vrzich",
+   0.0035,
+   null,
+   "\u2014"
+  ],
+  [
+   "Pontus Nyholm",
+   0.0033,
+   null,
+   "\u2014"
+  ],
+  [
+   "Zack Fischer",
+   0.0033,
+   null,
+   "\u2014"
+  ],
+  [
+   "Kyle Westmoreland",
+   0.0031,
+   null,
+   "\u2014"
+  ],
+  [
+   "Roger Sloan",
+   0.003,
+   null,
+   "\u2014"
+  ],
+  [
+   "Travis Trace",
+   0.0029,
+   null,
+   "\u2014"
+  ],
+  [
+   "K.H. Lee",
+   0.0029,
+   null,
+   "\u2014"
+  ],
+  [
+   "James Nicholas",
+   0.0028,
+   null,
+   "\u2014"
+  ],
+  [
+   "Aaron Wise",
+   0.0027,
+   null,
+   "\u2014"
+  ],
+  [
+   "Mesa Falleur",
+   0.0027,
+   null,
+   "\u2014"
+  ],
+  [
+   "Jack Lundin",
+   0.0025,
+   null,
+   "\u2014"
+  ],
+  [
+   "Jase Summy",
+   0.0025,
+   null,
+   "\u2014"
+  ],
+  [
+   "Drew Nesbitt",
+   0.0023,
+   null,
+   "\u2014"
+  ],
+  [
+   "Logan McAllister",
+   0.0022,
+   null,
+   "\u2014"
+  ],
+  [
+   "Brendon Jelley",
+   0.0021,
+   null,
+   "\u2014"
+  ],
+  [
+   "Sebastian Moss",
+   0.0021,
+   null,
+   "\u2014"
+  ],
+  [
+   "Jorge Fernandez Valdes",
+   0.002,
+   null,
+   "\u2014"
+  ],
+  [
+   "Santiago De La Fuente",
+   0.0019,
+   null,
+   "\u2014"
+  ],
+  [
+   "Kevin Tway",
+   0.0019,
+   null,
+   "\u2014"
+  ],
+  [
+   "Daniel Svard",
+   0.0018,
+   null,
+   "\u2014"
+  ],
+  [
+   "Bryan Lee",
+   0.0018,
+   null,
+   "\u2014"
+  ],
+  [
+   "Chez Reavie",
+   0.0018,
+   null,
+   "\u2014"
+  ],
+  [
+   "Tim Widing",
+   0.0017,
+   null,
+   "\u2014"
+  ],
+  [
+   "Harry Higgs",
+   0.0016,
+   null,
+   "\u2014"
+  ],
+  [
+   "Kevin Velo",
+   0.0016,
+   null,
+   "\u2014"
+  ],
+  [
+   "Harrison Endycott",
+   0.0015,
+   null,
+   "\u2014"
+  ],
+  [
+   "Ryan Voois",
+   0.0015,
+   null,
+   "\u2014"
+  ],
+  [
+   "Julian Suri",
+   0.0014,
+   null,
+   "\u2014"
+  ],
+  [
+   "Joey Savoie",
+   0.0014,
+   null,
+   "\u2014"
+  ],
+  [
+   "Jimmy Stanger",
+   0.0013,
+   null,
+   "\u2014"
+  ],
+  [
+   "Patrick Sheehan",
+   0.0012,
+   null,
+   "\u2014"
+  ],
+  [
+   "Blaine Hale Jr",
+   0.001,
+   null,
+   "\u2014"
+  ],
+  [
+   "Carson Bacha",
+   0.0009,
+   null,
+   "\u2014"
+  ],
+  [
+   "Brandon Berry",
+   0.0009,
+   null,
+   "\u2014"
+  ],
+  [
+   "Jake Peacock",
+   0.0009,
+   null,
+   "\u2014"
+  ],
+  [
+   "Quentin Debove",
+   0.0007,
+   null,
+   "\u2014"
+  ],
+  [
+   "Esteban Jaramillo",
+   0.0006,
+   null,
+   "\u2014"
+  ],
+  [
+   "William Love",
+   0.0006,
+   null,
+   "\u2014"
+  ],
+  [
+   "Tyson Alexander",
+   0.0005,
+   null,
+   "\u2014"
+  ],
+  [
+   "Owen Stamper",
+   0.0004,
+   null,
+   "\u2014"
+  ],
+  [
+   "Parker Coody",
+   0.0004,
+   null,
+   "\u2014"
+  ],
+  [
+   "Wells Williams",
+   0.0003,
+   null,
+   "\u2014"
+  ],
+  [
+   "Brett Roberts",
+   0.0003,
+   null,
+   "\u2014"
+  ],
+  [
+   "Daniel Wetterich",
+   0.0003,
+   null,
+   "\u2014"
+  ],
+  [
+   "Mark Goetz",
+   0.0003,
+   null,
+   "\u2014"
+  ],
+  [
+   "Ryan Cole",
+   0.0002,
+   null,
+   "\u2014"
+  ],
+  [
+   "Seungtaek Oh",
+   0.0002,
+   null,
+   "\u2014"
+  ],
+  [
+   "Adam Long",
+   0.0002,
+   null,
+   "\u2014"
+  ],
+  [
+   "Robbie Higgins",
+   0.0002,
+   null,
+   "\u2014"
+  ],
+  [
+   "Michael Feagles",
    0.0001,
-   0.0001999600079984003,
-   "+500000 (bet365)"
+   null,
+   "\u2014"
+  ],
+  [
+   "Luke Guthrie",
+   0.0001,
+   null,
+   "\u2014"
+  ],
+  [
+   "Ethan Evans",
+   0.0001,
+   null,
+   "\u2014"
+  ],
+  [
+   "Anthony Delisanti",
+   0.0001,
+   null,
+   "\u2014"
+  ],
+  [
+   "Brandon Hoelzer",
+   0.0001,
+   null,
+   "\u2014"
+  ],
+  [
+   "Aaron Baddeley",
+   0.0001,
+   null,
+   "\u2014"
+  ],
+  [
+   "Jackson Chandler",
+   0.0001,
+   null,
+   "\u2014"
+  ],
+  [
+   "Ethan Tseng",
+   0.0001,
+   null,
+   "\u2014"
+  ],
+  [
+   "Felipe Alvarez",
+   0.0001,
+   null,
+   "\u2014"
+  ],
+  [
+   "Sangha Park",
+   0.0,
+   null,
+   "\u2014"
+  ],
+  [
+   "Ford Clegg",
+   0.0,
+   null,
+   "\u2014"
+  ],
+  [
+   "Matthew Watkins",
+   0.0,
+   null,
+   "\u2014"
+  ],
+  [
+   "Tommy Cocha",
+   0.0,
+   null,
+   "\u2014"
+  ],
+  [
+   "Jake Holbrook",
+   0.0,
+   null,
+   "\u2014"
+  ],
+  [
+   "Alejandro Alonso",
+   0.0,
+   null,
+   "\u2014"
+  ],
+  [
+   "Frankie Capan III",
+   0.0,
+   null,
+   "\u2014"
+  ],
+  [
+   "Seonghyeon An",
+   0.0,
+   null,
+   "\u2014"
+  ],
+  [
+   "Nathan Petronzio",
+   0.0,
+   null,
+   "\u2014"
+  ],
+  [
+   "Andrew Beckler",
+   0.0,
+   null,
+   "\u2014"
+  ],
+  [
+   "Abel Gallegos",
+   0.0,
+   null,
+   "\u2014"
+  ],
+  [
+   "Bryan Bigley",
+   0.0,
+   null,
+   "\u2014"
+  ],
+  [
+   "Ian Simon",
+   0.0,
+   null,
+   "\u2014"
+  ],
+  [
+   "Alex Price",
+   0.0,
+   null,
+   "\u2014"
   ]
  ],
  "W5": [
   [
-   "Scottie Scheffler",
-   0.6293,
-   0.9230769230769231,
-   "-1200 (draftkings)"
-  ],
-  [
-   "Xander Schauffele",
-   0.3578,
-   0.7402597402597403,
-   "-285 (draftkings)"
-  ],
-  [
-   "Cameron Young",
-   0.3092,
-   0.7297297297297297,
-   "-270 (draftkings)"
-  ],
-  [
-   "Si Woo Kim",
-   0.307,
-   0.5833333333333334,
-   "-140 (draftkings)"
-  ],
-  [
-   "Chris Gotterup",
-   0.2941,
-   0.004975124378109453,
-   "+20000 (bovada)"
-  ],
-  [
-   "Matt Fitzpatrick",
-   0.2879,
-   0.7183098591549296,
-   "-255 (draftkings)"
-  ],
-  [
-   "J.J. Spaun",
-   0.2878,
-   0.5575221238938053,
-   "-126 (draftkings)"
-  ],
-  [
-   "Sam Burns",
-   0.2872,
-   0.8214285714285714,
-   "-460 (draftkings)"
-  ],
-  [
-   "Tom Kim",
-   0.2838,
-   0.003215434083601286,
-   "+31000 (draftkings)"
-  ],
-  [
-   "Justin Thomas",
-   0.2683,
+   "Chris Kirk",
+   0.1391,
    null,
    "\u2014"
   ],
   [
-   "Ryan Gerard",
-   0.2597,
-   0.04878048780487805,
-   "+1950 (draftkings)"
+   "Max McGreevy",
+   0.1388,
+   null,
+   "\u2014"
   ],
   [
-   "Jacob Bridgeman",
-   0.2479,
-   0.09090909090909091,
-   "+1000 (draftkings)"
+   "Neal Shipley",
+   0.129,
+   null,
+   "\u2014"
   ],
   [
-   "Robert MacIntyre",
-   0.2262,
-   0.004975124378109453,
-   "+20000 (bovada)"
+   "Rico Hoey",
+   0.1167,
+   null,
+   "\u2014"
   ],
   [
-   "Hideki Matsuyama",
-   0.2244,
-   0.008264462809917356,
-   "+12000 (draftkings)"
+   "Nick Gabrelcik",
+   0.1037,
+   null,
+   "\u2014"
   ],
   [
-   "Michael Brennan",
-   0.2092,
-   0.02127659574468085,
-   "+4600 (draftkings)"
+   "Adrien Dumont De Chassart",
+   0.1003,
+   null,
+   "\u2014"
   ],
   [
-   "Keegan Bradley",
-   0.1728,
-   0.017543859649122806,
-   "+5600 (draftkings)"
+   "John VanDerLaan",
+   0.0832,
+   null,
+   "\u2014"
   ],
   [
-   "Akshay Bhatia",
-   0.1301,
-   0.004975124378109453,
-   "+20000 (bovada)"
+   "Caleb VanArragon",
+   0.0818,
+   null,
+   "\u2014"
   ],
   [
-   "Rickie Fowler",
-   0.1093,
-   0.0021691973969631237,
-   "+46000 (draftkings)"
+   "Jesper Svensson",
+   0.0807,
+   null,
+   "\u2014"
   ],
   [
-   "Sepp Straka",
-   0.1032,
-   0.0021691973969631237,
-   "+46000 (draftkings)"
+   "William Sides",
+   0.0797,
+   null,
+   "\u2014"
   ],
   [
-   "Tiger Woods",
-   0.0048,
-   0.004975124378109453,
-   "+20000 (bovada)"
+   "Hayden Springer",
+   0.0768,
+   null,
+   "\u2014"
+  ],
+  [
+   "Matthieu Pavon",
+   0.0752,
+   null,
+   "\u2014"
+  ],
+  [
+   "Thomas Rosenmueller",
+   0.0735,
+   null,
+   "\u2014"
+  ],
+  [
+   "Yusaku Hosono",
+   0.0715,
+   null,
+   "\u2014"
+  ],
+  [
+   "Greyson Sigg",
+   0.0714,
+   null,
+   "\u2014"
+  ],
+  [
+   "Paul Peterson",
+   0.0706,
+   null,
+   "\u2014"
+  ],
+  [
+   "Chan Kim",
+   0.0691,
+   null,
+   "\u2014"
+  ],
+  [
+   "Patrick Fishburn",
+   0.069,
+   null,
+   "\u2014"
+  ],
+  [
+   "Luke Clanton",
+   0.0678,
+   null,
+   "\u2014"
+  ],
+  [
+   "Joseph Bramlett",
+   0.0678,
+   null,
+   "\u2014"
+  ],
+  [
+   "A.J. Ewart",
+   0.0677,
+   null,
+   "\u2014"
+  ],
+  [
+   "Barend Botha",
+   0.0623,
+   null,
+   "\u2014"
+  ],
+  [
+   "Takumi Kanaya",
+   0.0607,
+   null,
+   "\u2014"
+  ],
+  [
+   "Bronson Burgoon",
+   0.0578,
+   null,
+   "\u2014"
+  ],
+  [
+   "Ryo Ishikawa",
+   0.0567,
+   null,
+   "\u2014"
+  ],
+  [
+   "Noah Goodwin",
+   0.0563,
+   null,
+   "\u2014"
+  ],
+  [
+   "Robby Shelton",
+   0.0558,
+   null,
+   "\u2014"
+  ],
+  [
+   "Sang-hee Lee",
+   0.0551,
+   null,
+   "\u2014"
+  ],
+  [
+   "Trevor Cone",
+   0.0534,
+   null,
+   "\u2014"
+  ],
+  [
+   "Trent Phillips",
+   0.0523,
+   null,
+   "\u2014"
+  ],
+  [
+   "Justin Lower",
+   0.0514,
+   null,
+   "\u2014"
+  ],
+  [
+   "Chandler Blanchet",
+   0.051,
+   null,
+   "\u2014"
+  ],
+  [
+   "Dylan Wu",
+   0.051,
+   null,
+   "\u2014"
+  ],
+  [
+   "Tyler Duncan",
+   0.0495,
+   null,
+   "\u2014"
+  ],
+  [
+   "Brice Garnett",
+   0.0491,
+   null,
+   "\u2014"
+  ],
+  [
+   "Cole Hammer",
+   0.0476,
+   null,
+   "\u2014"
+  ],
+  [
+   "Kensei Hirata",
+   0.0476,
+   null,
+   "\u2014"
+  ],
+  [
+   "Davis Chatfield",
+   0.0473,
+   null,
+   "\u2014"
+  ],
+  [
+   "Ben Martin",
+   0.046,
+   null,
+   "\u2014"
+  ],
+  [
+   "Corey Pereira",
+   0.046,
+   null,
+   "\u2014"
+  ],
+  [
+   "Gordon Sargent",
+   0.0454,
+   null,
+   "\u2014"
+  ],
+  [
+   "John Marshall Butler",
+   0.0451,
+   null,
+   "\u2014"
+  ],
+  [
+   "Hank Lebioda",
+   0.0448,
+   null,
+   "\u2014"
+  ],
+  [
+   "Adam Svensson",
+   0.0436,
+   null,
+   "\u2014"
+  ],
+  [
+   "Will Gordon",
+   0.0427,
+   null,
+   "\u2014"
+  ],
+  [
+   "Sanghun Shin",
+   0.0427,
+   null,
+   "\u2014"
+  ],
+  [
+   "Danny Walker",
+   0.0415,
+   null,
+   "\u2014"
+  ],
+  [
+   "Davis Riley",
+   0.0413,
+   null,
+   "\u2014"
+  ],
+  [
+   "Christiaan Maas",
+   0.0413,
+   null,
+   "\u2014"
+  ],
+  [
+   "Will Cannon",
+   0.0408,
+   null,
+   "\u2014"
+  ],
+  [
+   "Vince Whaley",
+   0.0407,
+   null,
+   "\u2014"
+  ],
+  [
+   "Adam Hadwin",
+   0.0403,
+   null,
+   "\u2014"
+  ],
+  [
+   "Yuta Sugiura",
+   0.0398,
+   null,
+   "\u2014"
+  ],
+  [
+   "Alejandro Tosti",
+   0.039,
+   null,
+   "\u2014"
+  ],
+  [
+   "Peter Malnati",
+   0.0389,
+   null,
+   "\u2014"
+  ],
+  [
+   "Charlie Nikitas",
+   0.0364,
+   null,
+   "\u2014"
+  ],
+  [
+   "Chris Korte",
+   0.0362,
+   null,
+   "\u2014"
+  ],
+  [
+   "Taylor Montgomery",
+   0.0356,
+   null,
+   "\u2014"
+  ],
+  [
+   "Filip Jakubcik",
+   0.035,
+   null,
+   "\u2014"
+  ],
+  [
+   "John Pak",
+   0.0346,
+   null,
+   "\u2014"
+  ],
+  [
+   "Jay Card III",
+   0.0333,
+   null,
+   "\u2014"
+  ],
+  [
+   "Rafael Campos",
+   0.0323,
+   null,
+   "\u2014"
+  ],
+  [
+   "Ben Carr",
+   0.0318,
+   null,
+   "\u2014"
+  ],
+  [
+   "Luke Potter",
+   0.0317,
+   null,
+   "\u2014"
+  ],
+  [
+   "Jeremy Paul",
+   0.0317,
+   null,
+   "\u2014"
+  ],
+  [
+   "Jackson Buchanan",
+   0.0316,
+   null,
+   "\u2014"
+  ],
+  [
+   "Thomas Ponder",
+   0.0315,
+   null,
+   "\u2014"
+  ],
+  [
+   "Patton Kizzire",
+   0.0309,
+   null,
+   "\u2014"
+  ],
+  [
+   "Jinichiro Kozuma",
+   0.0307,
+   null,
+   "\u2014"
+  ],
+  [
+   "Mason Andersen",
+   0.0305,
+   null,
+   "\u2014"
+  ],
+  [
+   "Derek Hitchner",
+   0.0302,
+   null,
+   "\u2014"
+  ],
+  [
+   "Patrick Flavin",
+   0.0301,
+   null,
+   "\u2014"
+  ],
+  [
+   "S.Y. Noh",
+   0.03,
+   null,
+   "\u2014"
+  ],
+  [
+   "Frankie Harris",
+   0.0299,
+   null,
+   "\u2014"
+  ],
+  [
+   "Jackson Van Paris",
+   0.0289,
+   null,
+   "\u2014"
+  ],
+  [
+   "Jeffrey Kang",
+   0.0289,
+   null,
+   "\u2014"
+  ],
+  [
+   "Justin Biwer",
+   0.0281,
+   null,
+   "\u2014"
+  ],
+  [
+   "Quade Cummins",
+   0.0275,
+   null,
+   "\u2014"
+  ],
+  [
+   "Etienne Papineau",
+   0.0265,
+   null,
+   "\u2014"
+  ],
+  [
+   "Nicolo Galletti",
+   0.0257,
+   null,
+   "\u2014"
+  ],
+  [
+   "Drew Goodman",
+   0.0256,
+   null,
+   "\u2014"
+  ],
+  [
+   "Cam Davis",
+   0.0255,
+   null,
+   "\u2014"
+  ],
+  [
+   "Charlie Crockett",
+   0.0252,
+   null,
+   "\u2014"
+  ],
+  [
+   "Kyle Westmoreland",
+   0.0244,
+   null,
+   "\u2014"
+  ],
+  [
+   "Cameron Tankersley",
+   0.0243,
+   null,
+   "\u2014"
+  ],
+  [
+   "Henrik Norlander",
+   0.024,
+   null,
+   "\u2014"
+  ],
+  [
+   "Carl Yuan",
+   0.0228,
+   null,
+   "\u2014"
+  ],
+  [
+   "Chad Sewell",
+   0.0223,
+   null,
+   "\u2014"
+  ],
+  [
+   "Mitchell Meissner",
+   0.0223,
+   null,
+   "\u2014"
+  ],
+  [
+   "Paul Chang",
+   0.0213,
+   null,
+   "\u2014"
+  ],
+  [
+   "Joey Vrzich",
+   0.0211,
+   null,
+   "\u2014"
+  ],
+  [
+   "Travis Trace",
+   0.0201,
+   null,
+   "\u2014"
+  ],
+  [
+   "Pontus Nyholm",
+   0.0195,
+   null,
+   "\u2014"
+  ],
+  [
+   "Jack Lundin",
+   0.0191,
+   null,
+   "\u2014"
+  ],
+  [
+   "K.H. Lee",
+   0.0189,
+   null,
+   "\u2014"
+  ],
+  [
+   "Aaron Wise",
+   0.0183,
+   null,
+   "\u2014"
+  ],
+  [
+   "Zack Fischer",
+   0.0175,
+   null,
+   "\u2014"
+  ],
+  [
+   "Daniel Svard",
+   0.0166,
+   null,
+   "\u2014"
+  ],
+  [
+   "Harrison Endycott",
+   0.0161,
+   null,
+   "\u2014"
+  ],
+  [
+   "Kevin Tway",
+   0.0155,
+   null,
+   "\u2014"
+  ],
+  [
+   "James Nicholas",
+   0.0155,
+   null,
+   "\u2014"
+  ],
+  [
+   "Roger Sloan",
+   0.0153,
+   null,
+   "\u2014"
+  ],
+  [
+   "Harry Higgs",
+   0.0153,
+   null,
+   "\u2014"
+  ],
+  [
+   "Julian Suri",
+   0.0149,
+   null,
+   "\u2014"
+  ],
+  [
+   "Logan McAllister",
+   0.0149,
+   null,
+   "\u2014"
+  ],
+  [
+   "Mesa Falleur",
+   0.0147,
+   null,
+   "\u2014"
+  ],
+  [
+   "Drew Nesbitt",
+   0.0143,
+   null,
+   "\u2014"
+  ],
+  [
+   "Jorge Fernandez Valdes",
+   0.0141,
+   null,
+   "\u2014"
+  ],
+  [
+   "Santiago De La Fuente",
+   0.014,
+   null,
+   "\u2014"
+  ],
+  [
+   "Patrick Sheehan",
+   0.0134,
+   null,
+   "\u2014"
+  ],
+  [
+   "Jase Summy",
+   0.0128,
+   null,
+   "\u2014"
+  ],
+  [
+   "Tim Widing",
+   0.0124,
+   null,
+   "\u2014"
+  ],
+  [
+   "Bryan Lee",
+   0.0118,
+   null,
+   "\u2014"
+  ],
+  [
+   "Sebastian Moss",
+   0.0118,
+   null,
+   "\u2014"
+  ],
+  [
+   "Brendon Jelley",
+   0.0115,
+   null,
+   "\u2014"
+  ],
+  [
+   "Carson Bacha",
+   0.0094,
+   null,
+   "\u2014"
+  ],
+  [
+   "Ryan Voois",
+   0.0093,
+   null,
+   "\u2014"
+  ],
+  [
+   "Joey Savoie",
+   0.0092,
+   null,
+   "\u2014"
+  ],
+  [
+   "Kevin Velo",
+   0.0092,
+   null,
+   "\u2014"
+  ],
+  [
+   "Jimmy Stanger",
+   0.0089,
+   null,
+   "\u2014"
+  ],
+  [
+   "Blaine Hale Jr",
+   0.0088,
+   null,
+   "\u2014"
+  ],
+  [
+   "Chez Reavie",
+   0.0086,
+   null,
+   "\u2014"
+  ],
+  [
+   "Quentin Debove",
+   0.0071,
+   null,
+   "\u2014"
+  ],
+  [
+   "Brandon Berry",
+   0.0069,
+   null,
+   "\u2014"
+  ],
+  [
+   "William Love",
+   0.005,
+   null,
+   "\u2014"
+  ],
+  [
+   "Michael Feagles",
+   0.0045,
+   null,
+   "\u2014"
+  ],
+  [
+   "Jake Peacock",
+   0.0044,
+   null,
+   "\u2014"
+  ],
+  [
+   "Wells Williams",
+   0.0042,
+   null,
+   "\u2014"
+  ],
+  [
+   "Esteban Jaramillo",
+   0.004,
+   null,
+   "\u2014"
+  ],
+  [
+   "Brett Roberts",
+   0.004,
+   null,
+   "\u2014"
+  ],
+  [
+   "Parker Coody",
+   0.0038,
+   null,
+   "\u2014"
+  ],
+  [
+   "Owen Stamper",
+   0.0036,
+   null,
+   "\u2014"
+  ],
+  [
+   "Daniel Wetterich",
+   0.003,
+   null,
+   "\u2014"
+  ],
+  [
+   "Tyson Alexander",
+   0.0028,
+   null,
+   "\u2014"
+  ],
+  [
+   "Ryan Cole",
+   0.0023,
+   null,
+   "\u2014"
+  ],
+  [
+   "Seungtaek Oh",
+   0.0021,
+   null,
+   "\u2014"
+  ],
+  [
+   "Mark Goetz",
+   0.0018,
+   null,
+   "\u2014"
+  ],
+  [
+   "Sangha Park",
+   0.0017,
+   null,
+   "\u2014"
+  ],
+  [
+   "Adam Long",
+   0.0014,
+   null,
+   "\u2014"
+  ],
+  [
+   "Ethan Evans",
+   0.001,
+   null,
+   "\u2014"
+  ],
+  [
+   "Aaron Baddeley",
+   0.001,
+   null,
+   "\u2014"
+  ],
+  [
+   "Matthew Watkins",
+   0.001,
+   null,
+   "\u2014"
+  ],
+  [
+   "Luke Guthrie",
+   0.0008,
+   null,
+   "\u2014"
+  ],
+  [
+   "Anthony Delisanti",
+   0.0008,
+   null,
+   "\u2014"
+  ],
+  [
+   "Brandon Hoelzer",
+   0.0007,
+   null,
+   "\u2014"
+  ],
+  [
+   "Ford Clegg",
+   0.0006,
+   null,
+   "\u2014"
+  ],
+  [
+   "Andrew Beckler",
+   0.0005,
+   null,
+   "\u2014"
+  ],
+  [
+   "Tommy Cocha",
+   0.0004,
+   null,
+   "\u2014"
+  ],
+  [
+   "Jackson Chandler",
+   0.0004,
+   null,
+   "\u2014"
+  ],
+  [
+   "Seonghyeon An",
+   0.0004,
+   null,
+   "\u2014"
+  ],
+  [
+   "Nathan Petronzio",
+   0.0003,
+   null,
+   "\u2014"
+  ],
+  [
+   "Robbie Higgins",
+   0.0003,
+   null,
+   "\u2014"
+  ],
+  [
+   "Jake Holbrook",
+   0.0002,
+   null,
+   "\u2014"
+  ],
+  [
+   "Ethan Tseng",
+   0.0002,
+   null,
+   "\u2014"
+  ],
+  [
+   "Felipe Alvarez",
+   0.0002,
+   null,
+   "\u2014"
+  ],
+  [
+   "Alejandro Alonso",
+   0.0001,
+   null,
+   "\u2014"
+  ],
+  [
+   "Frankie Capan III",
+   0.0001,
+   null,
+   "\u2014"
+  ],
+  [
+   "Abel Gallegos",
+   0.0001,
+   null,
+   "\u2014"
+  ],
+  [
+   "Bryan Bigley",
+   0.0,
+   null,
+   "\u2014"
+  ],
+  [
+   "Ian Simon",
+   0.0,
+   null,
+   "\u2014"
+  ],
+  [
+   "Alex Price",
+   0.0,
+   null,
+   "\u2014"
   ]
  ],
  "W10": [
   [
-   "Scottie Scheffler",
-   0.8431,
-   0.9950248756218906,
-   "-20000 (draftkings)"
-  ],
-  [
-   "Xander Schauffele",
-   0.639,
-   0.9943181818181818,
-   "-17500 (draftkings)"
-  ],
-  [
-   "Cameron Young",
-   0.606,
-   0.9920634920634921,
-   "-12500 (draftkings)"
-  ],
-  [
-   "Si Woo Kim",
-   0.5913,
-   0.9836065573770492,
-   "-6000 (draftkings)"
-  ],
-  [
-   "Tom Kim",
-   0.5735,
-   0.25316455696202533,
-   "+295 (draftkings)"
-  ],
-  [
-   "Chris Gotterup",
-   0.5735,
-   0.058823529411764705,
-   "+1600 (bovada)"
-  ],
-  [
-   "Sam Burns",
-   0.5703,
-   0.9950248756218906,
-   "-20000 (draftkings)"
-  ],
-  [
-   "J.J. Spaun",
-   0.5646,
-   0.9803921568627451,
-   "-5000 (draftkings)"
-  ],
-  [
-   "Matt Fitzpatrick",
-   0.561,
-   0.9920634920634921,
-   "-12500 (draftkings)"
-  ],
-  [
-   "Justin Thomas",
-   0.5474,
+   "Chris Kirk",
+   0.2302,
    null,
    "\u2014"
   ],
   [
-   "Ryan Gerard",
-   0.536,
-   0.6774193548387096,
-   "-210 (draftkings)"
+   "Max McGreevy",
+   0.2293,
+   null,
+   "\u2014"
   ],
   [
-   "Jacob Bridgeman",
-   0.5202,
-   0.7777777777777778,
-   "-350 (draftkings)"
+   "Neal Shipley",
+   0.22,
+   null,
+   "\u2014"
   ],
   [
-   "Robert MacIntyre",
-   0.496,
-   0.009900990099009901,
-   "+10000 (bovada)"
+   "Rico Hoey",
+   0.2025,
+   null,
+   "\u2014"
   ],
   [
-   "Hideki Matsuyama",
-   0.4929,
-   0.36363636363636365,
-   "+175 (draftkings)"
+   "Nick Gabrelcik",
+   0.1807,
+   null,
+   "\u2014"
   ],
   [
-   "Michael Brennan",
-   0.4699,
-   0.504950495049505,
-   "-102 (draftkings)"
+   "Adrien Dumont De Chassart",
+   0.1795,
+   null,
+   "\u2014"
   ],
   [
-   "Keegan Bradley",
-   0.4236,
-   0.4854368932038835,
-   "+106 (draftkings)"
+   "Caleb VanArragon",
+   0.1505,
+   null,
+   "\u2014"
   ],
   [
-   "Akshay Bhatia",
-   0.3459,
-   0.038461538461538464,
-   "+2500 (bovada)"
+   "John VanDerLaan",
+   0.1495,
+   null,
+   "\u2014"
   ],
   [
-   "Rickie Fowler",
-   0.3143,
-   0.1941747572815534,
-   "+415 (draftkings)"
+   "William Sides",
+   0.1462,
+   null,
+   "\u2014"
   ],
   [
-   "Sepp Straka",
-   0.2945,
-   0.19230769230769232,
-   "+420 (draftkings)"
+   "Jesper Svensson",
+   0.1438,
+   null,
+   "\u2014"
   ],
   [
-   "Tiger Woods",
-   0.037,
-   0.009900990099009901,
-   "+10000 (bovada)"
+   "Matthieu Pavon",
+   0.1433,
+   null,
+   "\u2014"
+  ],
+  [
+   "Hayden Springer",
+   0.1379,
+   null,
+   "\u2014"
+  ],
+  [
+   "Paul Peterson",
+   0.1343,
+   null,
+   "\u2014"
+  ],
+  [
+   "Luke Clanton",
+   0.1329,
+   null,
+   "\u2014"
+  ],
+  [
+   "Patrick Fishburn",
+   0.1321,
+   null,
+   "\u2014"
+  ],
+  [
+   "Chan Kim",
+   0.1321,
+   null,
+   "\u2014"
+  ],
+  [
+   "Thomas Rosenmueller",
+   0.1312,
+   null,
+   "\u2014"
+  ],
+  [
+   "Greyson Sigg",
+   0.131,
+   null,
+   "\u2014"
+  ],
+  [
+   "Yusaku Hosono",
+   0.1304,
+   null,
+   "\u2014"
+  ],
+  [
+   "A.J. Ewart",
+   0.1278,
+   null,
+   "\u2014"
+  ],
+  [
+   "Joseph Bramlett",
+   0.1261,
+   null,
+   "\u2014"
+  ],
+  [
+   "Barend Botha",
+   0.1207,
+   null,
+   "\u2014"
+  ],
+  [
+   "Bronson Burgoon",
+   0.12,
+   null,
+   "\u2014"
+  ],
+  [
+   "Takumi Kanaya",
+   0.12,
+   null,
+   "\u2014"
+  ],
+  [
+   "Robby Shelton",
+   0.1114,
+   null,
+   "\u2014"
+  ],
+  [
+   "Ryo Ishikawa",
+   0.1097,
+   null,
+   "\u2014"
+  ],
+  [
+   "Noah Goodwin",
+   0.1057,
+   null,
+   "\u2014"
+  ],
+  [
+   "Trevor Cone",
+   0.1055,
+   null,
+   "\u2014"
+  ],
+  [
+   "Chandler Blanchet",
+   0.1051,
+   null,
+   "\u2014"
+  ],
+  [
+   "Sang-hee Lee",
+   0.1042,
+   null,
+   "\u2014"
+  ],
+  [
+   "Trent Phillips",
+   0.1037,
+   null,
+   "\u2014"
+  ],
+  [
+   "Justin Lower",
+   0.1023,
+   null,
+   "\u2014"
+  ],
+  [
+   "Dylan Wu",
+   0.1018,
+   null,
+   "\u2014"
+  ],
+  [
+   "Brice Garnett",
+   0.0993,
+   null,
+   "\u2014"
+  ],
+  [
+   "Tyler Duncan",
+   0.0962,
+   null,
+   "\u2014"
+  ],
+  [
+   "Kensei Hirata",
+   0.0961,
+   null,
+   "\u2014"
+  ],
+  [
+   "Hank Lebioda",
+   0.0956,
+   null,
+   "\u2014"
+  ],
+  [
+   "Davis Chatfield",
+   0.0953,
+   null,
+   "\u2014"
+  ],
+  [
+   "John Marshall Butler",
+   0.0941,
+   null,
+   "\u2014"
+  ],
+  [
+   "Gordon Sargent",
+   0.094,
+   null,
+   "\u2014"
+  ],
+  [
+   "Cole Hammer",
+   0.0935,
+   null,
+   "\u2014"
+  ],
+  [
+   "Corey Pereira",
+   0.0927,
+   null,
+   "\u2014"
+  ],
+  [
+   "Ben Martin",
+   0.0926,
+   null,
+   "\u2014"
+  ],
+  [
+   "Adam Svensson",
+   0.0861,
+   null,
+   "\u2014"
+  ],
+  [
+   "Christiaan Maas",
+   0.0857,
+   null,
+   "\u2014"
+  ],
+  [
+   "Danny Walker",
+   0.0852,
+   null,
+   "\u2014"
+  ],
+  [
+   "Will Cannon",
+   0.0848,
+   null,
+   "\u2014"
+  ],
+  [
+   "Vince Whaley",
+   0.0847,
+   null,
+   "\u2014"
+  ],
+  [
+   "Yuta Sugiura",
+   0.0846,
+   null,
+   "\u2014"
+  ],
+  [
+   "Adam Hadwin",
+   0.0837,
+   null,
+   "\u2014"
+  ],
+  [
+   "Will Gordon",
+   0.0837,
+   null,
+   "\u2014"
+  ],
+  [
+   "Sanghun Shin",
+   0.0833,
+   null,
+   "\u2014"
+  ],
+  [
+   "Davis Riley",
+   0.0824,
+   null,
+   "\u2014"
+  ],
+  [
+   "Chris Korte",
+   0.0782,
+   null,
+   "\u2014"
+  ],
+  [
+   "Peter Malnati",
+   0.077,
+   null,
+   "\u2014"
+  ],
+  [
+   "Alejandro Tosti",
+   0.0769,
+   null,
+   "\u2014"
+  ],
+  [
+   "Charlie Nikitas",
+   0.0756,
+   null,
+   "\u2014"
+  ],
+  [
+   "John Pak",
+   0.0736,
+   null,
+   "\u2014"
+  ],
+  [
+   "Filip Jakubcik",
+   0.0736,
+   null,
+   "\u2014"
+  ],
+  [
+   "Taylor Montgomery",
+   0.0735,
+   null,
+   "\u2014"
+  ],
+  [
+   "Jinichiro Kozuma",
+   0.0696,
+   null,
+   "\u2014"
+  ],
+  [
+   "Jay Card III",
+   0.0682,
+   null,
+   "\u2014"
+  ],
+  [
+   "Jeremy Paul",
+   0.0672,
+   null,
+   "\u2014"
+  ],
+  [
+   "Thomas Ponder",
+   0.0671,
+   null,
+   "\u2014"
+  ],
+  [
+   "Rafael Campos",
+   0.0671,
+   null,
+   "\u2014"
+  ],
+  [
+   "S.Y. Noh",
+   0.0664,
+   null,
+   "\u2014"
+  ],
+  [
+   "Frankie Harris",
+   0.0663,
+   null,
+   "\u2014"
+  ],
+  [
+   "Patton Kizzire",
+   0.0662,
+   null,
+   "\u2014"
+  ],
+  [
+   "Luke Potter",
+   0.0662,
+   null,
+   "\u2014"
+  ],
+  [
+   "Patrick Flavin",
+   0.0659,
+   null,
+   "\u2014"
+  ],
+  [
+   "Mason Andersen",
+   0.0643,
+   null,
+   "\u2014"
+  ],
+  [
+   "Jackson Buchanan",
+   0.0637,
+   null,
+   "\u2014"
+  ],
+  [
+   "Ben Carr",
+   0.0636,
+   null,
+   "\u2014"
+  ],
+  [
+   "Quade Cummins",
+   0.0626,
+   null,
+   "\u2014"
+  ],
+  [
+   "Derek Hitchner",
+   0.0618,
+   null,
+   "\u2014"
+  ],
+  [
+   "Justin Biwer",
+   0.0607,
+   null,
+   "\u2014"
+  ],
+  [
+   "Charlie Crockett",
+   0.0601,
+   null,
+   "\u2014"
+  ],
+  [
+   "Jeffrey Kang",
+   0.0596,
+   null,
+   "\u2014"
+  ],
+  [
+   "Jackson Van Paris",
+   0.0589,
+   null,
+   "\u2014"
+  ],
+  [
+   "Etienne Papineau",
+   0.0579,
+   null,
+   "\u2014"
+  ],
+  [
+   "Drew Goodman",
+   0.0566,
+   null,
+   "\u2014"
+  ],
+  [
+   "Nicolo Galletti",
+   0.0558,
+   null,
+   "\u2014"
+  ],
+  [
+   "Kyle Westmoreland",
+   0.0557,
+   null,
+   "\u2014"
+  ],
+  [
+   "Henrik Norlander",
+   0.0553,
+   null,
+   "\u2014"
+  ],
+  [
+   "Cam Davis",
+   0.0549,
+   null,
+   "\u2014"
+  ],
+  [
+   "Cameron Tankersley",
+   0.0519,
+   null,
+   "\u2014"
+  ],
+  [
+   "Joey Vrzich",
+   0.0514,
+   null,
+   "\u2014"
+  ],
+  [
+   "Carl Yuan",
+   0.0486,
+   null,
+   "\u2014"
+  ],
+  [
+   "Chad Sewell",
+   0.0484,
+   null,
+   "\u2014"
+  ],
+  [
+   "Paul Chang",
+   0.0453,
+   null,
+   "\u2014"
+  ],
+  [
+   "Aaron Wise",
+   0.0438,
+   null,
+   "\u2014"
+  ],
+  [
+   "Mitchell Meissner",
+   0.0435,
+   null,
+   "\u2014"
+  ],
+  [
+   "Pontus Nyholm",
+   0.0424,
+   null,
+   "\u2014"
+  ],
+  [
+   "Travis Trace",
+   0.0421,
+   null,
+   "\u2014"
+  ],
+  [
+   "Daniel Svard",
+   0.0403,
+   null,
+   "\u2014"
+  ],
+  [
+   "Jack Lundin",
+   0.0399,
+   null,
+   "\u2014"
+  ],
+  [
+   "K.H. Lee",
+   0.0396,
+   null,
+   "\u2014"
+  ],
+  [
+   "Mesa Falleur",
+   0.039,
+   null,
+   "\u2014"
+  ],
+  [
+   "Roger Sloan",
+   0.0389,
+   null,
+   "\u2014"
+  ],
+  [
+   "Harry Higgs",
+   0.0376,
+   null,
+   "\u2014"
+  ],
+  [
+   "Harrison Endycott",
+   0.0367,
+   null,
+   "\u2014"
+  ],
+  [
+   "Zack Fischer",
+   0.0366,
+   null,
+   "\u2014"
+  ],
+  [
+   "James Nicholas",
+   0.0358,
+   null,
+   "\u2014"
+  ],
+  [
+   "Julian Suri",
+   0.0357,
+   null,
+   "\u2014"
+  ],
+  [
+   "Santiago De La Fuente",
+   0.0355,
+   null,
+   "\u2014"
+  ],
+  [
+   "Patrick Sheehan",
+   0.034,
+   null,
+   "\u2014"
+  ],
+  [
+   "Jorge Fernandez Valdes",
+   0.0337,
+   null,
+   "\u2014"
+  ],
+  [
+   "Drew Nesbitt",
+   0.0335,
+   null,
+   "\u2014"
+  ],
+  [
+   "Kevin Tway",
+   0.0333,
+   null,
+   "\u2014"
+  ],
+  [
+   "Logan McAllister",
+   0.0333,
+   null,
+   "\u2014"
+  ],
+  [
+   "Brendon Jelley",
+   0.0294,
+   null,
+   "\u2014"
+  ],
+  [
+   "Jase Summy",
+   0.0293,
+   null,
+   "\u2014"
+  ],
+  [
+   "Sebastian Moss",
+   0.0282,
+   null,
+   "\u2014"
+  ],
+  [
+   "Bryan Lee",
+   0.0281,
+   null,
+   "\u2014"
+  ],
+  [
+   "Tim Widing",
+   0.0278,
+   null,
+   "\u2014"
+  ],
+  [
+   "Ryan Voois",
+   0.0267,
+   null,
+   "\u2014"
+  ],
+  [
+   "Joey Savoie",
+   0.0248,
+   null,
+   "\u2014"
+  ],
+  [
+   "Kevin Velo",
+   0.0239,
+   null,
+   "\u2014"
+  ],
+  [
+   "Blaine Hale Jr",
+   0.0228,
+   null,
+   "\u2014"
+  ],
+  [
+   "Jimmy Stanger",
+   0.0216,
+   null,
+   "\u2014"
+  ],
+  [
+   "Chez Reavie",
+   0.0213,
+   null,
+   "\u2014"
+  ],
+  [
+   "Carson Bacha",
+   0.0212,
+   null,
+   "\u2014"
+  ],
+  [
+   "Quentin Debove",
+   0.0204,
+   null,
+   "\u2014"
+  ],
+  [
+   "Brandon Berry",
+   0.0183,
+   null,
+   "\u2014"
+  ],
+  [
+   "William Love",
+   0.0134,
+   null,
+   "\u2014"
+  ],
+  [
+   "Jake Peacock",
+   0.0128,
+   null,
+   "\u2014"
+  ],
+  [
+   "Michael Feagles",
+   0.0118,
+   null,
+   "\u2014"
+  ],
+  [
+   "Esteban Jaramillo",
+   0.0115,
+   null,
+   "\u2014"
+  ],
+  [
+   "Wells Williams",
+   0.0114,
+   null,
+   "\u2014"
+  ],
+  [
+   "Brett Roberts",
+   0.0109,
+   null,
+   "\u2014"
+  ],
+  [
+   "Parker Coody",
+   0.0104,
+   null,
+   "\u2014"
+  ],
+  [
+   "Owen Stamper",
+   0.0102,
+   null,
+   "\u2014"
+  ],
+  [
+   "Daniel Wetterich",
+   0.0085,
+   null,
+   "\u2014"
+  ],
+  [
+   "Tyson Alexander",
+   0.008,
+   null,
+   "\u2014"
+  ],
+  [
+   "Ryan Cole",
+   0.007,
+   null,
+   "\u2014"
+  ],
+  [
+   "Seungtaek Oh",
+   0.0057,
+   null,
+   "\u2014"
+  ],
+  [
+   "Mark Goetz",
+   0.0047,
+   null,
+   "\u2014"
+  ],
+  [
+   "Sangha Park",
+   0.0045,
+   null,
+   "\u2014"
+  ],
+  [
+   "Luke Guthrie",
+   0.0041,
+   null,
+   "\u2014"
+  ],
+  [
+   "Adam Long",
+   0.004,
+   null,
+   "\u2014"
+  ],
+  [
+   "Matthew Watkins",
+   0.0036,
+   null,
+   "\u2014"
+  ],
+  [
+   "Ethan Evans",
+   0.0034,
+   null,
+   "\u2014"
+  ],
+  [
+   "Anthony Delisanti",
+   0.0034,
+   null,
+   "\u2014"
+  ],
+  [
+   "Brandon Hoelzer",
+   0.0029,
+   null,
+   "\u2014"
+  ],
+  [
+   "Aaron Baddeley",
+   0.0027,
+   null,
+   "\u2014"
+  ],
+  [
+   "Ford Clegg",
+   0.0025,
+   null,
+   "\u2014"
+  ],
+  [
+   "Alejandro Alonso",
+   0.0016,
+   null,
+   "\u2014"
+  ],
+  [
+   "Seonghyeon An",
+   0.0016,
+   null,
+   "\u2014"
+  ],
+  [
+   "Nathan Petronzio",
+   0.0013,
+   null,
+   "\u2014"
+  ],
+  [
+   "Jackson Chandler",
+   0.0011,
+   null,
+   "\u2014"
+  ],
+  [
+   "Jake Holbrook",
+   0.0011,
+   null,
+   "\u2014"
+  ],
+  [
+   "Ethan Tseng",
+   0.0011,
+   null,
+   "\u2014"
+  ],
+  [
+   "Andrew Beckler",
+   0.0011,
+   null,
+   "\u2014"
+  ],
+  [
+   "Tommy Cocha",
+   0.001,
+   null,
+   "\u2014"
+  ],
+  [
+   "Frankie Capan III",
+   0.0008,
+   null,
+   "\u2014"
+  ],
+  [
+   "Robbie Higgins",
+   0.0008,
+   null,
+   "\u2014"
+  ],
+  [
+   "Felipe Alvarez",
+   0.0006,
+   null,
+   "\u2014"
+  ],
+  [
+   "Abel Gallegos",
+   0.0005,
+   null,
+   "\u2014"
+  ],
+  [
+   "Bryan Bigley",
+   0.0001,
+   null,
+   "\u2014"
+  ],
+  [
+   "Ian Simon",
+   0.0001,
+   null,
+   "\u2014"
+  ],
+  [
+   "Alex Price",
+   0.0001,
+   null,
+   "\u2014"
   ]
  ],
  "W20": [
   [
-   "Scottie Scheffler",
-   1.0,
+   "Max McGreevy",
+   0.3774,
    null,
    "\u2014"
   ],
   [
-   "Xander Schauffele",
-   1.0,
+   "Chris Kirk",
+   0.3729,
    null,
    "\u2014"
   ],
   [
-   "Cameron Young",
-   1.0,
+   "Neal Shipley",
+   0.3533,
    null,
    "\u2014"
   ],
   [
-   "Si Woo Kim",
-   1.0,
+   "Rico Hoey",
+   0.3362,
    null,
    "\u2014"
   ],
   [
-   "Matt Fitzpatrick",
-   1.0,
+   "Nick Gabrelcik",
+   0.311,
    null,
    "\u2014"
   ],
   [
-   "J.J. Spaun",
-   1.0,
+   "Adrien Dumont De Chassart",
+   0.3037,
    null,
    "\u2014"
   ],
   [
-   "Tom Kim",
-   1.0,
+   "Matthieu Pavon",
+   0.2675,
    null,
    "\u2014"
   ],
   [
-   "Sam Burns",
-   1.0,
+   "Caleb VanArragon",
+   0.2648,
    null,
    "\u2014"
   ],
   [
-   "Chris Gotterup",
-   1.0,
+   "John VanDerLaan",
+   0.2644,
    null,
    "\u2014"
   ],
   [
-   "Justin Thomas",
-   1.0,
+   "Hayden Springer",
+   0.262,
    null,
    "\u2014"
   ],
   [
-   "Ryan Gerard",
-   1.0,
+   "Jesper Svensson",
+   0.2594,
    null,
    "\u2014"
   ],
   [
-   "Jacob Bridgeman",
-   1.0,
+   "William Sides",
+   0.2569,
    null,
    "\u2014"
   ],
   [
-   "Hideki Matsuyama",
-   1.0,
+   "Paul Peterson",
+   0.2462,
    null,
    "\u2014"
   ],
   [
-   "Robert MacIntyre",
-   1.0,
+   "Greyson Sigg",
+   0.2458,
    null,
    "\u2014"
   ],
   [
-   "Michael Brennan",
-   1.0,
+   "Thomas Rosenmueller",
+   0.2451,
    null,
    "\u2014"
   ],
   [
-   "Keegan Bradley",
-   1.0,
+   "Chan Kim",
+   0.2439,
    null,
    "\u2014"
   ],
   [
-   "Akshay Bhatia",
-   1.0,
+   "Luke Clanton",
+   0.2434,
    null,
    "\u2014"
   ],
   [
-   "Rickie Fowler",
-   1.0,
+   "Yusaku Hosono",
+   0.2412,
    null,
    "\u2014"
   ],
   [
-   "Sepp Straka",
-   1.0,
+   "A.J. Ewart",
+   0.2398,
    null,
    "\u2014"
   ],
   [
-   "Tiger Woods",
-   1.0,
+   "Patrick Fishburn",
+   0.2388,
+   null,
+   "\u2014"
+  ],
+  [
+   "Barend Botha",
+   0.2311,
+   null,
+   "\u2014"
+  ],
+  [
+   "Joseph Bramlett",
+   0.2307,
+   null,
+   "\u2014"
+  ],
+  [
+   "Bronson Burgoon",
+   0.2261,
+   null,
+   "\u2014"
+  ],
+  [
+   "Takumi Kanaya",
+   0.2252,
+   null,
+   "\u2014"
+  ],
+  [
+   "Chandler Blanchet",
+   0.2094,
+   null,
+   "\u2014"
+  ],
+  [
+   "Robby Shelton",
+   0.2092,
+   null,
+   "\u2014"
+  ],
+  [
+   "Sang-hee Lee",
+   0.2045,
+   null,
+   "\u2014"
+  ],
+  [
+   "Dylan Wu",
+   0.2035,
+   null,
+   "\u2014"
+  ],
+  [
+   "Trevor Cone",
+   0.203,
+   null,
+   "\u2014"
+  ],
+  [
+   "Noah Goodwin",
+   0.203,
+   null,
+   "\u2014"
+  ],
+  [
+   "Ryo Ishikawa",
+   0.2022,
+   null,
+   "\u2014"
+  ],
+  [
+   "Justin Lower",
+   0.1973,
+   null,
+   "\u2014"
+  ],
+  [
+   "Trent Phillips",
+   0.1934,
+   null,
+   "\u2014"
+  ],
+  [
+   "Brice Garnett",
+   0.1902,
+   null,
+   "\u2014"
+  ],
+  [
+   "Ben Martin",
+   0.1891,
+   null,
+   "\u2014"
+  ],
+  [
+   "Tyler Duncan",
+   0.1883,
+   null,
+   "\u2014"
+  ],
+  [
+   "Davis Chatfield",
+   0.1881,
+   null,
+   "\u2014"
+  ],
+  [
+   "Gordon Sargent",
+   0.1876,
+   null,
+   "\u2014"
+  ],
+  [
+   "Hank Lebioda",
+   0.1865,
+   null,
+   "\u2014"
+  ],
+  [
+   "Cole Hammer",
+   0.1859,
+   null,
+   "\u2014"
+  ],
+  [
+   "John Marshall Butler",
+   0.1845,
+   null,
+   "\u2014"
+  ],
+  [
+   "Kensei Hirata",
+   0.1833,
+   null,
+   "\u2014"
+  ],
+  [
+   "Corey Pereira",
+   0.1832,
+   null,
+   "\u2014"
+  ],
+  [
+   "Adam Hadwin",
+   0.1738,
+   null,
+   "\u2014"
+  ],
+  [
+   "Will Cannon",
+   0.1737,
+   null,
+   "\u2014"
+  ],
+  [
+   "Adam Svensson",
+   0.1735,
+   null,
+   "\u2014"
+  ],
+  [
+   "Vince Whaley",
+   0.1722,
+   null,
+   "\u2014"
+  ],
+  [
+   "Yuta Sugiura",
+   0.1712,
+   null,
+   "\u2014"
+  ],
+  [
+   "Will Gordon",
+   0.1704,
+   null,
+   "\u2014"
+  ],
+  [
+   "Christiaan Maas",
+   0.1693,
+   null,
+   "\u2014"
+  ],
+  [
+   "Sanghun Shin",
+   0.1683,
+   null,
+   "\u2014"
+  ],
+  [
+   "Davis Riley",
+   0.1675,
+   null,
+   "\u2014"
+  ],
+  [
+   "Danny Walker",
+   0.1674,
+   null,
+   "\u2014"
+  ],
+  [
+   "Charlie Nikitas",
+   0.1578,
+   null,
+   "\u2014"
+  ],
+  [
+   "Chris Korte",
+   0.1564,
+   null,
+   "\u2014"
+  ],
+  [
+   "John Pak",
+   0.1555,
+   null,
+   "\u2014"
+  ],
+  [
+   "Alejandro Tosti",
+   0.1545,
+   null,
+   "\u2014"
+  ],
+  [
+   "Peter Malnati",
+   0.1541,
+   null,
+   "\u2014"
+  ],
+  [
+   "Filip Jakubcik",
+   0.1527,
+   null,
+   "\u2014"
+  ],
+  [
+   "Taylor Montgomery",
+   0.1498,
+   null,
+   "\u2014"
+  ],
+  [
+   "Frankie Harris",
+   0.1437,
+   null,
+   "\u2014"
+  ],
+  [
+   "Jinichiro Kozuma",
+   0.1436,
+   null,
+   "\u2014"
+  ],
+  [
+   "Ben Carr",
+   0.1427,
+   null,
+   "\u2014"
+  ],
+  [
+   "Rafael Campos",
+   0.1405,
+   null,
+   "\u2014"
+  ],
+  [
+   "Jay Card III",
+   0.1401,
+   null,
+   "\u2014"
+  ],
+  [
+   "Jeremy Paul",
+   0.1392,
+   null,
+   "\u2014"
+  ],
+  [
+   "Patton Kizzire",
+   0.1391,
+   null,
+   "\u2014"
+  ],
+  [
+   "Patrick Flavin",
+   0.1389,
+   null,
+   "\u2014"
+  ],
+  [
+   "S.Y. Noh",
+   0.1384,
+   null,
+   "\u2014"
+  ],
+  [
+   "Thomas Ponder",
+   0.1384,
+   null,
+   "\u2014"
+  ],
+  [
+   "Jackson Buchanan",
+   0.1376,
+   null,
+   "\u2014"
+  ],
+  [
+   "Quade Cummins",
+   0.1372,
+   null,
+   "\u2014"
+  ],
+  [
+   "Luke Potter",
+   0.1363,
+   null,
+   "\u2014"
+  ],
+  [
+   "Justin Biwer",
+   0.1354,
+   null,
+   "\u2014"
+  ],
+  [
+   "Mason Andersen",
+   0.1351,
+   null,
+   "\u2014"
+  ],
+  [
+   "Derek Hitchner",
+   0.1293,
+   null,
+   "\u2014"
+  ],
+  [
+   "Jackson Van Paris",
+   0.1283,
+   null,
+   "\u2014"
+  ],
+  [
+   "Charlie Crockett",
+   0.1282,
+   null,
+   "\u2014"
+  ],
+  [
+   "Etienne Papineau",
+   0.1275,
+   null,
+   "\u2014"
+  ],
+  [
+   "Jeffrey Kang",
+   0.1242,
+   null,
+   "\u2014"
+  ],
+  [
+   "Kyle Westmoreland",
+   0.1239,
+   null,
+   "\u2014"
+  ],
+  [
+   "Cam Davis",
+   0.1236,
+   null,
+   "\u2014"
+  ],
+  [
+   "Drew Goodman",
+   0.1221,
+   null,
+   "\u2014"
+  ],
+  [
+   "Nicolo Galletti",
+   0.1213,
+   null,
+   "\u2014"
+  ],
+  [
+   "Joey Vrzich",
+   0.1156,
+   null,
+   "\u2014"
+  ],
+  [
+   "Cameron Tankersley",
+   0.1139,
+   null,
+   "\u2014"
+  ],
+  [
+   "Henrik Norlander",
+   0.1138,
+   null,
+   "\u2014"
+  ],
+  [
+   "Carl Yuan",
+   0.1103,
+   null,
+   "\u2014"
+  ],
+  [
+   "Chad Sewell",
+   0.1089,
+   null,
+   "\u2014"
+  ],
+  [
+   "Paul Chang",
+   0.1025,
+   null,
+   "\u2014"
+  ],
+  [
+   "Aaron Wise",
+   0.0996,
+   null,
+   "\u2014"
+  ],
+  [
+   "Pontus Nyholm",
+   0.0991,
+   null,
+   "\u2014"
+  ],
+  [
+   "Travis Trace",
+   0.0987,
+   null,
+   "\u2014"
+  ],
+  [
+   "Mitchell Meissner",
+   0.0971,
+   null,
+   "\u2014"
+  ],
+  [
+   "Jack Lundin",
+   0.0944,
+   null,
+   "\u2014"
+  ],
+  [
+   "Roger Sloan",
+   0.0915,
+   null,
+   "\u2014"
+  ],
+  [
+   "K.H. Lee",
+   0.0911,
+   null,
+   "\u2014"
+  ],
+  [
+   "Mesa Falleur",
+   0.0904,
+   null,
+   "\u2014"
+  ],
+  [
+   "Zack Fischer",
+   0.09,
+   null,
+   "\u2014"
+  ],
+  [
+   "Daniel Svard",
+   0.0888,
+   null,
+   "\u2014"
+  ],
+  [
+   "Harrison Endycott",
+   0.0861,
+   null,
+   "\u2014"
+  ],
+  [
+   "Harry Higgs",
+   0.0859,
+   null,
+   "\u2014"
+  ],
+  [
+   "Kevin Tway",
+   0.0833,
+   null,
+   "\u2014"
+  ],
+  [
+   "James Nicholas",
+   0.0829,
+   null,
+   "\u2014"
+  ],
+  [
+   "Julian Suri",
+   0.0827,
+   null,
+   "\u2014"
+  ],
+  [
+   "Santiago De La Fuente",
+   0.0822,
+   null,
+   "\u2014"
+  ],
+  [
+   "Drew Nesbitt",
+   0.081,
+   null,
+   "\u2014"
+  ],
+  [
+   "Jorge Fernandez Valdes",
+   0.0801,
+   null,
+   "\u2014"
+  ],
+  [
+   "Patrick Sheehan",
+   0.077,
+   null,
+   "\u2014"
+  ],
+  [
+   "Jase Summy",
+   0.0756,
+   null,
+   "\u2014"
+  ],
+  [
+   "Logan McAllister",
+   0.0746,
+   null,
+   "\u2014"
+  ],
+  [
+   "Bryan Lee",
+   0.0743,
+   null,
+   "\u2014"
+  ],
+  [
+   "Tim Widing",
+   0.0709,
+   null,
+   "\u2014"
+  ],
+  [
+   "Joey Savoie",
+   0.0702,
+   null,
+   "\u2014"
+  ],
+  [
+   "Brendon Jelley",
+   0.0693,
+   null,
+   "\u2014"
+  ],
+  [
+   "Sebastian Moss",
+   0.0662,
+   null,
+   "\u2014"
+  ],
+  [
+   "Ryan Voois",
+   0.0647,
+   null,
+   "\u2014"
+  ],
+  [
+   "Blaine Hale Jr",
+   0.0616,
+   null,
+   "\u2014"
+  ],
+  [
+   "Kevin Velo",
+   0.0615,
+   null,
+   "\u2014"
+  ],
+  [
+   "Jimmy Stanger",
+   0.0577,
+   null,
+   "\u2014"
+  ],
+  [
+   "Quentin Debove",
+   0.0567,
+   null,
+   "\u2014"
+  ],
+  [
+   "Chez Reavie",
+   0.0545,
+   null,
+   "\u2014"
+  ],
+  [
+   "Carson Bacha",
+   0.0544,
+   null,
+   "\u2014"
+  ],
+  [
+   "Brandon Berry",
+   0.0474,
+   null,
+   "\u2014"
+  ],
+  [
+   "William Love",
+   0.0373,
+   null,
+   "\u2014"
+  ],
+  [
+   "Jake Peacock",
+   0.0368,
+   null,
+   "\u2014"
+  ],
+  [
+   "Esteban Jaramillo",
+   0.0357,
+   null,
+   "\u2014"
+  ],
+  [
+   "Wells Williams",
+   0.0342,
+   null,
+   "\u2014"
+  ],
+  [
+   "Owen Stamper",
+   0.0323,
+   null,
+   "\u2014"
+  ],
+  [
+   "Michael Feagles",
+   0.0311,
+   null,
+   "\u2014"
+  ],
+  [
+   "Brett Roberts",
+   0.0301,
+   null,
+   "\u2014"
+  ],
+  [
+   "Parker Coody",
+   0.0279,
+   null,
+   "\u2014"
+  ],
+  [
+   "Daniel Wetterich",
+   0.0243,
+   null,
+   "\u2014"
+  ],
+  [
+   "Tyson Alexander",
+   0.0224,
+   null,
+   "\u2014"
+  ],
+  [
+   "Ryan Cole",
+   0.0218,
+   null,
+   "\u2014"
+  ],
+  [
+   "Mark Goetz",
+   0.0173,
+   null,
+   "\u2014"
+  ],
+  [
+   "Seungtaek Oh",
+   0.0166,
+   null,
+   "\u2014"
+  ],
+  [
+   "Sangha Park",
+   0.0143,
+   null,
+   "\u2014"
+  ],
+  [
+   "Luke Guthrie",
+   0.0122,
+   null,
+   "\u2014"
+  ],
+  [
+   "Anthony Delisanti",
+   0.0114,
+   null,
+   "\u2014"
+  ],
+  [
+   "Adam Long",
+   0.0105,
+   null,
+   "\u2014"
+  ],
+  [
+   "Ethan Evans",
+   0.0103,
+   null,
+   "\u2014"
+  ],
+  [
+   "Ford Clegg",
+   0.0098,
+   null,
+   "\u2014"
+  ],
+  [
+   "Aaron Baddeley",
+   0.0093,
+   null,
+   "\u2014"
+  ],
+  [
+   "Brandon Hoelzer",
+   0.0092,
+   null,
+   "\u2014"
+  ],
+  [
+   "Matthew Watkins",
+   0.008,
+   null,
+   "\u2014"
+  ],
+  [
+   "Tommy Cocha",
+   0.0058,
+   null,
+   "\u2014"
+  ],
+  [
+   "Alejandro Alonso",
+   0.0055,
+   null,
+   "\u2014"
+  ],
+  [
+   "Ethan Tseng",
+   0.0048,
+   null,
+   "\u2014"
+  ],
+  [
+   "Seonghyeon An",
+   0.0046,
+   null,
+   "\u2014"
+  ],
+  [
+   "Frankie Capan III",
+   0.0045,
+   null,
+   "\u2014"
+  ],
+  [
+   "Jackson Chandler",
+   0.0044,
+   null,
+   "\u2014"
+  ],
+  [
+   "Jake Holbrook",
+   0.0041,
+   null,
+   "\u2014"
+  ],
+  [
+   "Felipe Alvarez",
+   0.0033,
+   null,
+   "\u2014"
+  ],
+  [
+   "Nathan Petronzio",
+   0.0032,
+   null,
+   "\u2014"
+  ],
+  [
+   "Andrew Beckler",
+   0.0031,
+   null,
+   "\u2014"
+  ],
+  [
+   "Robbie Higgins",
+   0.0022,
+   null,
+   "\u2014"
+  ],
+  [
+   "Abel Gallegos",
+   0.0017,
+   null,
+   "\u2014"
+  ],
+  [
+   "Bryan Bigley",
+   0.0009,
+   null,
+   "\u2014"
+  ],
+  [
+   "Ian Simon",
+   0.0005,
+   null,
+   "\u2014"
+  ],
+  [
+   "Alex Price",
+   0.0004,
    null,
    "\u2014"
   ]
